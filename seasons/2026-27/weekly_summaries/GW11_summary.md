@@ -67,27 +67,31 @@ _(This league doesn't use captaincy multipliers.)_
 
 ## Injury/Status Watch (last 7 days)
 
-- **Raya**: a → d — Shoulder injury - 75% chance of playing
+- **Rice**: a → d — Unspecified injury - 75% chance of playing
+- **Kluivert**: a → s — Suspended until 5 Dec
 - **Gannon-Doak**: a → d — Illness - 75% chance of playing
-- **Kroupi.Jr**: a → d — Illness - 75% chance of playing
-- **Boscagli**: a → d — Illness - 75% chance of playing
-- **Costinha**: a → s — Suspended until 2 Dec
+- **Yarmoliuk**: a → d — Knock - 75% chance of playing
+- **Wilson**: a → d — Ankle injury - 75% chance of playing
+- **Boscagli**: a → s — Suspended until 5 Dec
+- **Dunk**: a → d — Unspecified injury - 75% chance of playing
 - **O'Riley**: a → d — Ankle injury - 75% chance of playing
 - **Tosin**: i → d — Calf injury - 75% chance of playing
-- **Yeremy**: a → s — Suspended until 2 Dec
+- **Disasi**: a → n — Ineligible to face parent club - Expected back 5 Dec
 - **Tarkowski**: a → s — Suspended until 13 Dec
-- **Iroegbunam**: a → i — Hamstring injury - Unknown return date
+- **Iroegbunam**: d → i — Hamstring injury - Unknown return date
 - **Andersen**: a → i — Unspecified injury - Unknown return date
+- **Bobb**: a → i — Groin injury - Unknown return date
 - **Hughes**: i → d — Groin injury - 50% chance of playing
+- **Bogle**: a → s — Suspended until 5 Dec
 - **Gelhardt**: a → i — Thigh injury - Unknown return date
-- **Gakpo**: a → i — Calf injury - Expected back 2 Dec
-- **Munoz**: a → d — Knee injury - 75% chance of playing
-- **Sávio**: a → i — Hamstring injury - Unknown return date
-- **B.Fernandes**: a → d — Illness - 75% chance of playing
-- **Hall**: a → d — Unspecified injury - 75% chance of playing
-- **Awoniyi**: a → i — Ankle injury - Unknown return date
-- **Danso**: a → n — Ineligible to face parent club - Expected back 2 Dec
+- **Gakpo**: d → i — Calf injury - Expected back 2 Dec
+- **Sávio**: d → i — Hamstring injury - Unknown return date
+- **Maguire**: a → s — Suspended until 5 Dec
+- **Steur**: a → d — Illness - 75% chance of playing
+- **Awoniyi**: d → i — Ankle injury - Unknown return date
+- **Vuskovic**: a → d — Unspecified injury - 75% chance of playing
 - **Bergvall**: a → d — Illness - 75% chance of playing
+- **Meunier**: a → s — Suspended until 20 Dec
+- **E.Le Fée**: a → d — Knee injury - 75% chance of playing
 - **Yalcouyé**: a → i — Unspecified injury - Unknown return date
-- **Methalie**: a → d — Illness - 75% chance of playing
-- **Ansah**: i → d — Back injury - 50% chance of playing
+- **Fernandez-Pardo**: a → d — Unspecified injury - 75% chance of playing
