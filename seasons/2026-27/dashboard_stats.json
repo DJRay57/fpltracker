@@ -738,16 +738,16 @@
       "gw_points": 12
     },
     {
-      "name": "Robertson",
-      "position": "DEF",
-      "team": "TOT",
+      "name": "Gomes",
+      "position": "MID",
+      "team": "AVL",
       "gw_points": 11
     },
     {
-      "name": "Gudmundsson",
-      "position": "DEF",
-      "team": "LEE",
-      "gw_points": 11
+      "name": "Wharton",
+      "position": "MID",
+      "team": "CRY",
+      "gw_points": 10
     }
   ]
 }

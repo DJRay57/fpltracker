@@ -4,13 +4,13 @@ _Monte Carlo simulation. Gameweeks already played are exact. For the rest, each 
 
 | Manager | Expected Finish | Top 3 | Mid | Bottom 3 |
 |---|---|---|---|---|
-| Piers Black-Hawkins | 2.2 | 83% | 17% | 0% |
-| Sam Wright | 3.0 | 65% | 34% | 0% |
-| Jason Parmar | 3.6 | 50% | 49% | 1% |
-| Alastair Michael | 3.6 | 50% | 49% | 1% |
-| Ollie Felts | 4.1 | 36% | 62% | 2% |
-| chris Purnell | 5.5 | 13% | 77% | 10% |
-| Andrew Hutchinson | 7.0 | 2% | 60% | 38% |
-| Ash Cross | 7.3 | 1% | 48% | 51% |
-| Greg Woodward | 9.1 | 0% | 3% | 97% |
-| Elliott Bennett | 9.7 | 0% | 0% | 100% |
+| Piers Black-Hawkins | 2.3 | 81% | 19% | 0% |
+| Sam Wright | 2.8 | 71% | 29% | 0% |
+| Jason Parmar | 3.4 | 54% | 45% | 1% |
+| Alastair Michael | 3.9 | 43% | 55% | 2% |
+| Ollie Felts | 4.2 | 35% | 63% | 2% |
+| chris Purnell | 5.6 | 12% | 77% | 11% |
+| Andrew Hutchinson | 6.9 | 2% | 62% | 36% |
+| Ash Cross | 7.3 | 1% | 46% | 52% |
+| Greg Woodward | 9.2 | 0% | 3% | 97% |
+| Elliott Bennett | 9.5 | 0% | 1% | 99% |

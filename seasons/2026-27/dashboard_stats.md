@@ -66,8 +66,8 @@ _If everyone played everyone every week. Strips fixture luck out entirely; the S
 | 19 | Longstaff | MID | LEE |
 | 14 | O.Dango | MID | BRE |
 | 12 | Wilson | FWD | BRE |
-| 11 | Robertson | DEF | TOT |
-| 11 | Gudmundsson | DEF | LEE |
+| 11 | Gomes | MID | AVL |
+| 10 | Wharton | MID | CRY |
 
 ## Trophy Cabinet
 

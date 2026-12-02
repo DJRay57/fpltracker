@@ -181,3 +181,8 @@ _Took effect from a gameweek that hasn't been played yet -- nothing to score unt
 | Greg Woodward | Alysson | Williams-Barnett | GW13 |
 | Alastair Michael | Maddison | Bruno G. | GW13 |
 | Elliott Bennett | Emegha | Fernandez-Pardo | GW13 |
+| Sam Wright | Robertson | Elvedi | GW13 |
+| Ash Cross | Thiaw | Dunk | GW13 |
+| Ash Cross | Ngumoha | Munoz | GW13 |
+| Alastair Michael | Gudmundsson | Rúben | GW13 |
+| Elliott Bennett | Pau | Dedić | GW13 |
