@@ -79,32 +79,30 @@ _(This league doesn't use captaincy multipliers.)_
 
 ## Injury/Status Watch (last 7 days)
 
-- **Rice**: a → d — Leg injury - 75% chance of playing
 - **Nørgaard**: a → i — Achilles injury - Unknown return date
-- **Kluivert**: a → s — Suspended until 5 Dec
-- **Gannon-Doak**: a → d — Illness - 75% chance of playing
-- **Yarmoliuk**: a → d — Knock - 75% chance of playing
+- **Guessand**: a → n — Ineligible to face parent club - Expected back 13 Dec
 - **Wilson**: a → i — Ankle injury - Expected back 5 Dec
-- **Boscagli**: a → s — Suspended until 5 Dec
 - **Dunk**: a → i — Unspecified injury - Unknown return date
 - **O'Riley**: a → i — Ankle injury - Unknown return date
 - **Wieffer**: a → d — Ankle injury - 75% chance of playing
 - **Tzimas**: i → d — Lack of match fitness - 25% chance of playing
 - **Tosin**: i → d — Calf injury - 75% chance of playing
 - **Disasi**: a → n — Ineligible to face parent club - Expected back 5 Dec
+- **Delap**: a → s — Suspended until 13 Dec
 - **Andersen**: a → i — Unspecified injury - Unknown return date
-- **Bobb**: a → i — Groin injury - Unknown return date
+- **Bobb**: a → i — Groin injury - Expected back 16 Jan
 - **Hughes**: i → d — Groin injury - 50% chance of playing
-- **Bogle**: a → s — Suspended until 5 Dec
-- **Gakpo**: d → i — Calf injury - Expected back 5 Dec
-- **Gravenberch**: d → i — Foot injury - Unknown return date
+- **McBurnie**: a → s — Suspended until 14 Dec
+- **Gudmundsson**: a → d — Back injury - 75% chance of playing
 - **Sávio**: d → i — Hamstring injury - Unknown return date
-- **Maguire**: a → s — Suspended until 5 Dec
 - **Mazraoui**: a → d — Illness - 50% chance of playing
 - **Steur**: a → d — Illness - 75% chance of playing
+- **Milenković**: a → d — Illness - 75% chance of playing
+- **Anderson**: a → d — Hip injury - 75% chance of playing
+- **McAtee**: a → d — Hamstring injury - 75% chance of playing
 - **Awoniyi**: d → i — Ankle injury - Unknown return date
-- **Vuskovic**: a → d — Ankle injury - 75% chance of playing
 - **Bergvall**: a → d — Illness - 75% chance of playing
+- **Mukiele**: a → d — Leg injury - 75% chance of playing
 - **Alderete**: a → d — Illness - 75% chance of playing
 - **Meunier**: a → s — Suspended until 20 Dec
 - **E.Le Fée**: a → i — Knee injury - Expected back 13 Dec
