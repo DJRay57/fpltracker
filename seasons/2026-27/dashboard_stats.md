@@ -63,11 +63,11 @@ _If everyone played everyone every week. Strips fixture luck out entirely; the S
 
 | GW13 pts | Player | Pos | Team |
 |---|---|---|---|
-| 11 | Enzo | MID | MCI |
 | 10 | Yates | MID | NFO |
 | 10 | O'Brien | DEF | EVE |
-| 10 | O.Dango | MID | BRE |
-| 9 | Gomes | MID | AVL |
+| 9 | Estêvão | MID | CHE |
+| 9 | Mfuni | DEF | COV |
+| 8 | Isidor | FWD | SUN |
 
 ## Trophy Cabinet
 

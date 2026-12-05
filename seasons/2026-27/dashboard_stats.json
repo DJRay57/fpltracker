@@ -731,12 +731,6 @@
   ],
   "free_agents": [
     {
-      "name": "Enzo",
-      "position": "MID",
-      "team": "MCI",
-      "gw_points": 11
-    },
-    {
       "name": "Yates",
       "position": "MID",
       "team": "NFO",
@@ -749,16 +743,22 @@
       "gw_points": 10
     },
     {
-      "name": "O.Dango",
+      "name": "Est\u00eav\u00e3o",
       "position": "MID",
-      "team": "BRE",
-      "gw_points": 10
+      "team": "CHE",
+      "gw_points": 9
     },
     {
-      "name": "Gomes",
-      "position": "MID",
-      "team": "AVL",
+      "name": "Mfuni",
+      "position": "DEF",
+      "team": "COV",
       "gw_points": 9
+    },
+    {
+      "name": "Isidor",
+      "position": "FWD",
+      "team": "SUN",
+      "gw_points": 8
     }
   ]
 }

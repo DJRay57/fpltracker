@@ -48,24 +48,25 @@ _(This league doesn't use captaincy multipliers.)_
 
 ## Waiver Wire Activity (last 7 days)
 
-- **ADDED**: Martinez → Greg Woodward
 - **ADDED**: Maddison → Alastair Michael
 - **ADDED**: Slater → Jason Parmar
-- **ADDED**: Gudmundsson → Alastair Michael
 - **ADDED**: Pau → Elliott Bennett
+- **ADDED**: Enzo → Andrew Hutchinson
+- **ADDED**: Gomes → Ollie Felts
+- **ADDED**: Thomas → Alastair Michael
 - **ADDED**: Thiaw → Ash Cross
 - **ADDED**: Emegha → Elliott Bennett
+- **ADDED**: O.Dango → Ollie Felts
+- **ADDED**: Khusanov → Ash Cross
 - **ADDED**: Ngumoha → Ash Cross
 - **ADDED**: Alysson → Greg Woodward
 - **DROPPED**: Dunk (was Ash Cross)
-- **DROPPED**: Iwobi (was Greg Woodward)
 - **DROPPED**: Rúben (was Alastair Michael)
 - **DROPPED**: Bruno G. (was Alastair Michael)
 - **DROPPED**: Bobb (was Jason Parmar)
-- **DROPPED**: Penders (was Greg Woodward)
 - **DROPPED**: Munoz (was Ash Cross)
 - **DROPPED**: Dedić (was Elliott Bennett)
-- **DROPPED**: Elvedi (was Sam Wright)
+- **DROPPED**: Williams-Barnett (was Greg Woodward)
 - **DROPPED**: Fernandez-Pardo (was Elliott Bennett)
 
 ## Injury/Status Watch (last 7 days)
@@ -74,24 +75,22 @@ _(This league doesn't use captaincy multipliers.)_
 - **Guessand**: a → n — Ineligible to face parent club - Expected back 13 Dec
 - **Wilson**: a → i — Ankle injury - Expected back 5 Dec
 - **Dunk**: a → i — Unspecified injury - Unknown return date
-- **O'Riley**: a → i — Ankle injury - Unknown return date
-- **Wieffer**: a → d — Ankle injury - 75% chance of playing
+- **O'Riley**: d → i — Ankle injury - Unknown return date
 - **Tzimas**: i → d — Lack of match fitness - 25% chance of playing
 - **Delap**: a → s — Suspended until 13 Dec
 - **Mitchell**: a → d — Unspecified injury - 75% chance of playing
-- **Andersen**: a → i — Unspecified injury - Unknown return date
 - **Bobb**: a → i — Groin injury - Expected back 16 Jan
-- **Hughes**: i → d — Groin injury - 50% chance of playing
 - **Giles**: a → d — Thigh injury - 75% chance of playing
+- **Crooks**: a → d — Head injury - 75% chance of playing
 - **McBurnie**: a → s — Suspended until 14 Dec
+- **Furlong**: a → d — Knee injury - 50% chance of playing
 - **Gudmundsson**: a → d — Back injury - 50% chance of playing
 - **James**: a → i — Hamstring injury - Unknown return date
-- **Sávio**: d → i — Hamstring injury - Unknown return date
-- **Mazraoui**: a → d — Illness - 50% chance of playing
+- **Gravenberch**: d → i — Foot injury - Unknown return date
+- **Mazraoui**: a → d — Illness - 75% chance of playing
+- **Joelinton**: i → d — Unspecified injury - 50% chance of playing
 - **Steur**: a → d — Illness - 75% chance of playing
-- **Milenković**: a → d — Illness - 75% chance of playing
-- **Anderson**: a → d — Hip injury - 75% chance of playing
-- **McAtee**: a → d — Hamstring injury - 75% chance of playing
+- **McAtee**: a → i — Hamstring injury - Expected back 2 Jan
 - **Mukiele**: a → d — Leg injury - 75% chance of playing
 - **Alderete**: a → d — Illness - 75% chance of playing
 - **Meunier**: a → s — Suspended until 20 Dec
@@ -101,5 +100,7 @@ _(This league doesn't use captaincy multipliers.)_
 - **Anselmino**: a → i — Unspecified injury - Unknown return date
 - **Tomiyasu**: i → d — Calf injury - 50% chance of playing
 - **Stroud**: a → d — Calf injury - 25% chance of playing
+- **Mendy**: a → d — Head injury - 75% chance of playing
+- **Palacios**: a → i — Hamstring injury - Unknown return date
 - **Norton-Cuffy**: a → d — Knee injury - 75% chance of playing
-- **Fernandez-Pardo**: a → i — Foot injury - Unknown return date
+- **Fernandez-Pardo**: a → d — Foot injury - 75% chance of playing

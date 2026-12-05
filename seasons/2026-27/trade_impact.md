@@ -191,3 +191,4 @@ _Took effect from a gameweek that hasn't been played yet -- nothing to score unt
 | Andrew Hutchinson | Enzo | Foden | GW14 |
 | Sam Wright | Elvedi | Robertson | GW14 |
 | Alastair Michael | Thomas | Gudmundsson | GW14 |
+| Ash Cross | Khusanov | Giles | GW14 |
