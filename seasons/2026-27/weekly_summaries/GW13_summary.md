@@ -61,9 +61,13 @@ _(This league doesn't use captaincy multipliers.)_
 - **ADDED**: Ngumoha → Ash Cross
 - **ADDED**: Alysson → Greg Woodward
 - **DROPPED**: Dunk (was Ash Cross)
+- **DROPPED**: McGinn (was Ollie Felts)
 - **DROPPED**: Rúben (was Alastair Michael)
 - **DROPPED**: Bruno G. (was Alastair Michael)
+- **DROPPED**: Foden (was Andrew Hutchinson)
+- **DROPPED**: Giles (was Ash Cross)
 - **DROPPED**: Bobb (was Jason Parmar)
+- **DROPPED**: E.Le Fée (was Ollie Felts)
 - **DROPPED**: Munoz (was Ash Cross)
 - **DROPPED**: Dedić (was Elliott Bennett)
 - **DROPPED**: Williams-Barnett (was Greg Woodward)
@@ -72,35 +76,36 @@ _(This league doesn't use captaincy multipliers.)_
 ## Injury/Status Watch (last 7 days)
 
 - **Nørgaard**: a → i — Achilles injury - Unknown return date
-- **Guessand**: a → n — Ineligible to face parent club - Expected back 13 Dec
-- **Wilson**: a → i — Ankle injury - Expected back 5 Dec
-- **Dunk**: a → i — Unspecified injury - Unknown return date
+- **Mings**: a → d — Hamstring injury - 75% chance of playing
+- **Wilson**: d → i — Ankle injury - Expected back 12 Dec
+- **Dunk**: d → i — Unspecified injury - Unknown return date
 - **O'Riley**: d → i — Ankle injury - Unknown return date
 - **Tzimas**: i → d — Lack of match fitness - 25% chance of playing
-- **Delap**: a → s — Suspended until 13 Dec
 - **Mitchell**: a → d — Unspecified injury - 75% chance of playing
-- **Bobb**: a → i — Groin injury - Expected back 16 Jan
-- **Giles**: a → d — Thigh injury - 75% chance of playing
-- **Crooks**: a → d — Head injury - 75% chance of playing
-- **McBurnie**: a → s — Suspended until 14 Dec
+- **Bassey**: a → s — Suspended until 19 Dec
+- **King**: a → d — Ankle injury - 75% chance of playing
+- **Sessegnon**: a → d — Thigh injury - 75% chance of playing
 - **Furlong**: a → d — Knee injury - 50% chance of playing
-- **Gudmundsson**: a → d — Back injury - 50% chance of playing
+- **Okafor**: a → d — Knock - 75% chance of playing
 - **James**: a → i — Hamstring injury - Unknown return date
+- **Frimpong**: a → d — Illness - 75% chance of playing
 - **Gravenberch**: d → i — Foot injury - Unknown return date
-- **Mazraoui**: a → d — Illness - 75% chance of playing
-- **Joelinton**: i → d — Unspecified injury - 50% chance of playing
-- **Steur**: a → d — Illness - 75% chance of playing
+- **Mac Allister**: a → s — Suspended until 19 Dec
+- **Kovačić**: a → d — Unspecified injury - 75% chance of playing
+- **Maguire**: s → d — Unspecified injury - 50% chance of playing
+- **Yoro**: a → d — Hamstring injury - 50% chance of playing
+- **Shaw**: a → d — Unspecified injury - 50% chance of playing
+- **Livramento**: a → d — Hamstring injury - 75% chance of playing
 - **McAtee**: a → i — Hamstring injury - Expected back 2 Jan
-- **Mukiele**: a → d — Leg injury - 75% chance of playing
 - **Alderete**: a → d — Illness - 75% chance of playing
-- **Meunier**: a → s — Suspended until 20 Dec
-- **E.Le Fée**: a → i — Knee injury - Expected back 13 Dec
+- **E.Le Fée**: d → i — Knee injury - Expected back 13 Dec
 - **Diarra**: i → d — Muscular injury - 50% chance of playing
 - **Brobbey**: i → d — Muscular injury - 50% chance of playing
-- **Anselmino**: a → i — Unspecified injury - Unknown return date
+- **Anselmino**: a → i — Thigh injury - Unknown return date
 - **Tomiyasu**: i → d — Calf injury - 50% chance of playing
 - **Stroud**: a → d — Calf injury - 25% chance of playing
-- **Mendy**: a → d — Head injury - 75% chance of playing
+- **Dedić**: a → s — Suspended until 19 Dec
 - **Palacios**: a → i — Hamstring injury - Unknown return date
-- **Norton-Cuffy**: a → d — Knee injury - 75% chance of playing
-- **Fernandez-Pardo**: a → d — Foot injury - 75% chance of playing
+- **Barcola**: a → s — Suspended until 19 Dec
+- **Andrés**: a → s — Suspended until 20 Dec
+- **Larsson**: a → d — Unspecified injury - 75% chance of playing
