@@ -68,7 +68,6 @@ _(This league doesn't use captaincy multipliers.)_
 ## Injury/Status Watch (last 7 days)
 
 - **Nørgaard**: a → i — Achilles injury - Unknown return date
-- **Mings**: a → d — Hamstring injury - 75% chance of playing
 - **Wilson**: d → i — Ankle injury - Expected back 12 Dec
 - **Dunk**: d → i — Unspecified injury - Unknown return date
 - **O'Riley**: d → i — Ankle injury - Unknown return date
@@ -80,13 +79,12 @@ _(This league doesn't use captaincy multipliers.)_
 - **Okafor**: a → d — Knock - 75% chance of playing
 - **James**: a → i — Hamstring injury - Unknown return date
 - **Frimpong**: a → d — Illness - 75% chance of playing
+- **Gakpo**: i → d — Calf injury - 50% chance of playing
 - **Gravenberch**: d → i — Foot injury - Unknown return date
 - **Mac Allister**: a → s — Suspended until 19 Dec
 - **Kovačić**: a → d — Unspecified injury - 75% chance of playing
-- **Maguire**: s → d — Unspecified injury - 50% chance of playing
 - **Martinez**: a → d — Unspecified injury - 75% chance of playing
 - **Yoro**: a → i — Hamstring injury - Unknown return date
-- **Shaw**: a → d — Unspecified injury - 75% chance of playing
 - **Rashford**: i → d — Hip injury - 75% chance of playing
 - **Mainoo**: a → d — Illness - 75% chance of playing
 - **Livramento**: a → d — Hamstring injury - 75% chance of playing
