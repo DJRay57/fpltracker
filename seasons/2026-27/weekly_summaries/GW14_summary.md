@@ -48,29 +48,21 @@ _(This league doesn't use captaincy multipliers.)_
 
 ## Waiver Wire Activity (last 7 days)
 
-- **ADDED**: Pau → Elliott Bennett
 - **ADDED**: Enzo → Andrew Hutchinson
 - **ADDED**: Gomes → Ollie Felts
 - **ADDED**: Thomas → Alastair Michael
-- **ADDED**: Thiaw → Ash Cross
 - **ADDED**: O.Dango → Ollie Felts
 - **ADDED**: Khusanov → Ash Cross
-- **ADDED**: Ngumoha → Ash Cross
-- **DROPPED**: Dunk (was Ash Cross)
+- **ADDED**: Elvedi → Sam Wright
+- **DROPPED**: Robertson (was Sam Wright)
 - **DROPPED**: McGinn (was Ollie Felts)
-- **DROPPED**: Rúben (was Alastair Michael)
 - **DROPPED**: Foden (was Andrew Hutchinson)
 - **DROPPED**: Giles (was Ash Cross)
+- **DROPPED**: Gudmundsson (was Alastair Michael)
 - **DROPPED**: E.Le Fée (was Ollie Felts)
-- **DROPPED**: Munoz (was Ash Cross)
-- **DROPPED**: Dedić (was Elliott Bennett)
 
 ## Injury/Status Watch (last 7 days)
 
-- **Nørgaard**: a → i — Achilles injury - Unknown return date
-- **Wilson**: d → i — Ankle injury - Expected back 12 Dec
-- **Dunk**: d → i — Unspecified injury - Unknown return date
-- **O'Riley**: d → i — Ankle injury - Unknown return date
 - **Mitchell**: a → d — Unspecified injury - 75% chance of playing
 - **Bassey**: a → s — Suspended until 19 Dec
 - **King**: a → d — Ankle injury - 75% chance of playing
@@ -78,9 +70,6 @@ _(This league doesn't use captaincy multipliers.)_
 - **Furlong**: a → d — Knee injury - 50% chance of playing
 - **Okafor**: a → d — Knock - 75% chance of playing
 - **James**: a → i — Hamstring injury - Unknown return date
-- **Frimpong**: a → d — Illness - 75% chance of playing
-- **Gakpo**: i → d — Calf injury - 50% chance of playing
-- **Gravenberch**: d → i — Foot injury - Unknown return date
 - **Mac Allister**: a → s — Suspended until 19 Dec
 - **Kovačić**: a → d — Unspecified injury - 75% chance of playing
 - **Martinez**: a → d — Unspecified injury - 75% chance of playing
@@ -91,8 +80,6 @@ _(This league doesn't use captaincy multipliers.)_
 - **McAtee**: a → i — Hamstring injury - Expected back 2 Jan
 - **Diarra**: i → d — Muscular injury - 50% chance of playing
 - **Brobbey**: i → d — Muscular injury - 50% chance of playing
-- **Anselmino**: a → i — Thigh injury - Unknown return date
-- **Tomiyasu**: i → d — Calf injury - 50% chance of playing
 - **Stroud**: a → d — Calf injury - 25% chance of playing
 - **Dedić**: a → s — Suspended until 19 Dec
 - **Palacios**: a → i — Hamstring injury - Unknown return date
