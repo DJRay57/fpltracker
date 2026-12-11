@@ -63,26 +63,26 @@ _(This league doesn't use captaincy multipliers.)_
 
 ## Injury/Status Watch (last 7 days)
 
-- **Mitchell**: a → d — Unspecified injury - 75% chance of playing
 - **Bassey**: a → s — Suspended until 19 Dec
 - **King**: a → d — Ankle injury - 75% chance of playing
 - **Sessegnon**: a → d — Thigh injury - 75% chance of playing
 - **Furlong**: a → d — Knee injury - 50% chance of playing
 - **Okafor**: a → d — Knock - 75% chance of playing
-- **James**: a → i — Hamstring injury - Unknown return date
+- **Gelhardt**: i → d — Thigh injury - 50% chance of playing
+- **Virgil**: a → d — Knee injury - 75% chance of playing
 - **Mac Allister**: a → s — Suspended until 19 Dec
 - **Kovačić**: a → d — Unspecified injury - 75% chance of playing
 - **Martinez**: a → d — Unspecified injury - 75% chance of playing
 - **Yoro**: a → i — Hamstring injury - Unknown return date
 - **Rashford**: i → d — Hip injury - 75% chance of playing
 - **Mainoo**: a → d — Illness - 75% chance of playing
-- **Livramento**: a → d — Hamstring injury - 75% chance of playing
-- **McAtee**: a → i — Hamstring injury - Expected back 2 Jan
-- **Diarra**: i → d — Muscular injury - 50% chance of playing
-- **Brobbey**: i → d — Muscular injury - 50% chance of playing
-- **Stroud**: a → d — Calf injury - 25% chance of playing
+- **Livramento**: a → i — Hamstring injury - Unknown return date
+- **McAtee**: d → i — Hamstring injury - Expected back 2 Jan
+- **Sadiki**: a → d — Unspecified injury - 75% chance of playing
+- **Stroud**: d → i — Calf injury - Unknown return date
 - **Dedić**: a → s — Suspended until 19 Dec
 - **Palacios**: a → i — Hamstring injury - Unknown return date
 - **Barcola**: a → s — Suspended until 19 Dec
 - **Andrés**: a → s — Suspended until 20 Dec
+- **Chilwell**: a → d — Illness - 75% chance of playing
 - **Larsson**: a → d — Unspecified injury - 75% chance of playing
