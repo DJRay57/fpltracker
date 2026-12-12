@@ -754,12 +754,6 @@
       "gw_points": 14
     },
     {
-      "name": "Yeremy",
-      "position": "MID",
-      "team": "CRY",
-      "gw_points": 12
-    },
-    {
       "name": "Mbaye",
       "position": "MID",
       "team": "AVL",
@@ -769,6 +763,12 @@
       "name": "Florentino",
       "position": "MID",
       "team": "IPS",
+      "gw_points": 9
+    },
+    {
+      "name": "Gourna-Douath",
+      "position": "MID",
+      "team": "HUL",
       "gw_points": 9
     }
   ]

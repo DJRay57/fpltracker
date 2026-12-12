@@ -65,9 +65,9 @@ _If everyone played everyone every week. Strips fixture luck out entirely; the S
 |---|---|---|---|
 | 16 | Caicedo | MID | CHE |
 | 14 | Hume | DEF | SUN |
-| 12 | Yeremy | MID | CRY |
 | 10 | Mbaye | MID | AVL |
 | 9 | Florentino | MID | IPS |
+| 9 | Gourna-Douath | MID | HUL |
 
 ## Trophy Cabinet
 

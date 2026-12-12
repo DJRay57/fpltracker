@@ -185,3 +185,16 @@ _Every accepted waiver move, scored from the gameweek it took effect onward: poi
 | -42 | Ollie Felts | Sávio (11) | Manzambi (53) | GW1 |
 | -42 | Elliott Bennett | Livramento (10) | Ajer (52) | GW5 |
 | -50 | Ollie Felts | David (1) | Kostoulas (51) | GW1 |
+
+## Pending
+
+_Took effect from a gameweek that hasn't been played yet -- nothing to score until it has._
+
+| Manager | In | Out | Effective |
+|---|---|---|---|
+| Greg Woodward | Madjo | Awoniyi | GW15 |
+| Sam Wright | Schade | Tzolis | GW15 |
+| Sam Wright | Isidor | Gyökeres | GW15 |
+| Alastair Michael | Yeremy | Enciso | GW15 |
+| Ash Cross | Robertson | Khusanov | GW15 |
+| Sam Wright | Janelt | King | GW15 |
