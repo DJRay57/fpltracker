@@ -748,12 +748,6 @@
       "gw_points": 16
     },
     {
-      "name": "Hume",
-      "position": "DEF",
-      "team": "SUN",
-      "gw_points": 14
-    },
-    {
       "name": "Mbaye",
       "position": "MID",
       "team": "AVL",
@@ -770,6 +764,12 @@
       "position": "MID",
       "team": "HUL",
       "gw_points": 9
+    },
+    {
+      "name": "Egan",
+      "position": "DEF",
+      "team": "HUL",
+      "gw_points": 8
     }
   ]
 }

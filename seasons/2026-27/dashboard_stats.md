@@ -64,10 +64,10 @@ _If everyone played everyone every week. Strips fixture luck out entirely; the S
 | GW14 pts | Player | Pos | Team |
 |---|---|---|---|
 | 16 | Caicedo | MID | CHE |
-| 14 | Hume | DEF | SUN |
 | 10 | Mbaye | MID | AVL |
 | 9 | Florentino | MID | IPS |
 | 9 | Gourna-Douath | MID | HUL |
+| 8 | Egan | DEF | HUL |
 
 ## Trophy Cabinet
 

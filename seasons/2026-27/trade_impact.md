@@ -198,3 +198,4 @@ _Took effect from a gameweek that hasn't been played yet -- nothing to score unt
 | Alastair Michael | Yeremy | Enciso | GW15 |
 | Ash Cross | Robertson | Khusanov | GW15 |
 | Sam Wright | Janelt | King | GW15 |
+| Alastair Michael | Hume | Thomas | GW15 |

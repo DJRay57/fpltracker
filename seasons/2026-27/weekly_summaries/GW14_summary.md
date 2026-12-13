@@ -48,43 +48,48 @@ _(This league doesn't use captaincy multipliers.)_
 
 ## Waiver Wire Activity (last 7 days)
 
+- **ADDED**: Robertson → Ash Cross
 - **ADDED**: Janelt → Sam Wright
 - **ADDED**: Isidor → Sam Wright
+- **ADDED**: Hume → Alastair Michael
 - **ADDED**: Yeremy → Alastair Michael
 - **ADDED**: Schade → Sam Wright
 - **ADDED**: Madjo → Greg Woodward
+- **DROPPED**: Awoniyi (was Greg Woodward)
+- **DROPPED**: Gyökeres (was Sam Wright)
+- **DROPPED**: Tzolis (was Sam Wright)
+- **DROPPED**: Thomas (was Alastair Michael)
+- **DROPPED**: King (was Sam Wright)
+- **DROPPED**: Khusanov (was Ash Cross)
+- **DROPPED**: Enciso (was Alastair Michael)
 
 ## Injury/Status Watch (last 7 days)
 
 - **Zubimendi**: i → d — Hamstring injury - 75% chance of playing
+- **Ajer**: a → d — Illness - 75% chance of playing
 - **Schuster**: a → i — Knock - Unknown return date
+- **Yarmoliuk**: a → d — Concussion - 75% chance of playing
 - **Furo**: i → d — Foot injury - 25% chance of playing
 - **O'Riley**: i → d — Ankle injury - 75% chance of playing
+- **Emegha**: a → d — Hamstring injury - 50% chance of playing
 - **Amenda**: i → d — Calf injury - 75% chance of playing
-- **Bassey**: a → s — Suspended until 19 Dec
-- **King**: a → i — Ankle injury - Expected back 16 Jan
-- **Sessegnon**: a → i — Thigh injury - Unknown return date
+- **King**: d → i — Ankle injury - Expected back 16 Jan
+- **Sessegnon**: d → i — Thigh injury - Unknown return date
 - **Furlong**: d → i — Knee injury - Unknown return date
-- **Stach**: a → d — Hip injury - 75% chance of playing
-- **Okafor**: a → i — Thigh injury - Expected back 1 Jan
+- **Okafor**: d → i — Thigh injury - Expected back 1 Jan
 - **Aaronson**: a → i — Foot injury - Unknown return date
 - **Gelhardt**: i → d — Thigh injury - 50% chance of playing
-- **James**: i → d — Hamstring injury - 50% chance of playing
-- **Nmecha**: a → d — Illness - 75% chance of playing
 - **Virgil**: a → d — Knee injury - 50% chance of playing
-- **Mac Allister**: a → s — Suspended until 19 Dec
-- **Kovačić**: a → d — Unspecified injury - 75% chance of playing
 - **Martinez**: a → d — Unspecified injury - 25% chance of playing
-- **Yoro**: a → i — Hamstring injury - Unknown return date
+- **Yoro**: d → i — Hamstring injury - Unknown return date
 - **Rashford**: i → d — Hip injury - 75% chance of playing
 - **Mainoo**: a → d — Illness - 75% chance of playing
-- **Livramento**: a → i — Hamstring injury - Unknown return date
+- **Livramento**: d → i — Hamstring injury - Unknown return date
+- **Elanga**: a → d — Illness - 75% chance of playing
+- **Willock**: a → d — Illness - 75% chance of playing
 - **Igor Jesus**: a → d — Illness - 75% chance of playing
 - **Reinildo**: a → d — Unspecified injury - 75% chance of playing
 - **Sadiki**: a → d — Calf injury - 75% chance of playing
 - **Stroud**: d → i — Calf injury - Unknown return date
-- **Dedić**: a → s — Suspended until 19 Dec
-- **Barcola**: a → s — Suspended until 19 Dec
-- **Andrés**: a → s — Suspended until 20 Dec
 - **Chilwell**: a → d — Illness - 75% chance of playing
-- **Larsson**: a → i — Muscular injury - Expected back 26 Dec
+- **Larsson**: d → i — Muscular injury - Expected back 26 Dec
