@@ -66,13 +66,15 @@ _(This league doesn't use captaincy multipliers.)_
 ## Injury/Status Watch (last 7 days)
 
 - **Zubimendi**: i → d — Hamstring injury - 75% chance of playing
+- **Lindelöf**: a → d — Hamstring injury - 75% chance of playing
 - **Ajer**: a → d — Illness - 75% chance of playing
 - **Schuster**: a → i — Knock - Unknown return date
 - **Yarmoliuk**: a → d — Concussion - 75% chance of playing
 - **Furo**: i → d — Foot injury - 25% chance of playing
-- **O'Riley**: i → d — Ankle injury - 75% chance of playing
+- **Caicedo**: a → d — Back injury - 75% chance of playing
+- **Garnacho**: a → n — Ineligible to face parent club - Expected back 21 Dec
 - **Emegha**: a → d — Hamstring injury - 50% chance of playing
-- **Amenda**: i → d — Calf injury - 75% chance of playing
+- **Mingueza**: a → d — Unspecified injury - 75% chance of playing
 - **King**: d → i — Ankle injury - Expected back 16 Jan
 - **Sessegnon**: d → i — Thigh injury - Unknown return date
 - **Furlong**: d → i — Knee injury - Unknown return date
@@ -80,16 +82,16 @@ _(This league doesn't use captaincy multipliers.)_
 - **Aaronson**: a → i — Foot injury - Unknown return date
 - **Gelhardt**: i → d — Thigh injury - 50% chance of playing
 - **Virgil**: a → d — Knee injury - 50% chance of playing
-- **Martinez**: a → d — Unspecified injury - 25% chance of playing
-- **Yoro**: d → i — Hamstring injury - Unknown return date
-- **Rashford**: i → d — Hip injury - 75% chance of playing
-- **Mainoo**: a → d — Illness - 75% chance of playing
+- **De Ligt**: a → d — Unspecified injury - 75% chance of playing
+- **Cunha**: a → d — Unspecified injury - 75% chance of playing
 - **Livramento**: d → i — Hamstring injury - Unknown return date
 - **Elanga**: a → d — Illness - 75% chance of playing
 - **Willock**: a → d — Illness - 75% chance of playing
+- **Murillo**: a → s — Suspended until 27 Dec
 - **Igor Jesus**: a → d — Illness - 75% chance of playing
-- **Reinildo**: a → d — Unspecified injury - 75% chance of playing
 - **Sadiki**: a → d — Calf injury - 75% chance of playing
+- **Talbi**: a → d — Hamstring injury - 75% chance of playing
+- **Isidor**: a → d — Hamstring injury - 75% chance of playing
 - **Stroud**: d → i — Calf injury - Unknown return date
-- **Chilwell**: a → d — Illness - 75% chance of playing
+- **Goretzka**: a → d — Unspecified injury - 75% chance of playing
 - **Larsson**: d → i — Muscular injury - Expected back 26 Dec
