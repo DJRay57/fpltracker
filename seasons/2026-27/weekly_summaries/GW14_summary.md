@@ -71,21 +71,24 @@ _(This league doesn't use captaincy multipliers.)_
 - **Schuster**: a → i — Knock - Unknown return date
 - **Yarmoliuk**: a → d — Concussion - 75% chance of playing
 - **Furo**: i → d — Foot injury - 25% chance of playing
+- **Van Hecke**: a → d — Illness - 75% chance of playing
+- **Tosin**: a → d — Unspecified injury - 75% chance of playing
 - **Caicedo**: a → d — Back injury - 75% chance of playing
 - **Garnacho**: a → n — Ineligible to face parent club - Expected back 21 Dec
 - **Emegha**: a → d — Hamstring injury - 50% chance of playing
 - **Mingueza**: a → d — Unspecified injury - 75% chance of playing
 - **King**: d → i — Ankle injury - Expected back 16 Jan
 - **Sessegnon**: d → i — Thigh injury - Unknown return date
+- **McBurnie**: a → d — Thigh injury - 75% chance of playing
 - **Furlong**: d → i — Knee injury - Unknown return date
 - **Okafor**: d → i — Thigh injury - Expected back 1 Jan
 - **Aaronson**: a → i — Foot injury - Unknown return date
-- **Gelhardt**: i → d — Thigh injury - 50% chance of playing
 - **Virgil**: a → d — Knee injury - 50% chance of playing
 - **De Ligt**: a → d — Unspecified injury - 75% chance of playing
 - **Cunha**: a → d — Unspecified injury - 75% chance of playing
 - **Livramento**: d → i — Hamstring injury - Unknown return date
 - **Elanga**: a → d — Illness - 75% chance of playing
+- **Tonali**: a → d — Unspecified injury - 75% chance of playing
 - **Willock**: a → d — Illness - 75% chance of playing
 - **Murillo**: a → s — Suspended until 27 Dec
 - **Igor Jesus**: a → d — Illness - 75% chance of playing
