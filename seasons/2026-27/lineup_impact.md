@@ -1,4 +1,4 @@
-# Lineup Impact — GW13 → GW14
+# Lineup Impact — GW14 → GW15
 
 _Starting XI changes between the two most recent gameweeks (trades and plain bench/start swaps both count). Net only counts players who actually played that gameweek -- others are listed but tagged DNP and excluded._
 
@@ -6,13 +6,13 @@ _Starting XI changes between the two most recent gameweeks (trades and plain ben
 
 | Net | Manager | Changes |
 |---|---|---|
-| +12 | Greg Woodward | +Palestra (6pt), +Alysson (6pt), -Kamara (DNP), -McBurnie (DNP) |
-| +4 | Sam Wright | +Gyökeres (1pt), +Solanke (2pt), +Elvedi (8pt), -Tzolis (DNP), -Robertson (5pt), -Ajer (2pt) |
-| +2 | Ollie Felts | +Thomas-Asante (2pt), +Konsa (3pt), +O.Dango (2pt), -Kayode (2pt), -McGinn (2pt), -Flemming (1pt) |
-| +1 | Jason Parmar | +Gomez (3pt), -Van de Ven (2pt) |
-| +1 | Ash Cross | +Rice (7pt), -Giles (6pt) |
-| +1 | Andrew Hutchinson | +Petrović (1pt), +Castagne (1pt), +Enzo (3pt), +Justin (1pt), -Donnarumma (3pt), -Wissa (DNP), -Lewis-Potter (2pt), -Delap (DNP) |
-| +1 | chris Purnell | +Cherki (1pt), -Rodríguez (DNP) |
-| +1 | Elliott Bennett | +Pau (1pt), -Saliba (DNP) |
-| 0 | Alastair Michael | +Maddison (2pt), +Semenyo (3pt), -Ayari (3pt), -Georginio (2pt) |
-| -9 | Piers Black-Hawkins | +Calafiori (2pt), -O'Reilly (11pt) |
+| +19 | Andrew Hutchinson | +Donnarumma (1pt), +Lewis-Potter (9pt), +Delap (11pt), -Petrović (1pt), -Castagne (1pt), -Virgil (DNP) |
+| +12 | Ollie Felts | +Gomes (6pt), +Kayode (6pt), +Flemming (1pt), -Smith (1pt), -Okafor (DNP), -Konsa (DNP) |
+| +9 | Sam Wright | +Isidor (6pt), +Janelt (3pt), +Schade (0pt), +Gakpo (3pt), -Gyökeres (1pt), -Rayan (2pt), -King (DNP), -Matheus N. (DNP) |
+| +7 | Greg Woodward | +Sels (1pt), +Kamara (5pt), +McBurnie (4pt), -Palestra (1pt), -Barcola (DNP), -Martinez (2pt) |
+| +3 | chris Purnell | +Tarkowski (3pt), -J.Timber (DNP) |
+| +1 | Jason Parmar | +Muñoz (1pt), -Cunha (DNP) |
+| -1 | Ash Cross | +Robertson (1pt), -Rice (2pt) |
+| -2 | Alastair Michael | +Ayari (1pt), +Yeremy (3pt), +Georginio (1pt), +Hume (4pt), -Van Hecke (DNP), -Ajayi (9pt), -Strand Larsen (DNP), -Enciso (2pt) |
+| -3 | Elliott Bennett | +Horníček (6pt), +Gonzalo (1pt), +Boscagli (2pt), +Saliba (2pt), -A.Becker (6pt), -Pau (1pt), -Igor Jesus (DNP), -Kerkez (7pt) |
+| -6 | Piers Black-Hawkins | +Thiago (2pt), -Kostoulas (8pt) |
