@@ -76,7 +76,6 @@ _(This league doesn't use captaincy multipliers.)_
 - **Caicedo**: a → d — Back injury - 75% chance of playing
 - **Garnacho**: a → n — Ineligible to face parent club - Expected back 21 Dec
 - **Emegha**: a → d — Hamstring injury - 50% chance of playing
-- **Mingueza**: a → d — Unspecified injury - 75% chance of playing
 - **King**: d → i — Ankle injury - Expected back 16 Jan
 - **Sessegnon**: d → i — Thigh injury - Unknown return date
 - **McBurnie**: a → d — Thigh injury - 75% chance of playing
