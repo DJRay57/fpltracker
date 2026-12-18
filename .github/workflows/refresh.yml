@@ -50,6 +50,12 @@ jobs:
       # Point-in-time logs the API doesn't retain (injuries, ownership)
       - run: python weekly_snapshot.py
 
+      # Per-match minutes, xG and defensive stats (rebuilt once per finished
+      # gameweek) and fixture difficulty (every run). Optional extra: if the
+      # API misbehaves here, the rest of the refresh still runs.
+      - run: python player_stats.py
+        continue-on-error: true
+
       # Gameweek recaps -- idempotent between gameweeks
       - run: python weekly_summary.py
       - run: python power_rankings.py
