@@ -192,3 +192,17 @@ _Every accepted waiver move, scored from the gameweek it took effect onward: poi
 | -42 | Elliott Bennett | Livramento (10) | Ajer (52) | GW5 |
 | -53 | Ollie Felts | Sávio (11) | Manzambi (64) | GW1 |
 | -58 | Ollie Felts | David (1) | Kostoulas (59) | GW1 |
+
+## Pending
+
+_Took effect from a gameweek that hasn't been played yet -- nothing to score until it has._
+
+| Manager | In | Out | Effective |
+|---|---|---|---|
+| Ollie Felts | Anthony | Okafor | GW16 |
+| Ollie Felts | O'Nien | Lindelöf | GW16 |
+| Elliott Bennett | Fernandez-Pardo | Gonzalo | GW16 |
+| Elliott Bennett | Tzolis | Scott | GW16 |
+| Jason Parmar | Anderson | Slater | GW16 |
+| Jason Parmar | Colwill | Van de Ven | GW16 |
+| Jason Parmar | Welbeck | João Pedro | GW16 |

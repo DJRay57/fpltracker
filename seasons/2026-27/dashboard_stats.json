@@ -759,12 +759,6 @@
       "gw_points": 13
     },
     {
-      "name": "Fernandez-Pardo",
-      "position": "FWD",
-      "team": "NEW",
-      "gw_points": 13
-    },
-    {
       "name": "J.Murphy",
       "position": "MID",
       "team": "NEW",
@@ -781,6 +775,12 @@
       "position": "DEF",
       "team": "HUL",
       "gw_points": 10
+    },
+    {
+      "name": "Bruno G.",
+      "position": "MID",
+      "team": "ARS",
+      "gw_points": 9
     }
   ]
 }

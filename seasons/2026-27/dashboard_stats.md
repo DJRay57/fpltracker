@@ -64,10 +64,10 @@ _If everyone played everyone every week. Strips fixture luck out entirely; the S
 | GW15 pts | Player | Pos | Team |
 |---|---|---|---|
 | 13 | Ndoye | MID | NFO |
-| 13 | Fernandez-Pardo | FWD | NEW |
 | 11 | J.Murphy | MID | NEW |
 | 11 | Osorio | MID | CRY |
 | 10 | Giles | DEF | HUL |
+| 9 | Bruno G. | MID | ARS |
 
 ## Trophy Cabinet
 
