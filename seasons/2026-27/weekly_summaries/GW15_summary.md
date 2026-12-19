@@ -49,53 +49,46 @@ _(This league doesn't use captaincy multipliers.)_
 ## Waiver Wire Activity (last 7 days)
 
 - **ADDED**: Welbeck → Jason Parmar
-- **ADDED**: Robertson → Ash Cross
 - **ADDED**: O'Nien → Ollie Felts
-- **ADDED**: Janelt → Sam Wright
+- **ADDED**: Bruno G. → Jason Parmar
 - **ADDED**: Anderson → Jason Parmar
-- **ADDED**: Isidor → Sam Wright
 - **ADDED**: Anthony → Ollie Felts
+- **ADDED**: Van den Berg → Piers Black-Hawkins
 - **ADDED**: Colwill → Jason Parmar
 - **ADDED**: Hume → Alastair Michael
-- **ADDED**: Yeremy → Alastair Michael
-- **ADDED**: Schade → Sam Wright
-- **ADDED**: Madjo → Greg Woodward
 - **ADDED**: Fernandez-Pardo → Elliott Bennett
-- **DROPPED**: Awoniyi (was Greg Woodward)
-- **DROPPED**: Gyökeres (was Sam Wright)
+- **DROPPED**: Lindelöf (was Ollie Felts)
+- **DROPPED**: Slater (was Jason Parmar)
+- **DROPPED**: Okafor (was Ollie Felts)
+- **DROPPED**: Pedro Porro (was Piers Black-Hawkins)
 - **DROPPED**: Thomas (was Alastair Michael)
-- **DROPPED**: King (was Sam Wright)
-- **DROPPED**: Khusanov (was Ash Cross)
-- **DROPPED**: Enciso (was Alastair Michael)
+- **DROPPED**: Georginio (was Alastair Michael)
+- **DROPPED**: João Pedro (was Jason Parmar)
+- **DROPPED**: Rudoni (was Jason Parmar)
+- **DROPPED**: Van de Ven (was Jason Parmar)
+- **DROPPED**: Scott (was Elliott Bennett)
+- **DROPPED**: Gonzalo (was Elliott Bennett)
 
 ## Injury/Status Watch (last 7 days)
 
-- **Zubimendi**: i → d — Hamstring injury - 75% chance of playing
-- **Lindelöf**: a → d — Hamstring injury - 75% chance of playing
-- **Ajer**: a → d — Illness - 75% chance of playing
-- **Schuster**: a → i — Knock - Unknown return date
+- **Lindelöf**: a → i — Hamstring injury - Expected back 2 Jan
+- **Kelleher**: a → s — Suspended until 30 Dec
+- **Furo**: d → i — Foot injury - Expected back 26 Dec
 - **Tosin**: a → i — Calf injury - Unknown return date
 - **Garnacho**: a → n — Ineligible to face parent club - Expected back 21 Dec
 - **João Pedro**: i → d — Thigh injury - 75% chance of playing
 - **Emegha**: a → i — Hamstring injury - Unknown return date
+- **Doucouré**: a → d — Unspecified injury - 75% chance of playing
 - **Hackney**: a → d — Knock - 75% chance of playing
 - **Smith Rowe**: i → d — Hip injury - 75% chance of playing
-- **King**: d → i — Ankle injury - Expected back 16 Jan
-- **Sessegnon**: d → i — Thigh injury - Unknown return date
 - **Giles**: a → i — Calf injury - Expected back 26 Dec
 - **McBurnie**: a → i — Thigh injury - Unknown return date
-- **Furlong**: d → i — Knee injury - Unknown return date
-- **Gudmundsson**: a → d — Knock - 75% chance of playing
-- **Justin**: a → d — Knock - 75% chance of playing
-- **Okafor**: d → i — Thigh injury - Expected back 1 Jan
-- **Aaronson**: a → i — Foot injury - Unknown return date
-- **Calvert-Lewin**: a → d — Knock - 75% chance of playing
+- **Struijk**: a → d — Unspecified injury - 75% chance of playing
 - **Endo**: a → i — Muscular injury - Expected back 30 Jan
 - **Kovačić**: d → i — Unspecified injury - Unknown return date
 - **De Ligt**: a → d — Unspecified injury - 75% chance of playing
 - **Cunha**: a → d — Unspecified injury - 75% chance of playing
-- **Elanga**: a → d — Illness - 75% chance of playing
-- **Willock**: a → d — Illness - 75% chance of playing
+- **Burn**: a → d — Ankle injury - 75% chance of playing
 - **Murillo**: a → s — Suspended until 27 Dec
 - **Wood**: a → i — Hamstring injury - Expected back 5 Jan
 - **E.Le Fée**: i → d — Knee injury - 50% chance of playing
@@ -103,7 +96,8 @@ _(This league doesn't use captaincy multipliers.)_
 - **Talbi**: a → i — Hamstring injury - Expected back 16 Jan
 - **Isidor**: a → d — Hamstring injury - 75% chance of playing
 - **Williams-Barnett**: a → i — Fatigue - Expected back 26 Dec
-- **Goretzka**: a → d — Unspecified injury - 75% chance of playing
+- **Goretzka**: a → i — Unspecified injury - Expected back 16 Jan
 - **Ahanor**: a → i — Hamstring injury - Expected back 6 Jan
 - **Timber**: a → i — Ankle injury - Expected back 2 Jan
+- **Larsson**: i → d — Muscular injury - 75% chance of playing
 - **Browne**: a → i — Ankle injury - Unknown return date

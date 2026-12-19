@@ -67,7 +67,7 @@ _If everyone played everyone every week. Strips fixture luck out entirely; the S
 | 11 | J.Murphy | MID | NEW |
 | 11 | Osorio | MID | CRY |
 | 10 | Giles | DEF | HUL |
-| 9 | Bruno G. | MID | ARS |
+| 8 | Gudmundsson | DEF | LEE |
 
 ## Trophy Cabinet
 

@@ -206,3 +206,6 @@ _Took effect from a gameweek that hasn't been played yet -- nothing to score unt
 | Jason Parmar | Anderson | Slater | GW16 |
 | Jason Parmar | Colwill | Van de Ven | GW16 |
 | Jason Parmar | Welbeck | João Pedro | GW16 |
+| Jason Parmar | Bruno G. | Rudoni | GW16 |
+| Piers Black-Hawkins | Van den Berg | Pedro Porro | GW16 |
+| Alastair Michael | Gyökeres | Georginio | GW16 |
