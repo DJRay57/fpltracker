@@ -71,39 +71,40 @@ _(This league doesn't use captaincy multipliers.)_
 
 ## Injury/Status Watch (last 7 days)
 
-- **Lindelöf**: a → i — Hamstring injury - Expected back 2 Jan
+- **Lindelöf**: d → i — Hamstring injury - Expected back 2 Jan
 - **Scott**: a → d — Head injury - 75% chance of playing
 - **Kelleher**: a → s — Suspended until 30 Dec
 - **Furo**: d → i — Foot injury - Expected back 26 Dec
 - **Tosin**: a → i — Calf injury - Unknown return date
-- **Garnacho**: a → n — Ineligible to face parent club - Expected back 21 Dec
 - **João Pedro**: i → d — Thigh injury - 75% chance of playing
 - **Emegha**: d → i — Hamstring injury - Unknown return date
+- **Canvot**: a → d — Illness - 75% chance of playing
 - **Doucouré**: a → d — Unspecified injury - 75% chance of playing
+- **Mateta**: a → d — Thigh injury - 75% chance of playing
+- **Garner**: a → s — Suspended until 29 Dec
 - **Robinson**: a → s — Suspended until 30 Dec
 - **Smith Rowe**: i → d — Hip injury - 75% chance of playing
 - **Giles**: a → i — Calf injury - Expected back 26 Dec
 - **McBurnie**: a → i — Thigh injury - Unknown return date
+- **Davis**: a → d — Unspecified injury - 75% chance of playing
 - **Ampadu**: a → s — Suspended until 29 Dec
 - **Endo**: a → i — Muscular injury - Expected back 30 Jan
 - **Kovačić**: d → i — Unspecified injury - Unknown return date
-- **De Ligt**: a → d — Unspecified injury - 75% chance of playing
-- **Cunha**: a → d — Unspecified injury - 75% chance of playing
 - **Botman**: a → d — Back injury - 75% chance of playing
 - **Burn**: a → d — Ankle injury - 75% chance of playing
 - **Wissa**: a → s — Suspended until 30 Dec
-- **Murillo**: a → s — Suspended until 27 Dec
 - **Wood**: a → i — Hamstring injury - Expected back 5 Jan
 - **E.Le Fée**: i → d — Knee injury - 50% chance of playing
 - **Rigg**: a → d — Unspecified injury - 75% chance of playing
-- **Talbi**: a → i — Hamstring injury - Expected back 16 Jan
-- **Isidor**: a → d — Hamstring injury - 75% chance of playing
+- **Talbi**: d → i — Hamstring injury - Expected back 16 Jan
+- **Brobbey**: a → d — Hamstring injury - 75% chance of playing
 - **Charles**: a → s — Suspended until 30 Dec
 - **Araujo**: a → s — Suspended until 30 Dec
 - **Dedić**: a → d — Hamstring injury - 75% chance of playing
 - **Williams-Barnett**: a → i — Fatigue - Expected back 26 Dec
-- **Goretzka**: a → i — Unspecified injury - Expected back 16 Jan
+- **Goretzka**: d → i — Unspecified injury - Expected back 16 Jan
 - **Ahanor**: a → i — Hamstring injury - Expected back 6 Jan
+- **Chilwell**: a → d — Leg injury - 75% chance of playing
 - **Timber**: a → i — Ankle injury - Expected back 2 Jan
 - **Larsson**: i → d — Muscular injury - 75% chance of playing
 - **Browne**: a → i — Ankle injury - Unknown return date
