@@ -1,4 +1,4 @@
-# Lineup Impact — GW14 → GW15
+# Lineup Impact — GW15 → GW16
 
 _Starting XI changes between the two most recent gameweeks (trades and plain bench/start swaps both count). Net only counts players who actually played that gameweek -- others are listed but tagged DNP and excluded._
 
@@ -6,13 +6,13 @@ _Starting XI changes between the two most recent gameweeks (trades and plain ben
 
 | Net | Manager | Changes |
 |---|---|---|
-| +19 | Andrew Hutchinson | +Donnarumma (1pt), +Lewis-Potter (9pt), +Delap (11pt), -Petrović (1pt), -Castagne (1pt), -Virgil (DNP) |
-| +12 | Ollie Felts | +Gomes (6pt), +Kayode (6pt), +Flemming (1pt), -Smith (1pt), -Okafor (DNP), -Konsa (DNP) |
-| +9 | Sam Wright | +Isidor (6pt), +Janelt (3pt), +Schade (0pt), +Gakpo (3pt), -Gyökeres (1pt), -Rayan (2pt), -King (DNP), -Matheus N. (DNP) |
-| +7 | Greg Woodward | +Sels (1pt), +Kamara (5pt), +McBurnie (4pt), -Palestra (1pt), -Barcola (DNP), -Martinez (2pt) |
-| +3 | chris Purnell | +Tarkowski (3pt), -J.Timber (DNP) |
-| +1 | Jason Parmar | +Muñoz (1pt), -Cunha (DNP) |
-| -1 | Ash Cross | +Robertson (1pt), -Rice (2pt) |
-| -2 | Alastair Michael | +Ayari (1pt), +Yeremy (3pt), +Georginio (1pt), +Hume (4pt), -Van Hecke (DNP), -Ajayi (9pt), -Strand Larsen (DNP), -Enciso (2pt) |
-| -3 | Elliott Bennett | +Horníček (6pt), +Gonzalo (1pt), +Boscagli (2pt), +Saliba (2pt), -A.Becker (6pt), -Pau (1pt), -Igor Jesus (DNP), -Kerkez (7pt) |
-| -6 | Piers Black-Hawkins | +Thiago (2pt), -Kostoulas (8pt) |
+| +20 | Elliott Bennett | +Fernandez-Pardo (7pt), +Pau (8pt), +Igor Jesus (1pt), +Tzolis (6pt), -Gonzalo (1pt), -Emegha (DNP), -Scott (1pt), -Saliba (DNP) |
+| +6 | Ollie Felts | +Smith (6pt), +Anthony (2pt), +O'Nien (1pt), +Konsa (1pt), -Kayode (0pt), -Thomas-Asante (2pt), -Lindelöf (DNP), -Flemming (2pt) |
+| +5 | Ash Cross | +Bogle (7pt), -Robertson (2pt) |
+| +5 | Greg Woodward | +Barcola (5pt), -Osula (DNP) |
+| +4 | Jason Parmar | +Welbeck (2pt), +Anderson (5pt), +Bruno G. (2pt), +Colwill (0pt), -Murillo (DNP), -Marmoush (1pt), -Slater (2pt), -Rudoni (2pt) |
+| +1 | Alastair Michael | +Van Hecke (3pt), +Pickford (1pt), -Kinsky (2pt), -Georginio (1pt) |
+| +1 | Piers Black-Hawkins | +Van den Berg (0pt), +Kluivert (2pt), -Calafiori (DNP), -Pedro Porro (1pt) |
+| 0 | Sam Wright | +Rayan (1pt), +Matheus N. (1pt), +Ajer (2pt), -Isidor (DNP), -Janelt (2pt), -Solanke (2pt) |
+| -1 | Andrew Hutchinson | +Petrović (2pt), -Donnarumma (3pt) |
+| -2 | chris Purnell | +J.Timber (1pt), -Tarkowski (3pt) |

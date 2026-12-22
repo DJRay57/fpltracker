@@ -1,14 +1,14 @@
-# Dashboard Stats — GW15
+# Dashboard Stats — GW16
 
-## GW15 Results
+## GW16 Results
 
 | Home | | Score | | Away |
 |---|---|---|---|---|
-| Jason Parmar | 39 | vs | 43 | Greg Woodward |
-| Andrew Hutchinson | 63 | vs | 48 | Ash Cross |
-| chris Purnell | 53 | vs | 41 | Sam Wright |
-| Elliott Bennett | 48 | vs | 37 | Piers Black-Hawkins |
-| Ollie Felts | 44 | vs | 18 | Alastair Michael |
+| Piers Black-Hawkins | 33 | vs | 83 | Jason Parmar |
+| Sam Wright | 49 | vs | 39 | Alastair Michael |
+| Ash Cross | 52 | vs | 47 | Ollie Felts |
+| Greg Woodward | 37 | vs | 56 | Elliott Bennett |
+| Andrew Hutchinson | 40 | vs | 27 | chris Purnell |
 
 ## Left On The Bench
 
@@ -16,31 +16,31 @@ _Points scored by players the manager didn't start._
 
 | Bench pts | Manager | Worst call |
 |---|---|---|
-| 23 | Piers Black-Hawkins | Tzolakis (10 pts) |
-| 14 | Elliott Bennett | Kerkez (7 pts) |
-| 11 | Alastair Michael | Ajayi (9 pts) |
-| 10 | Ash Cross | Bogle (6 pts) |
-| 6 | Sam Wright | Henderson (4 pts) |
-| 3 | Andrew Hutchinson | Petrović (1 pts) |
-| 3 | Greg Woodward | Martinez (2 pts) |
-| 2 | Ollie Felts | Lammens (1 pts) |
-| 1 | Jason Parmar | Van de Ven (1 pts) |
-| 0 | chris Purnell | Pope (0 pts) |
+| 7 | Ash Cross | Rice (4 pts) |
+| 6 | Sam Wright | Henderson (2 pts) |
+| 6 | Ollie Felts | Lammens (2 pts) |
+| 5 | Andrew Hutchinson | Donnarumma (3 pts) |
+| 4 | Elliott Bennett | A.Becker (3 pts) |
+| 3 | Piers Black-Hawkins | Kostoulas (2 pts) |
+| 3 | chris Purnell | Tarkowski (3 pts) |
+| 3 | Alastair Michael | Kinsky (2 pts) |
+| 2 | Jason Parmar | Marmoush (1 pts) |
+| 1 | Greg Woodward | Martinez (1 pts) |
 
 ## Form Guide
 
 | Manager | Form (oldest → newest) |
 |---|---|
-| Sam Wright | W L W W W L W L W W W W W W L |
-| Jason Parmar | W W D W W W L W L W L W W W L |
-| Piers Black-Hawkins | W L W W L W W L L W L W W W L |
-| chris Purnell | W W L L W W L W W L W L W L W |
-| Ollie Felts | L L D W W L W W L W W L W L W |
-| Alastair Michael | D W W W L W L W W L W W L L L |
-| Andrew Hutchinson | D W L L W W W L L W L L L L W |
-| Greg Woodward | L L W L L L L L W L L W L W W |
-| Ash Cross | L W L L L L L W L L W L L W L |
-| Elliott Bennett | L L L L L L W L W L L L L L W |
+| Sam Wright | W L W W W L W L W W W W W W L W |
+| Jason Parmar | W W D W W W L W L W L W W W L W |
+| Piers Black-Hawkins | W L W W L W W L L W L W W W L L |
+| chris Purnell | W W L L W W L W W L W L W L W L |
+| Ollie Felts | L L D W W L W W L W W L W L W L |
+| Alastair Michael | D W W W L W L W W L W W L L L L |
+| Andrew Hutchinson | D W L L W W W L L W L L L L W W |
+| Ash Cross | L W L L L L L W L L W L L W L W |
+| Greg Woodward | L L W L L L L L W L L W L W W L |
+| Elliott Bennett | L L L L L L W L W L L L L L W W |
 
 ## All-Play-All Table
 
@@ -48,26 +48,26 @@ _If everyone played everyone every week. Strips fixture luck out entirely; the S
 
 | APA Rank | Manager | APA Pts | W-D-L | Real Rank | Swing |
 |---|---|---|---|---|---|
-| 1 | Piers Black-Hawkins | 266 | 88-2-45 | 3 | +2 |
-| 2 | Jason Parmar | 261 | 86-3-46 | 2 | 0 |
-| 3 | Sam Wright | 255 | 84-3-48 | 1 | -2 |
-| 4 | Ollie Felts | 237 | 78-3-54 | 5 | +1 |
-| 5 | chris Purnell | 206 | 68-2-65 | 4 | -1 |
-| 6 | Ash Cross | 200 | 65-5-65 | 9 | +3 |
-| 7 | Alastair Michael | 192 | 63-3-69 | 6 | -1 |
-| 8 | Andrew Hutchinson | 175 | 58-1-76 | 7 | -1 |
-| 9 | Greg Woodward | 112 | 37-1-97 | 8 | -1 |
-| 10 | Elliott Bennett | 107 | 34-5-96 | 10 | 0 |
+| 1 | Jason Parmar | 288 | 95-3-46 | 2 | +1 |
+| 2 | Sam Wright | 273 | 90-3-51 | 1 | -1 |
+| 3 | Piers Black-Hawkins | 269 | 89-2-53 | 3 | 0 |
+| 4 | Ollie Felts | 252 | 83-3-58 | 5 | +1 |
+| 5 | Ash Cross | 221 | 72-5-67 | 8 | +3 |
+| 6 | chris Purnell | 206 | 68-2-74 | 4 | -2 |
+| 7 | Alastair Michael | 201 | 66-3-75 | 6 | -1 |
+| 8 | Andrew Hutchinson | 187 | 62-1-81 | 7 | -1 |
+| 9 | Elliott Bennett | 131 | 42-5-97 | 10 | +1 |
+| 10 | Greg Woodward | 118 | 39-1-104 | 9 | -1 |
 
 ## Best Players Nobody Owns
 
-| GW15 pts | Player | Pos | Team |
+| GW16 pts | Player | Pos | Team |
 |---|---|---|---|
-| 13 | Ndoye | MID | NFO |
-| 11 | J.Murphy | MID | NEW |
-| 11 | Osorio | MID | CRY |
-| 10 | Giles | DEF | HUL |
-| 8 | Gudmundsson | DEF | LEE |
+| 13 | Osorio | MID | CRY |
+| 11 | James | MID | LEE |
+| 9 | Danso | DEF | SUN |
+| 9 | Lerma | MID | CRY |
+| 9 | I.Sangaré | MID | NFO |
 
 ## Trophy Cabinet
 
@@ -75,13 +75,13 @@ _Running totals across every finished gameweek._
 
 | Manager | Weeks topped | Weeks bottomed | Robbed blind | W-D-L |
 |---|---|---|---|---|
-| Sam Wright | 4 | 0 | 1 | 11-0-4 |
-| Jason Parmar | 2 | 0 | 0 | 10-1-4 |
-| Piers Black-Hawkins | 3 | 0 | 4 | 9-0-6 |
-| chris Purnell | 2 | 1 | 2 | 9-0-6 |
-| Ollie Felts | 2 | 0 | 1 | 8-1-6 |
-| Alastair Michael | 0 | 2 | 1 | 8-1-6 |
-| Andrew Hutchinson | 1 | 2 | 1 | 6-1-8 |
-| Greg Woodward | 0 | 3 | 0 | 5-0-10 |
-| Ash Cross | 1 | 2 | 5 | 4-0-11 |
-| Elliott Bennett | 0 | 5 | 0 | 3-0-12 |
+| Sam Wright | 4 | 0 | 1 | 12-0-4 |
+| Jason Parmar | 3 | 0 | 0 | 11-1-4 |
+| Piers Black-Hawkins | 3 | 0 | 4 | 9-0-7 |
+| chris Purnell | 2 | 2 | 2 | 9-0-7 |
+| Ollie Felts | 2 | 0 | 2 | 8-1-7 |
+| Alastair Michael | 0 | 2 | 1 | 8-1-7 |
+| Andrew Hutchinson | 1 | 2 | 1 | 7-1-8 |
+| Ash Cross | 1 | 2 | 5 | 5-0-11 |
+| Greg Woodward | 0 | 3 | 0 | 5-0-11 |
+| Elliott Bennett | 0 | 5 | 0 | 4-0-12 |
