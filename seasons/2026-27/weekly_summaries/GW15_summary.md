@@ -72,11 +72,13 @@ _(This league doesn't use captaincy multipliers.)_
 ## Injury/Status Watch (last 7 days)
 
 - **Lindelöf**: d → i — Hamstring injury - Expected back 2 Jan
+- **Gomes**: a → s — Suspended until 2 Jan
 - **Scott**: a → d — Head injury - 75% chance of playing
 - **Kelleher**: a → s — Suspended until 30 Dec
 - **Furo**: d → i — Foot injury - Expected back 26 Dec
-- **Tosin**: a → i — Calf injury - Unknown return date
-- **João Pedro**: i → d — Thigh injury - 75% chance of playing
+- **Tosin**: d → i — Calf injury - Unknown return date
+- **Colwill**: a → s — Suspended until 30 Dec
+- **Gittens**: a → d — Unspecified injury - 75% chance of playing
 - **Emegha**: d → i — Hamstring injury - Unknown return date
 - **Canvot**: a → d — Illness - 75% chance of playing
 - **Doucouré**: a → d — Unspecified injury - 75% chance of playing
@@ -85,8 +87,9 @@ _(This league doesn't use captaincy multipliers.)_
 - **Robinson**: a → s — Suspended until 30 Dec
 - **Smith Rowe**: i → d — Hip injury - 75% chance of playing
 - **Giles**: a → i — Calf injury - Expected back 26 Dec
-- **McBurnie**: a → i — Thigh injury - Unknown return date
-- **Davis**: a → d — Unspecified injury - 75% chance of playing
+- **McBurnie**: d → i — Thigh injury - Unknown return date
+- **Davis**: a → d — Illness - 75% chance of playing
+- **Philogene**: a → d — Illness - 75% chance of playing
 - **Ampadu**: a → s — Suspended until 29 Dec
 - **Endo**: a → i — Muscular injury - Expected back 30 Jan
 - **Kovačić**: d → i — Unspecified injury - Unknown return date

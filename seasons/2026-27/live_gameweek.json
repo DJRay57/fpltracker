@@ -1,18 +1,18 @@
 {
-  "state": "live",
-  "sigma": 2.97,
+  "state": "done",
+  "sigma": 3.02,
   "team_rho": 0.1,
   "gameweek": 16,
-  "updated_at": "2026-12-21T18:26:11+00:00",
+  "updated_at": "2026-12-22T02:29:59+00:00",
   "fixtures_total": 10,
-  "fixtures_finished": 9,
-  "fixtures_started": 9,
-  "players_to_play": 12,
+  "fixtures_finished": 10,
+  "fixtures_started": 10,
+  "players_to_play": 0,
   "fixtures": [
     {
-      "home_win": 1.0,
+      "home_win": 0.0,
       "draw": 0.0,
-      "away_win": 99.0,
+      "away_win": 100.0,
       "home": "Piers Black-Hawkins",
       "home_team": "Really Kick FC",
       "home_current": 33,
@@ -23,12 +23,12 @@
       "home_high": 33,
       "away": "Jason Parmar",
       "away_team": "Pain in Diaz",
-      "away_current": 81,
-      "away_to_play": 2,
-      "away_projection": 86.1,
-      "away_to_come": 5.1,
+      "away_current": 83,
+      "away_to_play": 0,
+      "away_projection": 83.0,
+      "away_to_come": 0.0,
       "away_low": 83,
-      "away_high": 91
+      "away_high": 83
     },
     {
       "home_win": 100.0,
@@ -52,85 +52,110 @@
       "away_high": 39
     },
     {
-      "home_win": 3.0,
-      "draw": 3.0,
-      "away_win": 94.0,
+      "home_win": 100.0,
+      "draw": 0.0,
+      "away_win": 0.0,
       "home": "Ash Cross",
       "home_team": "H\u00f8jbjerg\u2019s packet",
-      "home_current": 45,
-      "home_to_play": 1,
-      "home_projection": 47.3,
-      "home_to_come": 2.3,
-      "home_low": 46,
-      "home_high": 51,
+      "home_current": 52,
+      "home_to_play": 0,
+      "home_projection": 52.0,
+      "home_to_come": 0.0,
+      "home_low": 52,
+      "home_high": 52,
       "away": "Ollie Felts",
       "away_team": "FLASHMOB MRCAKEBREAD",
-      "away_current": 49,
-      "away_to_play": 1,
-      "away_projection": 53.4,
-      "away_to_come": 4.4,
-      "away_low": 51,
-      "away_high": 59
+      "away_current": 47,
+      "away_to_play": 0,
+      "away_projection": 47.0,
+      "away_to_come": 0.0,
+      "away_low": 47,
+      "away_high": 47
     },
     {
-      "home_win": 2.0,
-      "draw": 1.0,
-      "away_win": 97.0,
+      "home_win": 0.0,
+      "draw": 0.0,
+      "away_win": 100.0,
       "home": "Greg Woodward",
       "home_team": "Sxci_Scorpion_69",
-      "home_current": 16,
-      "home_to_play": 4,
-      "home_projection": 29.1,
-      "home_to_come": 13.1,
-      "home_low": 22,
+      "home_current": 37,
+      "home_to_play": 0,
+      "home_projection": 37.0,
+      "home_to_come": 0.0,
+      "home_low": 37,
       "home_high": 37,
       "away": "Elliott Bennett",
       "away_team": "You're Toast FC",
-      "away_current": 37,
-      "away_to_play": 2,
-      "away_projection": 43.8,
-      "away_to_come": 6.8,
-      "away_low": 40,
-      "away_high": 49
+      "away_current": 56,
+      "away_to_play": 0,
+      "away_projection": 56.0,
+      "away_to_come": 0.0,
+      "away_low": 56,
+      "away_high": 56
     },
     {
-      "home_win": 99.0,
+      "home_win": 100.0,
       "draw": 0.0,
-      "away_win": 1.0,
+      "away_win": 0.0,
       "home": "Andrew Hutchinson",
       "home_team": "Inter Da Pub",
-      "home_current": 38,
-      "home_to_play": 1,
-      "home_projection": 41.1,
-      "home_to_come": 3.1,
-      "home_low": 39,
-      "home_high": 45,
+      "home_current": 40,
+      "home_to_play": 0,
+      "home_projection": 40.0,
+      "home_to_come": 0.0,
+      "home_low": 40,
+      "home_high": 40,
       "away": "chris Purnell",
       "away_team": "Gary fishcake  fc",
-      "away_current": 25,
-      "away_to_play": 1,
-      "away_projection": 29.5,
-      "away_to_come": 4.5,
+      "away_current": 27,
+      "away_to_play": 0,
+      "away_projection": 27.0,
+      "away_to_come": 0.0,
       "away_low": 27,
-      "away_high": 34
+      "away_high": 27
     }
   ],
   "managers": [
     {
       "manager": "Jason Parmar",
       "team_name": "Pain in Diaz",
-      "current": 81,
-      "official": 81,
-      "to_play": 2,
-      "projection": 86.1,
+      "current": 83,
+      "official": 83,
+      "to_play": 0,
+      "projection": 83.0,
       "proj_low": 83,
-      "proj_high": 91,
-      "to_come": 5.1,
+      "proj_high": 83,
+      "to_come": 0.0,
       "auto_subbed": [],
-      "yet_to_play": [
-        "Colwill",
-        "Welbeck"
-      ]
+      "yet_to_play": []
+    },
+    {
+      "manager": "Elliott Bennett",
+      "team_name": "You're Toast FC",
+      "current": 56,
+      "official": 48,
+      "to_play": 0,
+      "projection": 56.0,
+      "proj_low": 56,
+      "proj_high": 56,
+      "to_come": 0.0,
+      "auto_subbed": [
+        "Saliba"
+      ],
+      "yet_to_play": []
+    },
+    {
+      "manager": "Ash Cross",
+      "team_name": "H\u00f8jbjerg\u2019s packet",
+      "current": 52,
+      "official": 52,
+      "to_play": 0,
+      "projection": 52.0,
+      "proj_low": 52,
+      "proj_high": 52,
+      "to_come": 0.0,
+      "auto_subbed": [],
+      "yet_to_play": []
     },
     {
       "manager": "Sam Wright",
@@ -148,32 +173,28 @@
     {
       "manager": "Ollie Felts",
       "team_name": "FLASHMOB MRCAKEBREAD",
-      "current": 49,
-      "official": 49,
-      "to_play": 1,
-      "projection": 53.4,
-      "proj_low": 51,
-      "proj_high": 59,
-      "to_come": 4.4,
+      "current": 47,
+      "official": 47,
+      "to_play": 0,
+      "projection": 47.0,
+      "proj_low": 47,
+      "proj_high": 47,
+      "to_come": 0.0,
       "auto_subbed": [],
-      "yet_to_play": [
-        "Gomes"
-      ]
+      "yet_to_play": []
     },
     {
-      "manager": "Ash Cross",
-      "team_name": "H\u00f8jbjerg\u2019s packet",
-      "current": 45,
-      "official": 45,
-      "to_play": 1,
-      "projection": 47.3,
-      "proj_low": 46,
-      "proj_high": 51,
-      "to_come": 2.3,
+      "manager": "Andrew Hutchinson",
+      "team_name": "Inter Da Pub",
+      "current": 40,
+      "official": 40,
+      "to_play": 0,
+      "projection": 40.0,
+      "proj_low": 40,
+      "proj_high": 40,
+      "to_come": 0.0,
       "auto_subbed": [],
-      "yet_to_play": [
-        "Suzuki"
-      ]
+      "yet_to_play": []
     },
     {
       "manager": "Alastair Michael",
@@ -191,43 +212,25 @@
       "yet_to_play": []
     },
     {
-      "manager": "Andrew Hutchinson",
-      "team_name": "Inter Da Pub",
-      "current": 38,
-      "official": 38,
-      "to_play": 1,
-      "projection": 41.1,
-      "proj_low": 39,
-      "proj_high": 45,
-      "to_come": 3.1,
-      "auto_subbed": [],
-      "yet_to_play": [
-        "Rogers"
-      ]
-    },
-    {
-      "manager": "Elliott Bennett",
-      "team_name": "You're Toast FC",
+      "manager": "Greg Woodward",
+      "team_name": "Sxci_Scorpion_69",
       "current": 37,
-      "official": 36,
-      "to_play": 2,
-      "projection": 43.8,
-      "proj_low": 40,
-      "proj_high": 49,
-      "to_come": 6.8,
+      "official": 37,
+      "to_play": 0,
+      "projection": 37.0,
+      "proj_low": 37,
+      "proj_high": 37,
+      "to_come": 0.0,
       "auto_subbed": [
-        "Saliba"
+        "McBurnie"
       ],
-      "yet_to_play": [
-        "Manzambi",
-        "Palmer"
-      ]
+      "yet_to_play": []
     },
     {
       "manager": "Piers Black-Hawkins",
       "team_name": "Really Kick FC",
       "current": 33,
-      "official": 32,
+      "official": 31,
       "to_play": 0,
       "projection": 33.0,
       "proj_low": 33,
@@ -241,37 +244,15 @@
     {
       "manager": "chris Purnell",
       "team_name": "Gary fishcake  fc",
-      "current": 25,
-      "official": 25,
-      "to_play": 1,
-      "projection": 29.5,
+      "current": 27,
+      "official": 27,
+      "to_play": 0,
+      "projection": 27.0,
       "proj_low": 27,
-      "proj_high": 34,
-      "to_come": 4.5,
+      "proj_high": 27,
+      "to_come": 0.0,
       "auto_subbed": [],
-      "yet_to_play": [
-        "N.Jackson"
-      ]
-    },
-    {
-      "manager": "Greg Woodward",
-      "team_name": "Sxci_Scorpion_69",
-      "current": 16,
-      "official": 16,
-      "to_play": 4,
-      "projection": 29.1,
-      "proj_low": 22,
-      "proj_high": 37,
-      "to_come": 13.1,
-      "auto_subbed": [
-        "McBurnie"
-      ],
-      "yet_to_play": [
-        "Acheampong",
-        "Alysson",
-        "Kamara",
-        "Neto"
-      ]
+      "yet_to_play": []
     }
   ]
 }
