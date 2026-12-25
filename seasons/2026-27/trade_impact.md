@@ -215,3 +215,4 @@ _Took effect from a gameweek that hasn't been played yet -- nothing to score unt
 | Alastair Michael | Scott | Ayari | GW17 |
 | Sam Wright | McGinn | Schade | GW17 |
 | Jason Parmar | Gonzalo | Marmoush | GW17 |
+| Andrew Hutchinson | Georginio | Wissa | GW17 |
