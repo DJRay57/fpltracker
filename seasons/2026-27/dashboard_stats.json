@@ -764,12 +764,6 @@
   ],
   "free_agents": [
     {
-      "name": "Osorio",
-      "position": "MID",
-      "team": "CRY",
-      "gw_points": 13
-    },
-    {
       "name": "James",
       "position": "MID",
       "team": "LEE",
@@ -792,6 +786,12 @@
       "position": "MID",
       "team": "NFO",
       "gw_points": 9
+    },
+    {
+      "name": "Maatsen",
+      "position": "DEF",
+      "team": "AVL",
+      "gw_points": 8
     }
   ]
 }

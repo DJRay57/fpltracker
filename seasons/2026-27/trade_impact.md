@@ -202,3 +202,16 @@ _Every accepted waiver move, scored from the gameweek it took effect onward: poi
 | -48 | Ash Cross | Bijol (12) | Mukiele (60) | GW2 |
 | -60 | Ollie Felts | David (1) | Kostoulas (61) | GW1 |
 | -64 | Ollie Felts | Sávio (11) | Manzambi (75) | GW1 |
+
+## Pending
+
+_Took effect from a gameweek that hasn't been played yet -- nothing to score until it has._
+
+| Manager | In | Out | Effective |
+|---|---|---|---|
+| Elliott Bennett | João Pedro | Igor Jesus | GW17 |
+| Greg Woodward | Rudoni | Kudus | GW17 |
+| Ollie Felts | Osorio | Gomes | GW17 |
+| Alastair Michael | Scott | Ayari | GW17 |
+| Sam Wright | McGinn | Schade | GW17 |
+| Jason Parmar | Gonzalo | Marmoush | GW17 |

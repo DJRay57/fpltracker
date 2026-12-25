@@ -48,36 +48,22 @@ _(This league doesn't use captaincy multipliers.)_
 
 ## Waiver Wire Activity (last 7 days)
 
-- **ADDED**: Welbeck → Jason Parmar
-- **ADDED**: O'Nien → Ollie Felts
+- **ADDED**: McGinn → Sam Wright
 - **ADDED**: Bruno G. → Jason Parmar
-- **ADDED**: Anderson → Jason Parmar
 - **ADDED**: Gyökeres → Alastair Michael
-- **ADDED**: Tzolis → Elliott Bennett
-- **ADDED**: Anthony → Ollie Felts
 - **ADDED**: Van den Berg → Piers Black-Hawkins
-- **ADDED**: Colwill → Jason Parmar
-- **ADDED**: Fernandez-Pardo → Elliott Bennett
-- **DROPPED**: Lindelöf (was Ollie Felts)
-- **DROPPED**: Slater (was Jason Parmar)
-- **DROPPED**: Okafor (was Ollie Felts)
+- **ADDED**: Osorio → Ollie Felts
 - **DROPPED**: Pedro Porro (was Piers Black-Hawkins)
 - **DROPPED**: Georginio (was Alastair Michael)
-- **DROPPED**: João Pedro (was Jason Parmar)
-- **DROPPED**: Rudoni (was Jason Parmar)
-- **DROPPED**: Van de Ven (was Jason Parmar)
-- **DROPPED**: Scott (was Elliott Bennett)
-- **DROPPED**: Gonzalo (was Elliott Bennett)
 
 ## Injury/Status Watch (last 7 days)
 
 - **Lindelöf**: d → i — Hamstring injury - Expected back 2 Jan
 - **Gomes**: a → s — Suspended until 2 Jan
 - **Kelleher**: a → s — Suspended until 30 Dec
-- **Tosin**: d → i — Calf injury - Expected back 6 Jan
+- **Furo**: i → d — Foot injury - 75% chance of playing
 - **Colwill**: a → s — Suspended until 30 Dec
 - **Gittens**: a → d — Unspecified injury - 75% chance of playing
-- **Emegha**: d → i — Hamstring injury - Unknown return date
 - **Rudoni**: a → d — Shoulder injury - 75% chance of playing
 - **Doucouré**: a → d — Unspecified injury - 75% chance of playing
 - **Strand Larsen**: a → d — Ankle injury - 75% chance of playing
@@ -85,28 +71,19 @@ _(This league doesn't use captaincy multipliers.)_
 - **Garner**: a → s — Suspended until 29 Dec
 - **Robinson**: a → s — Suspended until 30 Dec
 - **Coyle**: a → i — Concussion - Expected back 29 Dec
-- **Giles**: a → d — Calf injury - 50% chance of playing
-- **McBurnie**: d → i — Thigh injury - Unknown return date
-- **Gudmundsson**: a → d — Groin injury - 50% chance of playing
+- **Giles**: i → d — Calf injury - 50% chance of playing
 - **Stach**: a → d — Knock - 50% chance of playing
 - **Okafor**: i → d — Thigh injury - 50% chance of playing
 - **Ampadu**: a → s — Suspended until 29 Dec
 - **Leoni**: i → d — Knee injury - 50% chance of playing
-- **Kovačić**: d → i — Unspecified injury - Unknown return date
 - **Burn**: a → d — Ankle injury - 50% chance of playing
 - **Wissa**: a → s — Suspended until 30 Dec
 - **McAtee**: i → d — Hamstring injury - 75% chance of playing
 - **Dominguez**: i → d — Muscular injury - 75% chance of playing
-- **Wood**: a → i — Hamstring injury - Expected back 5 Jan
-- **E.Le Fée**: i → d — Knee injury - 50% chance of playing
-- **Rigg**: a → d — Unspecified injury - 75% chance of playing
-- **Talbi**: d → i — Hamstring injury - Expected back 16 Jan
 - **Brobbey**: a → i — Unspecified injury - Unknown return date
 - **Charles**: a → s — Suspended until 30 Dec
 - **Araujo**: a → s — Suspended until 30 Dec
 - **Dedić**: a → d — Hamstring injury - 75% chance of playing
 - **Goretzka**: d → i — Unspecified injury - Expected back 16 Jan
-- **Ahanor**: a → i — Hamstring injury - Expected back 6 Jan
 - **Chilwell**: a → i — Calf injury - Unknown return date
-- **Timber**: a → i — Ankle injury - Expected back 2 Jan
 - **Bahoya**: a → d — Groin injury - 75% chance of playing

@@ -63,11 +63,11 @@ _If everyone played everyone every week. Strips fixture luck out entirely; the S
 
 | GW16 pts | Player | Pos | Team |
 |---|---|---|---|
-| 13 | Osorio | MID | CRY |
 | 11 | James | MID | LEE |
 | 9 | Danso | DEF | SUN |
 | 9 | Lerma | MID | CRY |
 | 9 | I.Sangaré | MID | NFO |
+| 8 | Maatsen | DEF | AVL |
 
 ## Trophy Cabinet
 
