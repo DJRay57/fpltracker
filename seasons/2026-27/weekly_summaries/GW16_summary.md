@@ -49,34 +49,37 @@ _(This league doesn't use captaincy multipliers.)_
 ## Waiver Wire Activity (last 7 days)
 
 - **ADDED**: McGinn → Sam Wright
-- **ADDED**: Bruno G. → Jason Parmar
-- **ADDED**: Gyökeres → Alastair Michael
-- **ADDED**: Van den Berg → Piers Black-Hawkins
+- **ADDED**: Georginio → Andrew Hutchinson
+- **ADDED**: João Pedro → Elliott Bennett
+- **ADDED**: Rudoni → Greg Woodward
+- **ADDED**: Scott → Alastair Michael
+- **ADDED**: Gonzalo → Jason Parmar
 - **ADDED**: Osorio → Ollie Felts
-- **DROPPED**: Pedro Porro (was Piers Black-Hawkins)
-- **DROPPED**: Georginio (was Alastair Michael)
+- **DROPPED**: Wissa (was Andrew Hutchinson)
+- **DROPPED**: Marmoush (was Jason Parmar)
+- **DROPPED**: Gomes (was Ollie Felts)
+- **DROPPED**: Kudus (was Greg Woodward)
+- **DROPPED**: Igor Jesus (was Elliott Bennett)
+- **DROPPED**: Ayari (was Alastair Michael)
+- **DROPPED**: Schade (was Sam Wright)
 
 ## Injury/Status Watch (last 7 days)
 
-- **Lindelöf**: d → i — Hamstring injury - Expected back 2 Jan
+- **Alysson**: a → d — Unspecified injury - 75% chance of playing
 - **Gomes**: a → s — Suspended until 2 Jan
-- **Kelleher**: a → s — Suspended until 30 Dec
 - **Furo**: i → d — Foot injury - 75% chance of playing
 - **Colwill**: a → s — Suspended until 30 Dec
 - **Gittens**: a → d — Unspecified injury - 75% chance of playing
 - **Rudoni**: a → d — Shoulder injury - 75% chance of playing
-- **Doucouré**: a → d — Unspecified injury - 75% chance of playing
 - **Strand Larsen**: a → d — Ankle injury - 75% chance of playing
 - **Mateta**: a → i — Hamstring injury - Unknown return date
 - **Garner**: a → s — Suspended until 29 Dec
 - **Robinson**: a → s — Suspended until 30 Dec
 - **Coyle**: a → i — Concussion - Expected back 29 Dec
 - **Giles**: i → d — Calf injury - 50% chance of playing
+- **Gudmundsson**: a → d — Groin injury - 50% chance of playing
 - **Stach**: a → d — Knock - 50% chance of playing
-- **Okafor**: i → d — Thigh injury - 50% chance of playing
-- **Ampadu**: a → s — Suspended until 29 Dec
 - **Leoni**: i → d — Knee injury - 50% chance of playing
-- **Burn**: a → d — Ankle injury - 50% chance of playing
 - **Wissa**: a → s — Suspended until 30 Dec
 - **McAtee**: i → d — Hamstring injury - 75% chance of playing
 - **Dominguez**: i → d — Muscular injury - 75% chance of playing
@@ -84,6 +87,4 @@ _(This league doesn't use captaincy multipliers.)_
 - **Charles**: a → s — Suspended until 30 Dec
 - **Araujo**: a → s — Suspended until 30 Dec
 - **Dedić**: a → d — Hamstring injury - 75% chance of playing
-- **Goretzka**: d → i — Unspecified injury - Expected back 16 Jan
 - **Chilwell**: a → i — Calf injury - Unknown return date
-- **Bahoya**: a → d — Groin injury - 75% chance of playing
