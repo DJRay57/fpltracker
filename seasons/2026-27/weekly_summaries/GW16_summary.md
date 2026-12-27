@@ -67,24 +67,26 @@ _(This league doesn't use captaincy multipliers.)_
 
 - **Alysson**: a → d — Unspecified injury - 75% chance of playing
 - **Gomes**: a → s — Suspended until 2 Jan
+- **Truffert**: a → s — Suspended until 2 Jan
 - **Furo**: i → d — Foot injury - 75% chance of playing
 - **Colwill**: a → s — Suspended until 30 Dec
-- **Gittens**: a → d — Unspecified injury - 75% chance of playing
-- **Rudoni**: a → d — Shoulder injury - 75% chance of playing
 - **Strand Larsen**: a → d — Ankle injury - 75% chance of playing
 - **Mateta**: a → i — Hamstring injury - Unknown return date
-- **Garner**: a → s — Suspended until 29 Dec
-- **Robinson**: a → s — Suspended until 30 Dec
+- **Grealish**: a → n — Ineligible to face parent club - Expected back 1 Jan
 - **Coyle**: a → i — Concussion - Expected back 29 Dec
 - **Giles**: i → d — Calf injury - 50% chance of playing
+- **Emersonn**: a → d — Unspecified injury - 75% chance of playing
 - **Gudmundsson**: a → d — Groin injury - 50% chance of playing
 - **Stach**: a → d — Knock - 50% chance of playing
-- **Leoni**: i → d — Knee injury - 50% chance of playing
-- **Wissa**: a → s — Suspended until 30 Dec
-- **McAtee**: i → d — Hamstring injury - 75% chance of playing
+- **Kerkez**: a → s — Suspended until 2 Jan
+- **Gakpo**: a → d — Unspecified injury - 75% chance of playing
+- **Thiaw**: a → d — Head injury - 75% chance of playing
 - **Dominguez**: i → d — Muscular injury - 75% chance of playing
-- **Brobbey**: a → i — Unspecified injury - Unknown return date
-- **Charles**: a → s — Suspended until 30 Dec
-- **Araujo**: a → s — Suspended until 30 Dec
-- **Dedić**: a → d — Hamstring injury - 75% chance of playing
+- **Meunier**: a → d — Muscular injury - 25% chance of playing
+- **N.Angulo**: a → s — Suspended until 2 Jan
+- **Brobbey**: d → i — Unspecified injury - Unknown return date
+- **Mendy**: a → d — Thigh injury - 75% chance of playing
+- **Gourna-Douath**: a → s — Suspended until 2 Jan
+- **Barcola**: a → d — Unspecified injury - 75% chance of playing
 - **Chilwell**: a → i — Calf injury - Unknown return date
+- **Norton-Cuffy**: a → s — Suspended until 2 Jan

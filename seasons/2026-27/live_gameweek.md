@@ -1,6 +1,6 @@
 # Live Gameweek — GW17
 
-_State: live. 6 of 10 matches finished. Updated 2026-12-26 21:15 UTC._
+_State: live. 7 of 10 matches finished. Updated 2026-12-27 15:48 UTC._
 
 _Scores are computed from the live player feed and include provisional bonus, so they can run ahead of the official league table, which settles later._
 
@@ -10,23 +10,23 @@ _Win chances come from simulating the players still to play, drawing their score
 
 | Home | Now | Proj | Win% | Draw% | Away | Now | Proj | Win% |
 |---|---|---|---|---|---|---|---|---|
-| Jason Parmar | 22 | 36.5 | 91% | 2% | Andrew Hutchinson | 12 | 25.6 | 7% |
-| chris Purnell | 18 | 27.7 | 85% | 3% | Greg Woodward | 7 | 20.1 | 12% |
-| Elliott Bennett | 28 | 35.2 | 29% | 6% | Ash Cross | 27 | 38.6 | 65% |
-| Ollie Felts | 43 | 51.1 | 99% | 0% | Sam Wright | 30 | 33.4 | 1% |
-| Alastair Michael | 38 | 48.3 | 87% | 3% | Piers Black-Hawkins | 33 | 41.8 | 10% |
+| Jason Parmar | 28 | 36.1 | 94% | 2% | Andrew Hutchinson | 21 | 26.5 | 4% |
+| chris Purnell | 19 | 28.0 | 99% | 0% | Greg Woodward | 15 | 16.9 | 1% |
+| Elliott Bennett | 53 | 57.3 | 99% | 0% | Ash Cross | 27 | 36.8 | 1% |
+| Ollie Felts | 44 | 50.2 | 99% | 0% | Sam Wright | 31 | 34.5 | 1% |
+| Alastair Michael | 38 | 46.1 | 73% | 6% | Piers Black-Hawkins | 33 | 42.5 | 21% |
 
 ## Live Scores
 
 | Manager | Now | Projection | Players left |
 |---|---|---|---|
-| Ollie Felts | 43 | 51.1 | 4 |
-| Alastair Michael | 38 | 48.3 | 4 |
-| Piers Black-Hawkins | 33 | 41.8 | 3 |
-| Sam Wright | 30 | 33.4 | 1 |
-| Elliott Bennett | 28 | 35.2 | 7 |
-| Ash Cross | 27 | 38.6 | 4 |
-| Jason Parmar | 22 | 36.5 | 7 |
-| chris Purnell | 18 | 27.7 | 5 |
-| Andrew Hutchinson | 12 | 25.6 | 6 |
-| Greg Woodward | 7 | 20.1 | 5 |
+| Elliott Bennett | 53 | 57.3 | 5 |
+| Ollie Felts | 44 | 50.2 | 2 |
+| Alastair Michael | 38 | 46.1 | 3 |
+| Piers Black-Hawkins | 33 | 42.5 | 3 |
+| Sam Wright | 31 | 34.5 | 1 |
+| Jason Parmar | 28 | 36.1 | 4 |
+| Ash Cross | 27 | 36.8 | 3 |
+| Andrew Hutchinson | 21 | 26.5 | 3 |
+| chris Purnell | 19 | 28.0 | 3 |
+| Greg Woodward | 15 | 16.9 | 5 |
