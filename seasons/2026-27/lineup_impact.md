@@ -1,4 +1,4 @@
-# Lineup Impact — GW15 → GW16
+# Lineup Impact — GW16 → GW17
 
 _Starting XI changes between the two most recent gameweeks (trades and plain bench/start swaps both count). Net only counts players who actually played that gameweek -- others are listed but tagged DNP and excluded._
 
@@ -6,13 +6,13 @@ _Starting XI changes between the two most recent gameweeks (trades and plain ben
 
 | Net | Manager | Changes |
 |---|---|---|
-| +20 | Elliott Bennett | +Fernandez-Pardo (7pt), +Pau (8pt), +Igor Jesus (1pt), +Tzolis (6pt), -Gonzalo (1pt), -Emegha (DNP), -Scott (1pt), -Saliba (DNP) |
-| +6 | Ollie Felts | +Smith (6pt), +Anthony (2pt), +O'Nien (1pt), +Konsa (1pt), -Kayode (0pt), -Thomas-Asante (2pt), -Lindelöf (DNP), -Flemming (2pt) |
-| +5 | Ash Cross | +Bogle (7pt), -Robertson (2pt) |
-| +5 | Greg Woodward | +Barcola (5pt), -Osula (DNP) |
-| +4 | Jason Parmar | +Welbeck (2pt), +Anderson (5pt), +Bruno G. (2pt), +Colwill (0pt), -Murillo (DNP), -Marmoush (1pt), -Slater (2pt), -Rudoni (2pt) |
-| +1 | Alastair Michael | +Van Hecke (3pt), +Pickford (1pt), -Kinsky (2pt), -Georginio (1pt) |
-| +1 | Piers Black-Hawkins | +Van den Berg (0pt), +Kluivert (2pt), -Calafiori (DNP), -Pedro Porro (1pt) |
-| 0 | Sam Wright | +Rayan (1pt), +Matheus N. (1pt), +Ajer (2pt), -Isidor (DNP), -Janelt (2pt), -Solanke (2pt) |
-| -1 | Andrew Hutchinson | +Petrović (2pt), -Donnarumma (3pt) |
-| -2 | chris Purnell | +J.Timber (1pt), -Tarkowski (3pt) |
+| +20 | Elliott Bennett | +A.Becker (2pt), +João Pedro (17pt), +Saliba (4pt), -Pau (DNP), -Igor Jesus (1pt), -Horníček (2pt) |
+| +9 | Ollie Felts | +Kayode (6pt), +Thomas-Asante (4pt), +Osorio (1pt), -Smith (2pt), -Gomes (DNP), -Konsa (DNP) |
+| +7 | Sam Wright | +Janelt (3pt), +McGinn (3pt), +Solanke (2pt), -Matheus N. (DNP), -Schade (1pt), -Gakpo (DNP) |
+| +2 | Ash Cross | +Rice (2pt), -Mateta (DNP) |
+| +2 | Andrew Hutchinson | +Donnarumma (3pt), +Castagne (2pt), -Petrović (3pt), -Araujo (DNP) |
+| +1 | Jason Parmar | +Murillo (1pt), +Gonzalo (0pt), -Bruno G. (DNP), -Colwill (DNP) |
+| +1 | Greg Woodward | +Osula (1pt), +Martinez (3pt), +Madjo (1pt), +Rudoni (DNP), -Kudus (3pt), -Sels (1pt), -Alysson (DNP), -McBurnie (DNP) |
+| 0 | chris Purnell | No lineup changes |
+| -1 | Piers Black-Hawkins | +Calafiori (0pt), +Kostoulas (11pt), -Szoboszlai (10pt), -Guéhi (2pt) |
+| -3 | Alastair Michael | +Gyökeres (1pt), +Scott (2pt), -Ayari (6pt), -Emersonn (DNP) |

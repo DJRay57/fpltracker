@@ -1,11 +1,11 @@
-# Gameweek 17 Predictions
+# Gameweek 18 Predictions
 
-_Projected starting XI score = 50% season PPG so far + 50% current squad's summed `ep_next`. Win/draw/loss comes from simulating each side player by player, drawing on what comparable players actually scored across GW1-16 (3520 performances), widened to match how much scores have actually moved about in this league (11 pts a week) -- a rough guide, not a forecast, especially this early in the season._
+_Projected starting XI score = 50% season PPG so far + 50% current squad's summed `ep_next`. Win/draw/loss comes from simulating each side player by player, drawing on what comparable players actually scored across GW1-17 (3740 performances), widened to match how much scores have actually moved about in this league (11 pts a week) -- a rough guide, not a forecast, especially this early in the season._
 
 | Home | Proj | Win% | Draw% | Proj | Away | Win% |
 |---|---|---|---|---|---|---|
-| Jason Parmar | 49.4 | 77% | 2% | 36.9 | Andrew Hutchinson | 21% |
-| chris Purnell | 35.7 | 59% | 3% | 31.3 | Greg Woodward | 38% |
-| Elliott Bennett | 35.6 | 35% | 2% | 40.9 | Ash Cross | 63% |
-| Ollie Felts | 43.4 | 66% | 2% | 36.3 | Sam Wright | 32% |
-| Alastair Michael | 38.9 | 39% | 3% | 43.2 | Piers Black-Hawkins | 58% |
+| chris Purnell | 34.9 | 22% | 2% | 46.6 | Jason Parmar | 76% |
+| Elliott Bennett | 35.5 | 48% | 3% | 35.7 | Andrew Hutchinson | 49% |
+| Ollie Felts | 44.9 | 80% | 2% | 30.2 | Greg Woodward | 18% |
+| Alastair Michael | 39.8 | 42% | 2% | 42.6 | Ash Cross | 56% |
+| Piers Black-Hawkins | 41.4 | 64% | 2% | 35.1 | Sam Wright | 34% |

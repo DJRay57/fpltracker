@@ -1,5 +1,5 @@
 {
-  "gameweek": 16,
+  "gameweek": 17,
   "finished_gameweeks": [
     1,
     2,
@@ -16,150 +16,82 @@
     13,
     14,
     15,
-    16
+    16,
+    17
   ],
   "results": [
     {
-      "home": "Piers Black-Hawkins",
-      "home_team": "Really Kick FC",
-      "home_pts": 33,
-      "away": "Jason Parmar",
-      "away_team": "Pain in Diaz",
-      "away_pts": 83,
-      "winner": "away",
-      "margin": 50
+      "home": "Jason Parmar",
+      "home_team": "Pain in Diaz",
+      "home_pts": 30,
+      "away": "Andrew Hutchinson",
+      "away_team": "Inter Da Pub",
+      "away_pts": 23,
+      "winner": "home",
+      "margin": 7
     },
     {
-      "home": "Sam Wright",
-      "home_team": "Middle court virgins",
+      "home": "chris Purnell",
+      "home_team": "Gary fishcake  fc",
+      "home_pts": 29,
+      "away": "Greg Woodward",
+      "away_team": "Sxci_Scorpion_69",
+      "away_pts": 15,
+      "winner": "home",
+      "margin": 14
+    },
+    {
+      "home": "Elliott Bennett",
+      "home_team": "You're Toast FC",
+      "home_pts": 63,
+      "away": "Ash Cross",
+      "away_team": "H\u00f8jbjerg\u2019s packet",
+      "away_pts": 36,
+      "winner": "home",
+      "margin": 27
+    },
+    {
+      "home": "Ollie Felts",
+      "home_team": "FLASHMOB MRCAKEBREAD",
       "home_pts": 49,
-      "away": "Alastair Michael",
-      "away_team": "Shabbos Sly Boys",
-      "away_pts": 39,
+      "away": "Sam Wright",
+      "away_team": "Middle court virgins",
+      "away_pts": 37,
       "winner": "home",
-      "margin": 10
+      "margin": 12
     },
     {
-      "home": "Ash Cross",
-      "home_team": "H\u00f8jbjerg\u2019s packet",
-      "home_pts": 52,
-      "away": "Ollie Felts",
-      "away_team": "FLASHMOB MRCAKEBREAD",
-      "away_pts": 47,
+      "home": "Alastair Michael",
+      "home_team": "Shabbos Sly Boys",
+      "home_pts": 45,
+      "away": "Piers Black-Hawkins",
+      "away_team": "Really Kick FC",
+      "away_pts": 37,
       "winner": "home",
-      "margin": 5
-    },
-    {
-      "home": "Greg Woodward",
-      "home_team": "Sxci_Scorpion_69",
-      "home_pts": 37,
-      "away": "Elliott Bennett",
-      "away_team": "You're Toast FC",
-      "away_pts": 56,
-      "winner": "away",
-      "margin": 19
-    },
-    {
-      "home": "Andrew Hutchinson",
-      "home_team": "Inter Da Pub",
-      "home_pts": 40,
-      "away": "chris Purnell",
-      "away_team": "Gary fishcake  fc",
-      "away_pts": 27,
-      "winner": "home",
-      "margin": 13
+      "margin": 8
     }
   ],
   "managers": [
     {
-      "manager": "Sam Wright",
-      "team_name": "Middle court virgins",
-      "xi": 49,
-      "bench": 6,
-      "bench_detail": [
-        [
-          "Henderson",
-          2
-        ],
-        [
-          "Janelt",
-          2
-        ],
-        [
-          "Solanke",
-          2
-        ],
-        [
-          "Isidor",
-          0
-        ]
-      ],
-      "form": [
-        "W",
-        "L",
-        "W",
-        "W",
-        "W",
-        "L",
-        "W",
-        "L",
-        "W",
-        "W",
-        "W",
-        "W",
-        "W",
-        "W",
-        "L",
-        "W"
-      ],
-      "real_rank": 1,
-      "real_pts": 36,
-      "pts_for": 706,
-      "apa_rank": 2,
-      "apa_pts": 273,
-      "apa_record": [
-        90,
-        3,
-        51
-      ],
-      "luck": -1,
-      "trophies": {
-        "topped": 4,
-        "bottomed": 0,
-        "robbed": 1,
-        "won": 12,
-        "lost": 4,
-        "drew": 0
-      },
-      "waiver": {
-        "avg": 8.3,
-        "windows": 17,
-        "best": 3,
-        "latest": 10,
-        "gw1": 3
-      },
-      "bench_season": 75
-    },
-    {
       "manager": "Jason Parmar",
       "team_name": "Pain in Diaz",
-      "xi": 83,
-      "bench": 2,
+      "xi": 30,
+      "bench": 7,
       "bench_detail": [
         [
-          "Marmoush",
-          1
+          "Walton",
+          7
         ],
         [
           "Cunha",
-          1
-        ],
-        [
-          "Walton",
           0
         ],
         [
-          "Murillo",
+          "Bruno G.",
+          0
+        ],
+        [
+          "Colwill",
           0
         ]
       ],
@@ -179,56 +111,57 @@
         "W",
         "W",
         "L",
+        "W",
         "W"
       ],
-      "real_rank": 2,
-      "real_pts": 34,
-      "pts_for": 764,
+      "real_rank": 1,
+      "real_pts": 37,
+      "pts_for": 794,
       "apa_rank": 1,
-      "apa_pts": 288,
+      "apa_pts": 297,
       "apa_record": [
-        95,
+        98,
         3,
-        46
+        52
       ],
-      "luck": 1,
+      "luck": 0,
       "trophies": {
         "topped": 3,
         "bottomed": 0,
         "robbed": 0,
-        "won": 11,
+        "won": 12,
         "lost": 4,
         "drew": 1
       },
       "waiver": {
         "avg": 9.2,
-        "windows": 17,
+        "windows": 18,
         "best": 5,
-        "latest": 9,
+        "latest": 10,
         "gw1": 5
       },
-      "bench_season": 115
+      "bench_season": 122
     },
     {
-      "manager": "Piers Black-Hawkins",
-      "team_name": "Really Kick FC",
-      "xi": 33,
-      "bench": 3,
+      "manager": "Sam Wright",
+      "team_name": "Middle court virgins",
+      "xi": 37,
+      "bench": 5,
       "bench_detail": [
         [
-          "Kostoulas",
-          2
+          "Henderson",
+          4
         ],
         [
-          "O'Reilly",
+          "Isidor",
           1
         ],
         [
-          "Tzolakis",
+          "Gakpo",
           0
         ],
         [
-          "Calafiori",
+          "Matheus N.",
           0
         ]
       ],
@@ -237,67 +170,68 @@
         "L",
         "W",
         "W",
-        "L",
-        "W",
-        "W",
-        "L",
-        "L",
         "W",
         "L",
         "W",
+        "L",
+        "W",
+        "W",
+        "W",
+        "W",
         "W",
         "W",
         "L",
+        "W",
         "L"
       ],
-      "real_rank": 3,
-      "real_pts": 27,
-      "pts_for": 737,
-      "apa_rank": 3,
-      "apa_pts": 269,
+      "real_rank": 2,
+      "real_pts": 36,
+      "pts_for": 743,
+      "apa_rank": 2,
+      "apa_pts": 289,
       "apa_record": [
-        89,
-        2,
-        53
+        95,
+        4,
+        54
       ],
       "luck": 0,
       "trophies": {
-        "topped": 3,
+        "topped": 4,
         "bottomed": 0,
-        "robbed": 4,
-        "won": 9,
-        "lost": 7,
+        "robbed": 2,
+        "won": 12,
+        "lost": 5,
         "drew": 0
       },
       "waiver": {
-        "avg": 6.8,
-        "windows": 17,
-        "best": 2,
-        "latest": 8,
-        "gw1": 2
+        "avg": 8.3,
+        "windows": 18,
+        "best": 3,
+        "latest": 9,
+        "gw1": 3
       },
-      "bench_season": 176
+      "bench_season": 80
     },
     {
       "manager": "chris Purnell",
       "team_name": "Gary fishcake  fc",
-      "xi": 27,
-      "bench": 3,
+      "xi": 29,
+      "bench": 1,
       "bench_detail": [
         [
-          "Tarkowski",
-          3
+          "Rodr\u00edguez",
+          1
         ],
         [
           "Pope",
           0
         ],
         [
-          "Rodr\u00edguez",
+          "Saka",
           0
         ],
         [
-          "Saka",
+          "Tarkowski",
           0
         ]
       ],
@@ -317,48 +251,49 @@
         "W",
         "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "real_rank": 4,
-      "real_pts": 27,
-      "pts_for": 622,
-      "apa_rank": 6,
-      "apa_pts": 206,
+      "real_rank": 3,
+      "real_pts": 30,
+      "pts_for": 651,
+      "apa_rank": 7,
+      "apa_pts": 212,
       "apa_record": [
-        68,
+        70,
         2,
-        74
+        81
       ],
-      "luck": -2,
+      "luck": -4,
       "trophies": {
         "topped": 2,
         "bottomed": 2,
         "robbed": 2,
-        "won": 9,
+        "won": 10,
         "lost": 7,
         "drew": 0
       },
       "waiver": {
-        "avg": 6.8,
-        "windows": 17,
+        "avg": 6.9,
+        "windows": 18,
         "best": 5,
-        "latest": 7,
+        "latest": 8,
         "gw1": 8
       },
-      "bench_season": 18
+      "bench_season": 19
     },
     {
       "manager": "Ollie Felts",
       "team_name": "FLASHMOB MRCAKEBREAD",
-      "xi": 47,
-      "bench": 6,
+      "xi": 49,
+      "bench": 11,
       "bench_detail": [
         [
           "Lammens",
-          2
+          7
         ],
         [
-          "Thomas-Asante",
+          "Smith",
           2
         ],
         [
@@ -366,7 +301,7 @@
           2
         ],
         [
-          "Kayode",
+          "Konsa",
           0
         ]
       ],
@@ -386,56 +321,57 @@
         "W",
         "L",
         "W",
-        "L"
+        "L",
+        "W"
       ],
-      "real_rank": 5,
-      "real_pts": 25,
-      "pts_for": 681,
+      "real_rank": 4,
+      "real_pts": 28,
+      "pts_for": 730,
       "apa_rank": 4,
-      "apa_pts": 252,
+      "apa_pts": 276,
       "apa_record": [
-        83,
+        91,
         3,
-        58
+        59
       ],
-      "luck": 1,
+      "luck": 0,
       "trophies": {
         "topped": 2,
         "bottomed": 0,
         "robbed": 2,
-        "won": 8,
+        "won": 9,
         "lost": 7,
         "drew": 1
       },
       "waiver": {
-        "avg": 4.8,
-        "windows": 17,
+        "avg": 4.9,
+        "windows": 18,
         "best": 2,
-        "latest": 6,
+        "latest": 7,
         "gw1": 10
       },
-      "bench_season": 85
+      "bench_season": 96
     },
     {
       "manager": "Alastair Michael",
       "team_name": "Shabbos Sly Boys",
-      "xi": 39,
-      "bench": 3,
+      "xi": 45,
+      "bench": 15,
       "bench_detail": [
         [
           "Kinsky",
-          2
+          10
         ],
         [
           "Ajayi",
-          1
-        ],
-        [
-          "Gy\u00f6keres",
-          0
+          4
         ],
         [
           "Strand Larsen",
+          1
+        ],
+        [
+          "Emersonn",
           0
         ]
       ],
@@ -455,56 +391,127 @@
         "L",
         "L",
         "L",
-        "L"
+        "L",
+        "W"
       ],
-      "real_rank": 6,
-      "real_pts": 25,
-      "pts_for": 634,
-      "apa_rank": 7,
-      "apa_pts": 201,
+      "real_rank": 5,
+      "real_pts": 28,
+      "pts_for": 679,
+      "apa_rank": 6,
+      "apa_pts": 222,
       "apa_record": [
-        66,
+        73,
         3,
-        75
+        77
       ],
       "luck": -1,
       "trophies": {
         "topped": 0,
         "bottomed": 2,
         "robbed": 1,
-        "won": 8,
+        "won": 9,
         "lost": 7,
         "drew": 1
       },
       "waiver": {
-        "avg": 7.4,
-        "windows": 17,
+        "avg": 7.3,
+        "windows": 18,
         "best": 4,
-        "latest": 5,
+        "latest": 6,
         "gw1": 4
       },
-      "bench_season": 102
+      "bench_season": 117
+    },
+    {
+      "manager": "Piers Black-Hawkins",
+      "team_name": "Really Kick FC",
+      "xi": 37,
+      "bench": 17,
+      "bench_detail": [
+        [
+          "Szoboszlai",
+          10
+        ],
+        [
+          "Tzolakis",
+          4
+        ],
+        [
+          "Gu\u00e9hi",
+          2
+        ],
+        [
+          "O'Reilly",
+          1
+        ]
+      ],
+      "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "L",
+        "W",
+        "W",
+        "L",
+        "L",
+        "W",
+        "L",
+        "W",
+        "W",
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "real_rank": 6,
+      "real_pts": 27,
+      "pts_for": 774,
+      "apa_rank": 3,
+      "apa_pts": 285,
+      "apa_record": [
+        94,
+        3,
+        56
+      ],
+      "luck": 3,
+      "trophies": {
+        "topped": 3,
+        "bottomed": 0,
+        "robbed": 4,
+        "won": 9,
+        "lost": 8,
+        "drew": 0
+      },
+      "waiver": {
+        "avg": 6.7,
+        "windows": 18,
+        "best": 2,
+        "latest": 5,
+        "gw1": 2
+      },
+      "bench_season": 193
     },
     {
       "manager": "Andrew Hutchinson",
       "team_name": "Inter Da Pub",
-      "xi": 40,
-      "bench": 5,
+      "xi": 23,
+      "bench": 3,
       "bench_detail": [
         [
-          "Donnarumma",
+          "Petrovi\u0107",
           3
         ],
         [
-          "Castagne",
-          2
+          "Georginio",
+          0
         ],
         [
           "Virgil",
           0
         ],
         [
-          "Wissa",
+          "Araujo",
           0
         ]
       ],
@@ -524,17 +531,18 @@
         "L",
         "L",
         "W",
-        "W"
+        "W",
+        "L"
       ],
       "real_rank": 7,
       "real_pts": 22,
-      "pts_for": 598,
+      "pts_for": 621,
       "apa_rank": 8,
-      "apa_pts": 187,
+      "apa_pts": 190,
       "apa_record": [
-        62,
+        63,
         1,
-        81
+        89
       ],
       "luck": -1,
       "trophies": {
@@ -542,38 +550,38 @@
         "bottomed": 2,
         "robbed": 1,
         "won": 7,
-        "lost": 8,
+        "lost": 9,
         "drew": 1
       },
       "waiver": {
         "avg": 4.6,
-        "windows": 17,
+        "windows": 18,
         "best": 4,
         "latest": 4,
         "gw1": 6
       },
-      "bench_season": 144
+      "bench_season": 147
     },
     {
       "manager": "Ash Cross",
       "team_name": "H\u00f8jbjerg\u2019s packet",
-      "xi": 52,
-      "bench": 7,
+      "xi": 36,
+      "bench": 6,
       "bench_detail": [
         [
-          "Rice",
-          4
-        ],
-        [
-          "Robertson",
-          2
-        ],
-        [
           "Roefs",
-          1
+          6
         ],
         [
           "Brobbey",
+          0
+        ],
+        [
+          "Mateta",
+          0
+        ],
+        [
+          "Robertson",
           0
         ]
       ],
@@ -593,17 +601,18 @@
         "L",
         "W",
         "L",
-        "W"
+        "W",
+        "L"
       ],
       "real_rank": 8,
       "real_pts": 15,
-      "pts_for": 668,
+      "pts_for": 704,
       "apa_rank": 5,
-      "apa_pts": 221,
+      "apa_pts": 233,
       "apa_record": [
-        72,
+        76,
         5,
-        67
+        72
       ],
       "luck": 3,
       "trophies": {
@@ -611,96 +620,27 @@
         "bottomed": 2,
         "robbed": 5,
         "won": 5,
-        "lost": 11,
+        "lost": 12,
         "drew": 0
       },
       "waiver": {
         "avg": 3.4,
-        "windows": 17,
+        "windows": 18,
         "best": 2,
         "latest": 3,
         "gw1": 9
       },
-      "bench_season": 89
-    },
-    {
-      "manager": "Greg Woodward",
-      "team_name": "Sxci_Scorpion_69",
-      "xi": 37,
-      "bench": 1,
-      "bench_detail": [
-        [
-          "Martinez",
-          1
-        ],
-        [
-          "Osula",
-          0
-        ],
-        [
-          "Palestra",
-          0
-        ],
-        [
-          "Madjo",
-          0
-        ]
-      ],
-      "form": [
-        "L",
-        "L",
-        "W",
-        "L",
-        "L",
-        "L",
-        "L",
-        "L",
-        "W",
-        "L",
-        "L",
-        "W",
-        "L",
-        "W",
-        "W",
-        "L"
-      ],
-      "real_rank": 9,
-      "real_pts": 15,
-      "pts_for": 534,
-      "apa_rank": 10,
-      "apa_pts": 118,
-      "apa_record": [
-        39,
-        1,
-        104
-      ],
-      "luck": -1,
-      "trophies": {
-        "topped": 0,
-        "bottomed": 3,
-        "robbed": 0,
-        "won": 5,
-        "lost": 11,
-        "drew": 0
-      },
-      "waiver": {
-        "avg": 2.0,
-        "windows": 17,
-        "best": 1,
-        "latest": 2,
-        "gw1": 7
-      },
-      "bench_season": 119
+      "bench_season": 95
     },
     {
       "manager": "Elliott Bennett",
       "team_name": "You're Toast FC",
-      "xi": 56,
-      "bench": 4,
+      "xi": 63,
+      "bench": 3,
       "bench_detail": [
         [
-          "A.Becker",
-          3
+          "Horn\u00ed\u010dek",
+          2
         ],
         [
           "Kerkez",
@@ -711,7 +651,7 @@
           0
         ],
         [
-          "Saliba",
+          "Pau",
           0
         ]
       ],
@@ -731,67 +671,138 @@
         "L",
         "L",
         "W",
+        "W",
         "W"
       ],
-      "real_rank": 10,
-      "real_pts": 12,
-      "pts_for": 559,
+      "real_rank": 9,
+      "real_pts": 15,
+      "pts_for": 622,
       "apa_rank": 9,
-      "apa_pts": 131,
+      "apa_pts": 158,
       "apa_record": [
-        42,
+        51,
         5,
         97
       ],
-      "luck": 1,
+      "luck": 0,
       "trophies": {
-        "topped": 0,
+        "topped": 1,
         "bottomed": 5,
         "robbed": 0,
-        "won": 4,
+        "won": 5,
         "lost": 12,
         "drew": 0
       },
       "waiver": {
         "avg": 1.6,
-        "windows": 17,
+        "windows": 18,
         "best": 1,
-        "latest": 1,
+        "latest": 2,
         "gw1": 1
       },
-      "bench_season": 113
+      "bench_season": 116
+    },
+    {
+      "manager": "Greg Woodward",
+      "team_name": "Sxci_Scorpion_69",
+      "xi": 15,
+      "bench": 1,
+      "bench_detail": [
+        [
+          "Sels",
+          1
+        ],
+        [
+          "Palestra",
+          0
+        ],
+        [
+          "Alysson",
+          0
+        ],
+        [
+          "McBurnie",
+          0
+        ]
+      ],
+      "form": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "L",
+        "L",
+        "L",
+        "L",
+        "W",
+        "L",
+        "L",
+        "W",
+        "L",
+        "W",
+        "W",
+        "L",
+        "L"
+      ],
+      "real_rank": 10,
+      "real_pts": 15,
+      "pts_for": 549,
+      "apa_rank": 10,
+      "apa_pts": 118,
+      "apa_record": [
+        39,
+        1,
+        113
+      ],
+      "luck": 0,
+      "trophies": {
+        "topped": 0,
+        "bottomed": 4,
+        "robbed": 0,
+        "won": 5,
+        "lost": 12,
+        "drew": 0
+      },
+      "waiver": {
+        "avg": 1.9,
+        "windows": 18,
+        "best": 1,
+        "latest": 1,
+        "gw1": 7
+      },
+      "bench_season": 120
     }
   ],
   "free_agents": [
     {
-      "name": "James",
+      "name": "N.Angulo",
       "position": "MID",
-      "team": "LEE",
+      "team": "SUN",
+      "gw_points": 12
+    },
+    {
+      "name": "Ouattara",
+      "position": "DEF",
+      "team": "IPS",
       "gw_points": 11
     },
     {
-      "name": "Danso",
+      "name": "Gusto",
       "position": "DEF",
+      "team": "CHE",
+      "gw_points": 10
+    },
+    {
+      "name": "Sadiki",
+      "position": "MID",
       "team": "SUN",
-      "gw_points": 9
+      "gw_points": 10
     },
     {
-      "name": "Lerma",
+      "name": "J.Murphy",
       "position": "MID",
-      "team": "CRY",
+      "team": "NEW",
       "gw_points": 9
-    },
-    {
-      "name": "I.Sangar\u00e9",
-      "position": "MID",
-      "team": "NFO",
-      "gw_points": 9
-    },
-    {
-      "name": "Maatsen",
-      "position": "DEF",
-      "team": "AVL",
-      "gw_points": 8
     }
   ]
 }
