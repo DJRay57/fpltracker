@@ -4,8 +4,8 @@ _Projected starting XI score = 50% season PPG so far + 50% current squad's summe
 
 | Home | Proj | Win% | Draw% | Proj | Away | Win% |
 |---|---|---|---|---|---|---|
-| chris Purnell | 34.9 | 22% | 2% | 46.6 | Jason Parmar | 76% |
-| Elliott Bennett | 35.5 | 48% | 3% | 35.7 | Andrew Hutchinson | 49% |
-| Ollie Felts | 44.9 | 81% | 2% | 30.0 | Greg Woodward | 17% |
-| Alastair Michael | 39.8 | 42% | 2% | 42.6 | Ash Cross | 56% |
-| Piers Black-Hawkins | 41.4 | 64% | 2% | 35.1 | Sam Wright | 34% |
+| chris Purnell | 34.5 | 20% | 2% | 47.8 | Jason Parmar | 78% |
+| Elliott Bennett | 36.5 | 52% | 2% | 35.6 | Andrew Hutchinson | 46% |
+| Ollie Felts | 45.2 | 82% | 2% | 29.8 | Greg Woodward | 16% |
+| Alastair Michael | 40.7 | 45% | 2% | 42.2 | Ash Cross | 53% |
+| Piers Black-Hawkins | 42.1 | 60% | 2% | 37.9 | Sam Wright | 38% |

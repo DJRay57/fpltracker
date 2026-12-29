@@ -220,3 +220,9 @@ _Took effect from a gameweek that hasn't been played yet -- nothing to score unt
 | Alastair Michael | Hinshelwood | Scott | GW18 |
 | Jason Parmar | Rúben | Muñoz | GW18 |
 | Greg Woodward | Ansah | Osula | GW18 |
+| Sam Wright | Dalot | Matheus N. | GW18 |
+| Sam Wright | Gudmundsson | Truffert | GW18 |
+| Sam Wright | Ayari | Rayan | GW18 |
+| Sam Wright | Buendía | Ayari | GW18 |
+| Sam Wright | J.Murphy | Buendía | GW18 |
+| Ollie Felts | Struijk | Smith | GW18 |
