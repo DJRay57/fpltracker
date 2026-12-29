@@ -57,6 +57,7 @@ _(This league doesn't use captaincy multipliers.)_
 - **ADDED**: Hinshelwood → Alastair Michael
 - **ADDED**: Gonzalo → Jason Parmar
 - **ADDED**: Osorio → Ollie Felts
+- **ADDED**: Ansah → Greg Woodward
 - **DROPPED**: Wissa (was Andrew Hutchinson)
 - **DROPPED**: Marmoush (was Jason Parmar)
 - **DROPPED**: Gomes (was Ollie Felts)
@@ -68,9 +69,9 @@ _(This league doesn't use captaincy multipliers.)_
 ## Injury/Status Watch (last 7 days)
 
 - **Alysson**: a → d — Unspecified injury - 75% chance of playing
-- **Gomes**: a → s — Suspended until 2 Jan
 - **Truffert**: a → s — Suspended until 2 Jan
 - **Furo**: i → d — Foot injury - 75% chance of playing
+- **João Pedro**: a → d — Knee injury - 75% chance of playing
 - **Muñoz**: a → d — Knee injury - 75% chance of playing
 - **Mateta**: d → i — Hamstring injury - Unknown return date
 - **Grealish**: a → n — Ineligible to face parent club - Expected back 1 Jan

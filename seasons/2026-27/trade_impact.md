@@ -219,3 +219,4 @@ _Took effect from a gameweek that hasn't been played yet -- nothing to score unt
 | Elliott Bennett | Rashford | Ndiaye | GW18 |
 | Alastair Michael | Hinshelwood | Scott | GW18 |
 | Jason Parmar | Rúben | Muñoz | GW18 |
+| Greg Woodward | Ansah | Osula | GW18 |
