@@ -48,9 +48,13 @@ _(This league doesn't use captaincy multipliers.)_
 
 ## Waiver Wire Activity (last 7 days)
 
+- **ADDED**: J.Murphy → Sam Wright
 - **ADDED**: McGinn → Sam Wright
 - **ADDED**: Rúben → Jason Parmar
 - **ADDED**: Rashford → Elliott Bennett
+- **ADDED**: Dalot → Sam Wright
+- **ADDED**: Struijk → Ollie Felts
+- **ADDED**: Gudmundsson → Sam Wright
 - **ADDED**: Georginio → Andrew Hutchinson
 - **ADDED**: João Pedro → Elliott Bennett
 - **ADDED**: Rudoni → Greg Woodward
@@ -58,42 +62,48 @@ _(This league doesn't use captaincy multipliers.)_
 - **ADDED**: Gonzalo → Jason Parmar
 - **ADDED**: Osorio → Ollie Felts
 - **ADDED**: Ansah → Greg Woodward
+- **DROPPED**: Smith (was Ollie Felts)
 - **DROPPED**: Wissa (was Andrew Hutchinson)
+- **DROPPED**: Muñoz (was Jason Parmar)
 - **DROPPED**: Marmoush (was Jason Parmar)
+- **DROPPED**: Ndiaye (was Elliott Bennett)
 - **DROPPED**: Gomes (was Ollie Felts)
 - **DROPPED**: Kudus (was Greg Woodward)
+- **DROPPED**: Matheus N. (was Sam Wright)
 - **DROPPED**: Igor Jesus (was Elliott Bennett)
+- **DROPPED**: Truffert (was Sam Wright)
+- **DROPPED**: Rayan (was Sam Wright)
 - **DROPPED**: Ayari (was Alastair Michael)
 - **DROPPED**: Schade (was Sam Wright)
+- **DROPPED**: Osula (was Greg Woodward)
 
 ## Injury/Status Watch (last 7 days)
 
+- **Lindelöf**: i → d — Hamstring injury - 50% chance of playing
 - **Alysson**: a → d — Unspecified injury - 75% chance of playing
 - **Truffert**: a → s — Suspended until 2 Jan
+- **Jensen**: a → i — Knock - Unknown return date
 - **Furo**: i → d — Foot injury - 75% chance of playing
+- **Palestra**: a → i — Unspecified injury - Unknown return date
 - **João Pedro**: a → d — Knee injury - 75% chance of playing
 - **Muñoz**: a → d — Knee injury - 75% chance of playing
 - **Mateta**: d → i — Hamstring injury - Unknown return date
-- **Grealish**: a → n — Ineligible to face parent club - Expected back 1 Jan
-- **Coyle**: a → d — Concussion - 25% chance of playing
-- **Giles**: i → d — Calf injury - 50% chance of playing
-- **Emersonn**: a → d — Unspecified injury - 75% chance of playing
-- **Gudmundsson**: a → d — Groin injury - 50% chance of playing
-- **Stach**: a → d — Knock - 50% chance of playing
 - **Kerkez**: a → s — Suspended until 2 Jan
 - **Gakpo**: a → d — Unspecified injury - 75% chance of playing
+- **Marmoush**: a → n — Ineligible to face parent club - Expected back 6 Jan
 - **Dorgu**: a → d — Knock - 75% chance of playing
-- **Cunha**: a → d — Unspecified injury - 75% chance of playing
+- **Cunha**: a → d — Unspecified injury - 50% chance of playing
+- **Mount**: a → d — Unspecified injury - 75% chance of playing
+- **Zirkzee**: a → d — Illness - 75% chance of playing
 - **Thiaw**: a → d — Head injury - 75% chance of playing
+- **Tonali**: a → d — Illness - 75% chance of playing
 - **Jair Cunha**: a → d — Knee injury - 75% chance of playing
-- **Dubravka**: a → i — Unspecified injury - Expected back 3 Jan
+- **Austin**: a → i — Calf injury - Unknown return date
+- **Dubravka**: a → i — Knee injury - Expected back 3 Jan
+- **Kudus**: a → d — Knee injury - 75% chance of playing
 - **Meunier**: a → d — Muscular injury - 25% chance of playing
 - **N.Angulo**: a → s — Suspended until 2 Jan
-- **Brobbey**: d → i — Unspecified injury - Unknown return date
 - **Schlager**: a → d — Knee injury - 75% chance of playing
 - **Yirenkyi**: a → s — Suspended until 2 Jan
 - **Mendy**: a → d — Thigh injury - 75% chance of playing
-- **Gourna-Douath**: a → s — Suspended until 2 Jan
 - **Barcola**: a → d — Unspecified injury - 75% chance of playing
-- **Chilwell**: d → i — Calf injury - Unknown return date
-- **Norton-Cuffy**: a → s — Suspended until 2 Jan

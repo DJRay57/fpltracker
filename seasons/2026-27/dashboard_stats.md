@@ -67,7 +67,7 @@ _If everyone played everyone every week. Strips fixture luck out entirely; the S
 | 11 | Ouattara | DEF | IPS |
 | 10 | Gusto | DEF | CHE |
 | 10 | Sadiki | MID | SUN |
-| 9 | J.Murphy | MID | NEW |
+| 9 | Tielemans | MID | MUN |
 
 ## Trophy Cabinet
 
