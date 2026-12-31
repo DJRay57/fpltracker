@@ -1,16 +1,16 @@
-# Season Projection (through GW17, 5,000 simulations)
+# Season Projection (through GW18, 5,000 simulations)
 
-_Monte Carlo simulation. Gameweeks already played are exact. For the rest, each trial first draws how good every manager actually is -- after 17 gameweeks the table is 59% signal, so that is mostly guesswork and the simulation treats it that way. A squad's current edge decays as squads churn and stops counting at the GW24 re-draft, when everyone starts again._
+_Monte Carlo simulation. Gameweeks already played are exact. For the rest, each trial first draws how good every manager actually is -- after 18 gameweeks the table is 61% signal, so that is mostly guesswork and the simulation treats it that way. A squad's current edge decays as squads churn and stops counting at the GW24 re-draft, when everyone starts again._
 
 | Manager | Expected Finish | Top 3 | Mid | Bottom 3 |
 |---|---|---|---|---|
-| Jason Parmar | 1.5 | 96% | 4% | 0% |
-| Sam Wright | 3.1 | 64% | 35% | 1% |
-| Piers Black-Hawkins | 3.5 | 55% | 44% | 1% |
-| Ollie Felts | 3.6 | 50% | 49% | 1% |
-| Alastair Michael | 4.8 | 23% | 71% | 6% |
-| chris Purnell | 6.0 | 8% | 73% | 19% |
-| Andrew Hutchinson | 7.1 | 2% | 53% | 45% |
-| Ash Cross | 7.3 | 2% | 48% | 50% |
-| Elliott Bennett | 8.5 | 0% | 19% | 81% |
-| Greg Woodward | 9.5 | 0% | 3% | 97% |
+| Jason Parmar | 1.4 | 97% | 3% | 0% |
+| Piers Black-Hawkins | 2.6 | 79% | 20% | 0% |
+| Sam Wright | 3.2 | 65% | 35% | 1% |
+| Ollie Felts | 4.3 | 33% | 64% | 4% |
+| Alastair Michael | 5.3 | 15% | 75% | 10% |
+| chris Purnell | 6.4 | 5% | 68% | 27% |
+| Andrew Hutchinson | 6.6 | 4% | 63% | 33% |
+| Ash Cross | 7.4 | 1% | 46% | 52% |
+| Elliott Bennett | 8.6 | 0% | 18% | 82% |
+| Greg Woodward | 9.2 | 0% | 9% | 91% |

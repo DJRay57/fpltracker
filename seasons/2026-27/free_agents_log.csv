@@ -84046,3 +84046,698 @@ snapshot_date,gameweek,player_id,player_name,position,ownership_status,owner_ent
 2026-12-30,18,641,Ansah,FWD,o,12371,Greg Woodward,False
 2026-12-30,18,646,Flemming,FWD,o,46122,Ollie Felts,False
 2026-12-30,18,649,Fernandez-Pardo,FWD,o,41339,Elliott Bennett,False
+2026-12-31,18,414,Heaton,GKP,a,,,False
+2026-12-31,18,58,Forster,GKP,a,,,False
+2026-12-31,18,111,Steele,GKP,a,,,False
+2026-12-31,18,302,Button,GKP,a,,,False
+2026-12-31,18,64,Smith,DEF,a,,,False
+2026-12-31,18,101,Henderson,MID,a,,,False
+2026-12-31,18,325,Darlow,GKP,a,,,False
+2026-12-31,18,490,Wood,FWD,a,,,False
+2026-12-31,18,497,Dubravka,GKP,a,,,False
+2026-12-31,18,29,M.Bizot,GKP,a,,,False
+2026-12-31,18,108,Wilson,FWD,a,,,False
+2026-12-31,18,266,Cairney,MID,a,,,False
+2026-12-31,18,448,Burn,DEF,a,,,False
+2026-12-31,18,178,Bidwell,DEF,a,,,False
+2026-12-31,18,443,Gillespie,GKP,a,,,False
+2026-12-31,18,116,Dunk,DEF,a,,,False
+2026-12-31,18,544,Xhaka,MID,a,,,False
+2026-12-31,18,251,Lecomte,GKP,a,,,False
+2026-12-31,18,46,Barkley,MID,a,,,False
+2026-12-31,18,406,Kovačić,MID,a,,,False
+2026-12-31,18,541,Meunier,DEF,a,,,False
+2026-12-31,18,418,Maguire,DEF,a,,,False
+2026-12-31,18,30,Digne,DEF,a,,,False
+2026-12-31,18,289,Crooks,MID,a,,,False
+2026-12-31,18,274,Butland,GKP,a,,,False
+2026-12-31,18,540,Masuaku,DEF,a,,,False
+2026-12-31,18,231,Keane,DEF,a,,,False
+2026-12-31,18,423,Shaw,DEF,a,,,False
+2026-12-31,18,212,Hughes,MID,a,,,False
+2026-12-31,18,277,Egan,DEF,a,,,False
+2026-12-31,18,147,Tosin,DEF,a,,,False
+2026-12-31,18,2,Arrizabalaga,GKP,a,,,False
+2026-12-31,18,172,Wilson,GKP,a,,,False
+2026-12-31,18,74,Brooks,MID,a,,,False
+2026-12-31,18,301,Palmer,GKP,a,,,False
+2026-12-31,18,238,Grealish,MID,a,,,False
+2026-12-31,18,508,Davies,DEF,a,,,False
+2026-12-31,18,446,Schär,DEF,a,,,False
+2026-12-31,18,199,Benitez,GKP,a,,,False
+2026-12-31,18,386,Bettinelli,GKP,a,,,False
+2026-12-31,18,21,Nørgaard,MID,a,,,False
+2026-12-31,18,501,Danso,DEF,a,,,False
+2026-12-31,18,228,King,GKP,a,,,False
+2026-12-31,18,320,Akpom,FWD,a,,,False
+2026-12-31,18,33,Mings,DEF,a,,,False
+2026-12-31,18,311,Burns,MID,a,,,False
+2026-12-31,18,213,Lerma,MID,a,,,False
+2026-12-31,18,261,Iwobi,MID,a,,,False
+2026-12-31,18,270,Reed,MID,a,,,False
+2026-12-31,18,260,Wilson,MID,a,,,False
+2026-12-31,18,408,Phillips,MID,a,,,False
+2026-12-31,18,71,Cook,MID,a,,,False
+2026-12-31,18,352,Woodman,GKP,a,,,False
+2026-12-31,18,75,Christie,MID,a,,,False
+2026-12-31,18,374,Endo,MID,a,,,False
+2026-12-31,18,473,Aina,DEF,a,,,False
+2026-12-31,18,285,McNair,DEF,a,,,False
+2026-12-31,18,43,Tielemans,MID,a,,,False
+2026-12-31,18,256,Tete,DEF,a,,,False
+2026-12-31,18,273,Phillips,GKP,a,,,False
+2026-12-31,18,184,Grimes,MID,a,,,False
+2026-12-31,18,80,Enes Ünal,FWD,a,,,False
+2026-12-31,18,560,Targett,DEF,a,,,False
+2026-12-31,18,254,Robinson,DEF,a,,,False
+2026-12-31,18,559,Matthews,GKP,a,,,False
+2026-12-31,18,288,Dowell,MID,a,,,False
+2026-12-31,18,359,Gomez,DEF,a,,,False
+2026-12-31,18,319,Szmodics,MID,a,,,False
+2026-12-31,18,176,Dasilva,DEF,a,,,False
+2026-12-31,18,56,Abraham,FWD,a,,,False
+2026-12-31,18,347,Nmecha,FWD,a,,,False
+2026-12-31,18,253,Andersen,DEF,a,,,False
+2026-12-31,18,193,Wright,FWD,a,,,False
+2026-12-31,18,308,Furlong,DEF,a,,,False
+2026-12-31,18,55,Watkins,FWD,a,,,False
+2026-12-31,18,339,Longstaff,MID,a,,,False
+2026-12-31,18,143,Chalobah,DEF,a,,,False
+2026-12-31,18,458,Joelinton,MID,a,,,False
+2026-12-31,18,303,Kipré,DEF,a,,,False
+2026-12-31,18,103,Dasilva,MID,a,,,False
+2026-12-31,18,494,Vicario,GKP,a,,,False
+2026-12-31,18,430,Mount,MID,a,,,False
+2026-12-31,18,269,Sessegnon,DEF,a,,,False
+2026-12-31,18,37,Lindelöf,DEF,a,,,False
+2026-12-31,18,280,Coyle,DEF,a,,,False
+2026-12-31,18,89,Henry,DEF,a,,,False
+2026-12-31,18,17,Merino,MID,a,,,False
+2026-12-31,18,41,Buendía,MID,a,,,False
+2026-12-31,18,338,Ampadu,MID,a,,,False
+2026-12-31,18,32,Cash,DEF,a,,,False
+2026-12-31,18,343,James,MID,a,,,False
+2026-12-31,18,24,Nelson,MID,a,,,False
+2026-12-31,18,73,Adams,MID,a,,,False
+2026-12-31,18,326,Perri,GKP,a,,,False
+2026-12-31,18,535,Alderete,DEF,a,,,False
+2026-12-31,18,516,Bentancur,MID,a,,,False
+2026-12-31,18,567,Schlager,MID,a,,,False
+2026-12-31,18,179,Latibeaudiere,DEF,a,,,False
+2026-12-31,18,476,O.Richards,DEF,a,,,False
+2026-12-31,18,489,Yates,MID,a,,,False
+2026-12-31,18,224,Nketiah,FWD,a,,,False
+2026-12-31,18,27,G.Jesus,FWD,a,,,False
+2026-12-31,18,373,C.Jones,MID,a,,,False
+2026-12-31,18,265,Berge,MID,a,,,False
+2026-12-31,18,97,Jensen,MID,a,,,False
+2026-12-31,18,292,Ömür,MID,a,,,False
+2026-12-31,18,482,Hudson-Odoi,MID,a,,,False
+2026-12-31,18,398,Foden,MID,a,,,False
+2026-12-31,18,262,Smith Rowe,MID,a,,,False
+2026-12-31,18,416,De Ligt,DEF,a,,,False
+2026-12-31,18,214,Kamada,MID,a,,,False
+2026-12-31,18,492,Awoniyi,FWD,a,,,False
+2026-12-31,18,488,I.Sangaré,MID,a,,,False
+2026-12-31,18,267,Lukić,MID,a,,,False
+2026-12-31,18,527,Richarlison,FWD,a,,,False
+2026-12-31,18,296,Akintola,MID,a,,,False
+2026-12-31,18,329,Rodon,DEF,a,,,False
+2026-12-31,18,364,Tsimikas,DEF,a,,,False
+2026-12-31,18,495,Austin,GKP,a,,,False
+2026-12-31,18,140,Sánchez,GKP,a,,,False
+2026-12-31,18,44,Bailey,MID,a,,,False
+2026-12-31,18,357,Frimpong,DEF,a,,,False
+2026-12-31,18,304,O'Shea,DEF,a,,,False
+2026-12-31,18,464,Wissa,FWD,a,,,False
+2026-12-31,18,205,Sosa,DEF,a,,,False
+2026-12-31,18,195,Simms,FWD,a,,,False
+2026-12-31,18,126,O'Riley,MID,a,,,False
+2026-12-31,18,259,Diop,DEF,a,,,False
+2026-12-31,18,447,Botman,DEF,a,,,False
+2026-12-31,18,153,Disasi,DEF,a,,,False
+2026-12-31,18,402,Rodrigo,MID,a,,,False
+2026-12-31,18,180,Woolfenden,DEF,a,,,False
+2026-12-31,18,468,John,GKP,a,,,False
+2026-12-31,18,342,Harrison,MID,a,,,False
+2026-12-31,18,498,Senesi,DEF,a,,,False
+2026-12-31,18,500,Romero,DEF,a,,,False
+2026-12-31,18,419,Martinez,DEF,a,,,False
+2026-12-31,18,307,Johnson,DEF,a,,,False
+2026-12-31,18,317,Hirst,FWD,a,,,False
+2026-12-31,18,118,Igor,DEF,a,,,False
+2026-12-31,18,370,Chiesa,MID,a,,,False
+2026-12-31,18,532,Ballard,DEF,a,,,False
+2026-12-31,18,142,James,DEF,a,,,False
+2026-12-31,18,188,Torp,MID,a,,,False
+2026-12-31,18,471,Milenković,DEF,a,,,False
+2026-12-31,18,314,Ogbene,MID,a,,,False
+2026-12-31,18,227,Travers,GKP,a,,,False
+2026-12-31,18,422,Mazraoui,DEF,a,,,False
+2026-12-31,18,91,Pinnock,DEF,a,,,False
+2026-12-31,18,312,Taylor,MID,a,,,False
+2026-12-31,18,433,Ugarte,MID,a,,,False
+2026-12-31,18,208,Sarr,MID,a,,,False
+2026-12-31,18,282,Giles,DEF,a,,,False
+2026-12-31,18,324,Mehmeti,MID,a,,,False
+2026-12-31,18,530,Patterson,GKP,a,,,False
+2026-12-31,18,456,J.Ramsey,MID,a,,,False
+2026-12-31,18,519,Gallagher,MID,a,,,False
+2026-12-31,18,505,Spence,DEF,a,,,False
+2026-12-31,18,257,Bassey,DEF,a,,,False
+2026-12-31,18,287,Millar,MID,a,,,False
+2026-12-31,18,239,Garner,MID,a,,,False
+2026-12-31,18,348,Piroe,FWD,a,,,False
+2026-12-31,18,564,Scherpen,GKP,a,,,False
+2026-12-31,18,310,Matusiwa,MID,a,,,False
+2026-12-31,18,186,Mason-Clark,MID,a,,,False
+2026-12-31,18,207,Mingueza,DEF,a,,,False
+2026-12-31,18,146,B.Badiashile,DEF,a,,,False
+2026-12-31,18,62,Diakité,DEF,a,,,False
+2026-12-31,18,209,Johnson,MID,a,,,False
+2026-12-31,18,372,Mac Allister,MID,a,,,False
+2026-12-31,18,290,Slater,MID,a,,,False
+2026-12-31,18,234,Patterson,DEF,a,,,False
+2026-12-31,18,204,Mitchell,DEF,a,,,False
+2026-12-31,18,100,Carvalho,MID,a,,,False
+2026-12-31,18,247,Hackney,MID,a,,,False
+2026-12-31,18,255,J.Cuenca,DEF,a,,,False
+2026-12-31,18,201,Muñoz,DEF,a,,,False
+2026-12-31,18,345,Tanaka,MID,a,,,False
+2026-12-31,18,487,Dominguez,MID,a,,,False
+2026-12-31,18,202,Richards,DEF,a,,,False
+2026-12-31,18,337,Aaronson,MID,a,,,False
+2026-12-31,18,104,Onyeka,MID,a,,,False
+2026-12-31,18,486,McAtee,MID,a,,,False
+2026-12-31,18,84,Collins,DEF,a,,,False
+2026-12-31,18,354,Jaros,GKP,a,,,False
+2026-12-31,18,404,Reijnders,MID,a,,,False
+2026-12-31,18,241,McNeil,MID,a,,,False
+2026-12-31,18,281,Drameh,DEF,a,,,False
+2026-12-31,18,536,Reinildo,DEF,a,,,False
+2026-12-31,18,327,Bijol,DEF,a,,,False
+2026-12-31,18,336,Okafor,MID,a,,,False
+2026-12-31,18,174,Kitching,DEF,a,,,False
+2026-12-31,18,65,J.Araujo,DEF,a,,,False
+2026-12-31,18,3,Meslier,GKP,a,,,False
+2026-12-31,18,200,Lacroix,DEF,a,,,False
+2026-12-31,18,333,Bornauw,DEF,a,,,False
+2026-12-31,18,23,Fábio Vieira,MID,a,,,False
+2026-12-31,18,401,Marmoush,FWD,a,,,False
+2026-12-31,18,218,Doucouré,MID,a,,,False
+2026-12-31,18,187,Eccles,MID,a,,,False
+2026-12-31,18,96,Damsgaard,MID,a,,,False
+2026-12-31,18,237,Ndiaye,MID,a,,,False
+2026-12-31,18,499,Pedro Porro,DEF,a,,,False
+2026-12-31,18,450,Livramento,DEF,a,,,False
+2026-12-31,18,371,Gravenberch,MID,a,,,False
+2026-12-31,18,36,Maatsen,DEF,a,,,False
+2026-12-31,18,563,Maeda,MID,a,,,False
+2026-12-31,18,313,Clarke,MID,a,,,False
+2026-12-31,18,18,Martinelli,MID,a,,,False
+2026-12-31,18,59,Dennis,GKP,a,,,False
+2026-12-31,18,276,Lo-Tutala,GKP,a,,,False
+2026-12-31,18,145,Fofana,DEF,a,,,False
+2026-12-31,18,383,Elliott,MID,a,,,False
+2026-12-31,18,561,Morita,MID,a,,,False
+2026-12-31,18,521,Kulusevski,MID,a,,,False
+2026-12-31,18,54,Gomes,MID,a,,,False
+2026-12-31,18,9,Hincapie,DEF,a,,,False
+2026-12-31,18,392,Aït-Nouri,DEF,a,,,False
+2026-12-31,18,351,Mamardashvili,GKP,a,,,False
+2026-12-31,18,283,Jacob,DEF,a,,,False
+2026-12-31,18,306,Greaves,DEF,a,,,False
+2026-12-31,18,454,Elanga,MID,a,,,False
+2026-12-31,18,48,Onana,MID,a,,,False
+2026-12-31,18,219,J.Rak-Sakyi,MID,a,,,False
+2026-12-31,18,175,van Ewijk,DEF,a,,,False
+2026-12-31,18,413,Bayindir,GKP,a,,,False
+2026-12-31,18,121,Mitoma,MID,a,,,False
+2026-12-31,18,119,Costinha,DEF,a,,,False
+2026-12-31,18,120,Svoboda,DEF,a,,,False
+2026-12-31,18,483,Ndoye,MID,a,,,False
+2026-12-31,18,440,Zirkzee,FWD,a,,,False
+2026-12-31,18,512,Kudus,MID,a,,,False
+2026-12-31,18,173,Thomas,DEF,a,,,False
+2026-12-31,18,547,Mundle,MID,a,,,False
+2026-12-31,18,323,McAteer,MID,a,,,False
+2026-12-31,18,322,Al-Hamadi,FWD,a,,,False
+2026-12-31,18,340,Gelhardt,MID,a,,,False
+2026-12-31,18,158,Gittens,MID,a,,,False
+2026-12-31,18,355,Davies,GKP,a,,,False
+2026-12-31,18,389,Matheus N.,DEF,a,,,False
+2026-12-31,18,177,Kesler-Hayden,DEF,a,,,False
+2026-12-31,18,291,Matazo,MID,a,,,False
+2026-12-31,18,493,Kalimuendo,FWD,a,,,False
+2026-12-31,18,405,N.Gonzalez,MID,a,,,False
+2026-12-31,18,335,Stach,MID,a,,,False
+2026-12-31,18,130,Wieffer,DEF,a,,,False
+2026-12-31,18,49,Iling Jr,MID,a,,,False
+2026-12-31,18,190,Tchaouna,MID,a,,,False
+2026-12-31,18,297,Gyabi,MID,a,,,False
+2026-12-31,18,463,Woltemade,FWD,a,,,False
+2026-12-31,18,478,Netz,DEF,a,,,False
+2026-12-31,18,90,Hickey,DEF,a,,,False
+2026-12-31,18,110,Rushworth,GKP,a,,,False
+2026-12-31,18,485,Bakwa,MID,a,,,False
+2026-12-31,18,395,Lewis,DEF,a,,,False
+2026-12-31,18,538,Hjelde,DEF,a,,,False
+2026-12-31,18,264,Bobb,MID,a,,,False
+2026-12-31,18,318,Philogene,MID,a,,,False
+2026-12-31,18,19,Zubimendi,MID,a,,,False
+2026-12-31,18,518,P.M.Sarr,MID,a,,,False
+2026-12-31,18,144,Gusto,DEF,a,,,False
+2026-12-31,18,491,Igor Jesus,FWD,a,,,False
+2026-12-31,18,171,Dovin,GKP,a,,,False
+2026-12-31,18,542,E.Le Fée,MID,a,,,False
+2026-12-31,18,470,Morato,DEF,a,,,False
+2026-12-31,18,42,Guessand,MID,a,,,False
+2026-12-31,18,439,Šeško,FWD,a,,,False
+2026-12-31,18,248,Beto,FWD,a,,,False
+2026-12-31,18,344,Gruev,MID,a,,,False
+2026-12-31,18,159,Caicedo,MID,a,,,False
+2026-12-31,18,506,Udogie,DEF,a,,,False
+2026-12-31,18,139,Ferguson,FWD,a,,,False
+2026-12-31,18,365,Ramsay,DEF,a,,,False
+2026-12-31,18,215,Devenny,MID,a,,,False
+2026-12-31,18,77,Adli,MID,a,,,False
+2026-12-31,18,240,Iroegbunam,MID,a,,,False
+2026-12-31,18,528,Scarlett,FWD,a,,,False
+2026-12-31,18,293,Kamara,MID,a,,,False
+2026-12-31,18,436,Collyer,MID,a,,,False
+2026-12-31,18,163,D.Essugo,MID,a,,,False
+2026-12-31,18,503,Van de Ven,DEF,a,,,False
+2026-12-31,18,378,McConnell,MID,a,,,False
+2026-12-31,18,191,Borges Rodrigues,MID,a,,,False
+2026-12-31,18,360,Bradley,DEF,a,,,False
+2026-12-31,18,341,Gnonto,MID,a,,,False
+2026-12-31,18,160,Garnacho,MID,a,,,False
+2026-12-31,18,431,Amad,MID,a,,,False
+2026-12-31,18,513,Xavi,MID,a,,,False
+2026-12-31,18,394,Alleyne,DEF,a,,,False
+2026-12-31,18,61,Truffert,DEF,a,,,False
+2026-12-31,18,275,Cartwright,GKP,a,,,False
+2026-12-31,18,72,Gannon-Doak,MID,a,,,False
+2026-12-31,18,210,Wharton,MID,a,,,False
+2026-12-31,18,245,Dibling,MID,a,,,False
+2026-12-31,18,7,Lewis-Skelly,MID,a,,,False
+2026-12-31,18,22,Nwaneri,MID,a,,,False
+2026-12-31,18,235,Aznou,DEF,a,,,False
+2026-12-31,18,168,Marc Guiu,FWD,a,,,False
+2026-12-31,18,67,Rayan,MID,a,,,False
+2026-12-31,18,510,Rowswell,DEF,a,,,False
+2026-12-31,18,523,Moore,MID,a,,,False
+2026-12-31,18,524,Olusesi,MID,a,,,False
+2026-12-31,18,11,Mosquera,DEF,a,,,False
+2026-12-31,18,382,Danns,FWD,a,,,False
+2026-12-31,18,475,Savona,DEF,a,,,False
+2026-12-31,18,298,Destan,FWD,a,,,False
+2026-12-31,18,309,Núñez,MID,a,,,False
+2026-12-31,18,185,Sakamoto,MID,a,,,False
+2026-12-31,18,278,Hughes,DEF,a,,,False
+2026-12-31,18,243,Alcaraz,MID,a,,,False
+2026-12-31,18,69,Scott,MID,a,,,False
+2026-12-31,18,484,Hutchinson,MID,a,,,False
+2026-12-31,18,252,McNally,GKP,a,,,False
+2026-12-31,18,83,Valdimarsson,GKP,a,,,False
+2026-12-31,18,102,Yarmoliuk,MID,a,,,False
+2026-12-31,18,141,Jörgensen,GKP,a,,,False
+2026-12-31,18,129,Ayari,MID,a,,,False
+2026-12-31,18,403,Sávio,MID,a,,,False
+2026-12-31,18,380,Ekitiké,FWD,a,,,False
+2026-12-31,18,514,Tel,MID,a,,,False
+2026-12-31,18,232,O'Brien,DEF,a,,,False
+2026-12-31,18,93,Schuster,DEF,a,,,False
+2026-12-31,18,94,Schade,MID,a,,,False
+2026-12-31,18,246,Röhl,MID,a,,,False
+2026-12-31,18,556,M.Sangaré,MID,a,,,False
+2026-12-31,18,161,Lavia,MID,a,,,False
+2026-12-31,18,381,Koumas,MID,a,,,False
+2026-12-31,18,531,Ellborg,GKP,a,,,False
+2026-12-31,18,35,Bogarde,MID,a,,,False
+2026-12-31,18,206,Chadi Riad,DEF,a,,,False
+2026-12-31,18,432,Mainoo,MID,a,,,False
+2026-12-31,18,361,Lucky,DEF,a,,,False
+2026-12-31,18,537,Seelt,DEF,a,,,False
+2026-12-31,18,438,Fletcher,MID,a,,,False
+2026-12-31,18,315,Fatawu,MID,a,,,False
+2026-12-31,18,162,Andrey Santos,MID,a,,,False
+2026-12-31,18,299,Burstow,FWD,a,,,False
+2026-12-31,18,131,Baleba,MID,a,,,False
+2026-12-31,18,546,Adingra,MID,a,,,False
+2026-12-31,18,376,Bajcetic,MID,a,,,False
+2026-12-31,18,551,N.Angulo,MID,a,,,False
+2026-12-31,18,217,M.França,MID,a,,,False
+2026-12-31,18,128,Buonanotte,MID,a,,,False
+2026-12-31,18,465,Osula,FWD,a,,,False
+2026-12-31,18,479,Bindon,DEF,a,,,False
+2026-12-31,18,182,Amenda,DEF,a,,,False
+2026-12-31,18,99,Milambo,MID,a,,,False
+2026-12-31,18,451,A.Murphy,DEF,a,,,False
+2026-12-31,18,562,Van Oevelen,GKP,a,,,False
+2026-12-31,18,543,Diarra,MID,a,,,False
+2026-12-31,18,434,J.Fletcher,MID,a,,,False
+2026-12-31,18,425,Fredricson,DEF,a,,,False
+2026-12-31,18,522,Gray,MID,a,,,False
+2026-12-31,18,459,L.Miley,MID,a,,,False
+2026-12-31,18,507,Phillips,DEF,a,,,False
+2026-12-31,18,477,Abbott,DEF,a,,,False
+2026-12-31,18,133,Watson,MID,a,,,False
+2026-12-31,18,197,Bassette,FWD,a,,,False
+2026-12-31,18,549,Talbi,MID,a,,,False
+2026-12-31,18,557,Penders,GKP,a,,,False
+2026-12-31,18,117,Coppola,DEF,a,,,False
+2026-12-31,18,517,Odobert,MID,a,,,False
+2026-12-31,18,420,Yoro,DEF,a,,,False
+2026-12-31,18,148,Hato,DEF,a,,,False
+2026-12-31,18,525,Fernandes,MID,a,,,False
+2026-12-31,18,196,Markelo,FWD,a,,,False
+2026-12-31,18,377,Munoz,MID,a,,,False
+2026-12-31,18,294,Zambrano,MID,a,,,False
+2026-12-31,18,548,Rigg,MID,a,,,False
+2026-12-31,18,444,Jaouen,GKP,a,,,False
+2026-12-31,18,134,Oriola,MID,a,,,False
+2026-12-31,18,321,Walle Egeli,FWD,a,,,False
+2026-12-31,18,263,Kevin,MID,a,,,False
+2026-12-31,18,349,Mateo Joseph,FWD,a,,,False
+2026-12-31,18,169,Mheuka,FWD,a,,,False
+2026-12-31,18,92,Ji-soo,DEF,a,,,False
+2026-12-31,18,520,Bergvall,MID,a,,,False
+2026-12-31,18,150,M.Sarr,DEF,a,,,False
+2026-12-31,18,407,Echeverri,MID,a,,,False
+2026-12-31,18,474,Jair Cunha,DEF,a,,,False
+2026-12-31,18,66,Soler,DEF,a,,,False
+2026-12-31,18,437,Bendito Mantato,MID,a,,,False
+2026-12-31,18,435,Lacey,MID,a,,,False
+2026-12-31,18,51,George Hemmings,MID,a,,,False
+2026-12-31,18,181,Brau,DEF,a,,,False
+2026-12-31,18,545,Sadiki,MID,a,,,False
+2026-12-31,18,268,King,MID,a,,,False
+2026-12-31,18,424,Amass,DEF,a,,,False
+2026-12-31,18,393,Khusanov,DEF,a,,,False
+2026-12-31,18,39,Nedeljkovic,DEF,a,,,False
+2026-12-31,18,353,Pecsi,GKP,a,,,False
+2026-12-31,18,220,Cardines,DEF,a,,,False
+2026-12-31,18,409,Mukasa,MID,a,,,False
+2026-12-31,18,375,Nyoni,MID,a,,,False
+2026-12-31,18,122,Minteh,MID,a,,,False
+2026-12-31,18,164,Quenda,MID,a,,,False
+2026-12-31,18,107,Furo,FWD,a,,,False
+2026-12-31,18,441,Obi,FWD,a,,,False
+2026-12-31,18,415,Dorgu,MID,a,,,False
+2026-12-31,18,132,Howell,MID,a,,,False
+2026-12-31,18,466,Neave,FWD,a,,,False
+2026-12-31,18,421,Heaven,DEF,a,,,False
+2026-12-31,18,38,A.García,DEF,a,,,False
+2026-12-31,18,216,Esse,MID,a,,,False
+2026-12-31,18,137,Tzimas,FWD,a,,,False
+2026-12-31,18,244,Armstrong,MID,a,,,False
+2026-12-31,18,461,Touré,MID,a,,,False
+2026-12-31,18,76,Tóth.A,MID,a,,,False
+2026-12-31,18,20,Dowman,MID,a,,,False
+2026-12-31,18,511,Souza,DEF,a,,,False
+2026-12-31,18,396,Vitor Reis,DEF,a,,,False
+2026-12-31,18,63,Milosavljević,DEF,a,,,False
+2026-12-31,18,558,Anselmino,DEF,a,,,False
+2026-12-31,18,157,Estêvão,MID,a,,,False
+2026-12-31,18,192,Andrews,MID,a,,,False
+2026-12-31,18,272,Kusi-Asare,FWD,a,,,False
+2026-12-31,18,565,Bamba,MID,a,,,False
+2026-12-31,18,462,Steur,MID,a,,,False
+2026-12-31,18,509,Byfield,DEF,a,,,False
+2026-12-31,18,50,Burrowes,MID,a,,,False
+2026-12-31,18,363,Leoni,DEF,a,,,False
+2026-12-31,18,410,Monga,MID,a,,,False
+2026-12-31,18,203,Canvot,DEF,a,,,False
+2026-12-31,18,225,Uche,FWD,a,,,False
+2026-12-31,18,284,McCarthy,DEF,a,,,False
+2026-12-31,18,221,Drakes-Thomas,MID,a,,,False
+2026-12-31,18,189,Shepherd,MID,a,,,False
+2026-12-31,18,550,Jocelin.T,MID,a,,,False
+2026-12-31,18,135,Yohanna,MID,a,,,False
+2026-12-31,18,568,Barco,MID,a,,,False
+2026-12-31,18,570,Palacios,MID,a,,,False
+2026-12-31,18,572,Florentino,MID,a,,,False
+2026-12-31,18,573,Sanchez,DEF,a,,,False
+2026-12-31,18,574,Yirenkyi,MID,a,,,False
+2026-12-31,18,575,Tomiyasu,DEF,a,,,False
+2026-12-31,18,576,Hjertø-Dahl,MID,a,,,False
+2026-12-31,18,577,Stroud,MID,a,,,False
+2026-12-31,18,578,Mudryk,MID,a,,,False
+2026-12-31,18,579,Charles,MID,a,,,False
+2026-12-31,18,581,Diomande,DEF,a,,,False
+2026-12-31,18,583,Chavarria,DEF,a,,,False
+2026-12-31,18,584,Hamer,MID,a,,,False
+2026-12-31,18,585,Herrington,DEF,a,,,False
+2026-12-31,18,587,Rulli,GKP,a,,,False
+2026-12-31,18,588,Khalaili,DEF,a,,,False
+2026-12-31,18,589,Gourna-Douath,MID,a,,,False
+2026-12-31,18,590,Benda,GKP,a,,,False
+2026-12-31,18,591,Enciso,MID,a,,,False
+2026-12-31,18,592,Ouattara,DEF,a,,,False
+2026-12-31,18,593,David,FWD,a,,,False
+2026-12-31,18,594,Gozo,MID,a,,,False
+2026-12-31,18,595,Dedić,DEF,a,,,False
+2026-12-31,18,596,Ruggeri,DEF,a,,,False
+2026-12-31,18,598,Cherif,FWD,a,,,False
+2026-12-31,18,600,Osman,MID,a,,,False
+2026-12-31,18,601,Humphreys,MID,a,,,False
+2026-12-31,18,602,Lienou,DEF,a,,,False
+2026-12-31,18,603,Cresswell,MID,a,,,False
+2026-12-31,18,604,Williams-Barnett,MID,a,,,False
+2026-12-31,18,605,Rowe,DEF,a,,,False
+2026-12-31,18,606,Lynch,MID,a,,,False
+2026-12-31,18,607,Jebbison,FWD,a,,,False
+2026-12-31,18,608,Yalcouyé,MID,a,,,False
+2026-12-31,18,609,Shahar,DEF,a,,,False
+2026-12-31,18,610,De Fougerolles,DEF,a,,,False
+2026-12-31,18,611,Wan-Bissaka,DEF,a,,,False
+2026-12-31,18,612,Methalie,DEF,a,,,False
+2026-12-31,18,613,Hadjam,DEF,a,,,False
+2026-12-31,18,614,Ahoka,MID,a,,,False
+2026-12-31,18,615,Di Gregorio,GKP,a,,,False
+2026-12-31,18,616,Bouaddi,MID,a,,,False
+2026-12-31,18,617,Goretzka,MID,a,,,False
+2026-12-31,18,618,Cho,MID,a,,,False
+2026-12-31,18,619,Palacios,MID,a,,,False
+2026-12-31,18,620,Diouf,DEF,a,,,False
+2026-12-31,18,621,McAidoo,MID,a,,,False
+2026-12-31,18,622,Braithwaite,DEF,a,,,False
+2026-12-31,18,623,Bentley,GKP,a,,,False
+2026-12-31,18,624,Cozier-Duberry,MID,a,,,False
+2026-12-31,18,625,Zepa,MID,a,,,False
+2026-12-31,18,626,Cairns,GKP,a,,,False
+2026-12-31,18,627,Zetterer,GKP,a,,,False
+2026-12-31,18,629,Allan,MID,a,,,False
+2026-12-31,18,630,Harwood-Bellis,DEF,a,,,False
+2026-12-31,18,631,Mbaye,MID,a,,,False
+2026-12-31,18,632,Andrés,MID,a,,,False
+2026-12-31,18,633,Ahanor,DEF,a,,,False
+2026-12-31,18,634,Chilwell,DEF,a,,,False
+2026-12-31,18,635,Timber,MID,a,,,False
+2026-12-31,18,637,Maitland-Niles,DEF,a,,,False
+2026-12-31,18,638,Larsson,MID,a,,,False
+2026-12-31,18,639,Ángel,MID,a,,,False
+2026-12-31,18,640,Affengruber,DEF,a,,,False
+2026-12-31,18,642,Vaz,FWD,a,,,False
+2026-12-31,18,643,Norton-Cuffy,DEF,a,,,False
+2026-12-31,18,644,Thomas,MID,a,,,False
+2026-12-31,18,645,Mouzakitis,MID,a,,,False
+2026-12-31,18,647,Bard,DEF,a,,,False
+2026-12-31,18,648,Bahoya,MID,a,,,False
+2026-12-31,18,650,Fofana,MID,a,,,False
+2026-12-31,18,651,J.Angulo,FWD,a,,,False
+2026-12-31,18,652,Azeez,MID,a,,,False
+2026-12-31,18,653,Samba,MID,a,,,False
+2026-12-31,18,654,Graham,MID,a,,,False
+2026-12-31,18,655,Gboho,MID,a,,,False
+2026-12-31,18,656,Mfuni,DEF,a,,,False
+2026-12-31,18,657,Nunes,MID,a,,,False
+2026-12-31,18,658,Ibrahim,MID,a,,,False
+2026-12-31,18,659,Miley,MID,a,,,False
+2026-12-31,18,660,Fredrick,DEF,a,,,False
+2026-12-31,18,661,Balcombe,GKP,a,,,False
+2026-12-31,18,662,Nicoll-Jazuli,MID,a,,,False
+2026-12-31,18,663,Wright,GKP,a,,,False
+2026-12-31,18,664,Pivas,DEF,a,,,False
+2026-12-31,18,665,Salia,FWD,a,,,False
+2026-12-31,18,666,Mills,MID,a,,,False
+2026-12-31,18,667,Thompson,MID,a,,,False
+2026-12-31,18,668,Tutierov,MID,a,,,False
+2026-12-31,18,669,Sharman-Lowe,GKP,a,,,False
+2026-12-31,18,670,Subuloye,DEF,a,,,False
+2026-12-31,18,671,Gunter,GKP,a,,,False
+2026-12-31,18,672,Cissé,DEF,a,,,False
+2026-12-31,18,673,Kaiser,GKP,a,,,False
+2026-12-31,18,674,Browne,MID,a,,,False
+2026-12-31,18,675,Proctor,MID,a,,,False
+2026-12-31,18,676,G. Pickford,GKP,a,,,False
+2026-12-31,18,677,Jones,DEF,a,,,False
+2026-12-31,18,678,Chambers,DEF,a,,,False
+2026-12-31,18,679,McDonnell,MID,a,,,False
+2026-12-31,18,680,Casey,MID,a,,,False
+2026-12-31,18,681,Ndiaye,DEF,a,,,False
+2026-12-31,18,682,Bernardinho Cá,FWD,a,,,False
+2026-12-31,18,683,Armer,DEF,a,,,False
+2026-12-31,18,684,Benetton,GKP,a,,,False
+2026-12-31,18,685,Munro,DEF,a,,,False
+2026-12-31,18,686,Whittaker,MID,a,,,False
+2026-12-31,18,687,Mills,MID,a,,,False
+2026-12-31,18,688,Wright,FWD,a,,,False
+2026-12-31,18,689,Knightbridge,GKP,a,,,False
+2026-12-31,18,690,Watson,MID,a,,,False
+2026-12-31,18,691,Benamar,DEF,a,,,False
+2026-12-31,18,692,Robinson,DEF,a,,,False
+2026-12-31,18,693,Ezenwata,FWD,l,,,False
+2026-12-31,18,694,Kindon,DEF,l,,,False
+2026-12-31,18,695,Scott,MID,l,,,False
+2026-12-31,18,229,Tarkowski,DEF,o,35452,chris Purnell,False
+2026-12-31,18,136,Welbeck,FWD,o,2920,Jason Parmar,False
+2026-12-31,18,124,Groß,MID,o,49984,Piers Black-Hawkins,False
+2026-12-31,18,250,Leno,GKP,o,46122,Ollie Felts,False
+2026-12-31,18,467,Sels,GKP,o,12371,Greg Woodward,False
+2026-12-31,18,356,Virgil,DEF,o,21679,Andrew Hutchinson,False
+2026-12-31,18,442,Pope,GKP,o,35452,chris Purnell,False
+2026-12-31,18,28,Martinez,GKP,o,12371,Greg Woodward,False
+2026-12-31,18,300,Walton,GKP,o,2920,Jason Parmar,False
+2026-12-31,18,226,Pickford,GKP,o,49704,Alastair Michael,False
+2026-12-31,18,457,J.Murphy,MID,o,3058,Sam Wright,False
+2026-12-31,18,350,A.Becker,GKP,o,41339,Elliott Bennett,False
+2026-12-31,18,502,Robertson,DEF,o,3321,Ash Cross,False
+2026-12-31,18,45,McGinn,MID,o,3058,Sam Wright,False
+2026-12-31,18,426,B.Fernandes,MID,o,3321,Ash Cross,False
+2026-12-31,18,279,Ajayi,DEF,o,49704,Alastair Michael,False
+2026-12-31,18,1,Raya,GKP,o,49984,Piers Black-Hawkins,False
+2026-12-31,18,526,Solanke,FWD,o,3058,Sam Wright,False
+2026-12-31,18,258,Castagne,DEF,o,21679,Andrew Hutchinson,False
+2026-12-31,18,539,O'Nien,DEF,o,46122,Ollie Felts,False
+2026-12-31,18,295,McBurnie,FWD,o,12371,Greg Woodward,False
+2026-12-31,18,390,Rúben,DEF,o,2920,Jason Parmar,False
+2026-12-31,18,198,Henderson,GKP,o,3058,Sam Wright,False
+2026-12-31,18,515,Maddison,MID,o,49704,Alastair Michael,False
+2026-12-31,18,429,Rashford,MID,o,41339,Elliott Bennett,False
+2026-12-31,18,346,Calvert-Lewin,FWD,o,2920,Jason Parmar,False
+2026-12-31,18,15,Ødegaard,MID,o,3058,Sam Wright,False
+2026-12-31,18,87,Ajer,DEF,o,3058,Sam Wright,False
+2026-12-31,18,10,White,DEF,o,35452,chris Purnell,False
+2026-12-31,18,31,Konsa,DEF,o,46122,Ollie Felts,False
+2026-12-31,18,460,Willock,MID,o,35452,chris Purnell,False
+2026-12-31,18,82,Kelleher,GKP,o,35452,chris Purnell,False
+2026-12-31,18,533,Mukiele,DEF,o,3321,Ash Cross,False
+2026-12-31,18,68,Tavernier,MID,o,3321,Ash Cross,False
+2026-12-31,18,453,Barnes,MID,o,2920,Jason Parmar,False
+2026-12-31,18,114,Boscagli,DEF,o,41339,Elliott Bennett,False
+2026-12-31,18,13,Rice,MID,o,3321,Ash Cross,False
+2026-12-31,18,98,Janelt,MID,o,3058,Sam Wright,False
+2026-12-31,18,384,Donnarumma,GKP,o,21679,Andrew Hutchinson,False
+2026-12-31,18,452,Bruno G.,MID,o,2920,Jason Parmar,False
+2026-12-31,18,388,Guéhi,DEF,o,49984,Piers Black-Hawkins,False
+2026-12-31,18,469,N.Williams,DEF,o,12371,Greg Woodward,False
+2026-12-31,18,481,Anderson,MID,o,2920,Jason Parmar,False
+2026-12-31,18,236,Dewsbury-Hall,MID,o,49984,Piers Black-Hawkins,False
+2026-12-31,18,417,Dalot,DEF,o,3058,Sam Wright,False
+2026-12-31,18,379,Isak,FWD,o,21679,Andrew Hutchinson,False
+2026-12-31,18,26,Havertz,FWD,o,35452,chris Purnell,False
+2026-12-31,18,332,Justin,DEF,o,21679,Andrew Hutchinson,False
+2026-12-31,18,480,Gibbs-White,MID,o,49984,Piers Black-Hawkins,False
+2026-12-31,18,70,Kluivert,MID,o,49984,Piers Black-Hawkins,False
+2026-12-31,18,328,Struijk,DEF,o,46122,Ollie Felts,False
+2026-12-31,18,411,Haaland,FWD,o,46122,Ollie Felts,False
+2026-12-31,18,12,Saka,MID,o,35452,chris Purnell,False
+2026-12-31,18,25,Gyökeres,FWD,o,49704,Alastair Michael,False
+2026-12-31,18,233,Mykolenko,DEF,o,12371,Greg Woodward,False
+2026-12-31,18,330,Bogle,DEF,o,3321,Ash Cross,False
+2026-12-31,18,4,Gabriel,DEF,o,49704,Alastair Michael,False
+2026-12-31,18,47,Kamara,MID,o,12371,Greg Woodward,False
+2026-12-31,18,194,Thomas-Asante,FWD,o,46122,Ollie Felts,False
+2026-12-31,18,113,F.Kadıoğlu,DEF,o,49704,Alastair Michael,False
+2026-12-31,18,223,Mateta,FWD,o,3321,Ash Cross,False
+2026-12-31,18,14,Eze,MID,o,3321,Ash Cross,False
+2026-12-31,18,367,Gakpo,MID,o,3058,Sam Wright,False
+2026-12-31,18,331,Gudmundsson,DEF,o,3058,Sam Wright,False
+2026-12-31,18,271,Muniz,FWD,o,3321,Ash Cross,False
+2026-12-31,18,40,Rogers,MID,o,21679,Andrew Hutchinson,False
+2026-12-31,18,154,Palmer,MID,o,41339,Elliott Bennett,False
+2026-12-31,18,34,Pau,DEF,o,41339,Elliott Bennett,False
+2026-12-31,18,222,Strand Larsen,FWD,o,49704,Alastair Michael,False
+2026-12-31,18,156,Neto,MID,o,12371,Greg Woodward,False
+2026-12-31,18,16,Madueke,MID,o,21679,Andrew Hutchinson,False
+2026-12-31,18,400,Doku,MID,o,46122,Ollie Felts,False
+2026-12-31,18,86,Lewis-Potter,MID,o,21679,Andrew Hutchinson,False
+2026-12-31,18,368,Szoboszlai,MID,o,49984,Piers Black-Hawkins,False
+2026-12-31,18,428,Cunha,MID,o,2920,Jason Parmar,False
+2026-12-31,18,455,Tonali,MID,o,35452,chris Purnell,False
+2026-12-31,18,385,Trafford,GKP,o,2920,Jason Parmar,False
+2026-12-31,18,553,Isidor,FWD,o,3058,Sam Wright,False
+2026-12-31,18,397,Semenyo,MID,o,49704,Alastair Michael,False
+2026-12-31,18,554,Tzolis,MID,o,41339,Elliott Bennett,False
+2026-12-31,18,552,Brobbey,FWD,o,3321,Ash Cross,False
+2026-12-31,18,79,Evanilson,FWD,o,3058,Sam Wright,False
+2026-12-31,18,105,Anthony,MID,o,46122,Ollie Felts,False
+2026-12-31,18,85,Van den Berg,DEF,o,49984,Piers Black-Hawkins,False
+2026-12-31,18,5,J.Timber,DEF,o,35452,chris Purnell,False
+2026-12-31,18,427,Mbeumo,MID,o,41339,Elliott Bennett,False
+2026-12-31,18,155,Enzo,MID,o,21679,Andrew Hutchinson,False
+2026-12-31,18,305,Davis,DEF,o,35452,chris Purnell,False
+2026-12-31,18,57,Petrović,GKP,o,21679,Andrew Hutchinson,False
+2026-12-31,18,149,Colwill,DEF,o,2920,Jason Parmar,False
+2026-12-31,18,6,Saliba,DEF,o,41339,Elliott Bennett,False
+2026-12-31,18,167,Delap,FWD,o,21679,Andrew Hutchinson,False
+2026-12-31,18,125,Georginio,FWD,o,21679,Andrew Hutchinson,False
+2026-12-31,18,60,Hill,DEF,o,3321,Ash Cross,False
+2026-12-31,18,412,Lammens,GKP,o,46122,Ollie Felts,False
+2026-12-31,18,445,Thiaw,DEF,o,3321,Ash Cross,False
+2026-12-31,18,115,De Cuyper,DEF,o,2920,Jason Parmar,False
+2026-12-31,18,399,Cherki,MID,o,35452,chris Purnell,False
+2026-12-31,18,8,Calafiori,DEF,o,49984,Piers Black-Hawkins,False
+2026-12-31,18,112,Van Hecke,DEF,o,49704,Alastair Michael,False
+2026-12-31,18,566,Horníček,GKP,o,41339,Elliott Bennett,False
+2026-12-31,18,387,O'Reilly,DEF,o,49984,Piers Black-Hawkins,False
+2026-12-31,18,165,João Pedro,FWD,o,41339,Elliott Bennett,False
+2026-12-31,18,391,Gvardiol,DEF,o,2920,Jason Parmar,False
+2026-12-31,18,230,Branthwaite,DEF,o,12371,Greg Woodward,False
+2026-12-31,18,183,Rudoni,MID,o,12371,Greg Woodward,False
+2026-12-31,18,555,Silva,DEF,o,3058,Sam Wright,False
+2026-12-31,18,496,Kinsky,GKP,o,49704,Alastair Michael,False
+2026-12-31,18,534,Hume,DEF,o,49704,Alastair Michael,False
+2026-12-31,18,449,Hall,DEF,o,21679,Andrew Hutchinson,False
+2026-12-31,18,211,Yeremy,MID,o,49704,Alastair Michael,False
+2026-12-31,18,109,Verbruggen,GKP,o,3058,Sam Wright,False
+2026-12-31,18,366,Wirtz,MID,o,46122,Ollie Felts,False
+2026-12-31,18,529,Roefs,GKP,o,3321,Ash Cross,False
+2026-12-31,18,106,Thiago,FWD,o,49984,Piers Black-Hawkins,False
+2026-12-31,18,170,Emegha,FWD,o,41339,Elliott Bennett,False
+2026-12-31,18,127,Gomez,MID,o,2920,Jason Parmar,False
+2026-12-31,18,166,N.Jackson,FWD,o,35452,chris Purnell,False
+2026-12-31,18,334,Muharemović,DEF,o,49984,Piers Black-Hawkins,False
+2026-12-31,18,123,Hinshelwood,MID,o,49704,Alastair Michael,False
+2026-12-31,18,95,O.Dango,MID,o,46122,Ollie Felts,False
+2026-12-31,18,286,Belloumi,MID,o,49704,Alastair Michael,False
+2026-12-31,18,316,Emersonn,FWD,o,49704,Alastair Michael,False
+2026-12-31,18,358,Kerkez,DEF,o,41339,Elliott Bennett,False
+2026-12-31,18,242,George,MID,o,35452,chris Purnell,False
+2026-12-31,18,78,Kroupi.Jr,MID,o,21679,Andrew Hutchinson,False
+2026-12-31,18,81,Rodríguez,FWD,o,35452,chris Purnell,False
+2026-12-31,18,472,Murillo,DEF,o,2920,Jason Parmar,False
+2026-12-31,18,151,Acheampong,DEF,o,12371,Greg Woodward,False
+2026-12-31,18,249,Barry,FWD,o,49984,Piers Black-Hawkins,False
+2026-12-31,18,362,Jacquet,DEF,o,46122,Ollie Felts,False
+2026-12-31,18,88,Kayode,DEF,o,46122,Ollie Felts,False
+2026-12-31,18,504,Vuskovic,DEF,o,41339,Elliott Bennett,False
+2026-12-31,18,369,Ngumoha,MID,o,3321,Ash Cross,False
+2026-12-31,18,53,Manzambi,MID,o,41339,Elliott Bennett,False
+2026-12-31,18,152,Palestra,DEF,o,12371,Greg Woodward,False
+2026-12-31,18,138,Kostoulas,FWD,o,49984,Piers Black-Hawkins,False
+2026-12-31,18,52,Alysson,MID,o,12371,Greg Woodward,False
+2026-12-31,18,569,Gonzalo,FWD,o,2920,Jason Parmar,False
+2026-12-31,18,571,Tzolakis,GKP,o,49984,Piers Black-Hawkins,False
+2026-12-31,18,580,Araujo,DEF,o,21679,Andrew Hutchinson,False
+2026-12-31,18,582,Madjo,FWD,o,12371,Greg Woodward,False
+2026-12-31,18,586,Mendy,DEF,o,35452,chris Purnell,False
+2026-12-31,18,597,Suzuki,GKP,o,3321,Ash Cross,False
+2026-12-31,18,599,Elvedi,DEF,o,3058,Sam Wright,False
+2026-12-31,18,628,Barcola,MID,o,12371,Greg Woodward,False
+2026-12-31,18,636,Osorio,MID,o,46122,Ollie Felts,False
+2026-12-31,18,641,Ansah,FWD,o,12371,Greg Woodward,False
+2026-12-31,18,646,Flemming,FWD,o,46122,Ollie Felts,False
+2026-12-31,18,649,Fernandez-Pardo,FWD,o,41339,Elliott Bennett,False

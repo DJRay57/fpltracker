@@ -1,14 +1,14 @@
-# Dashboard Stats — GW17
+# Dashboard Stats — GW18
 
-## GW17 Results
+## GW18 Results
 
 | Home | | Score | | Away |
 |---|---|---|---|---|
-| Jason Parmar | 30 | vs | 23 | Andrew Hutchinson |
-| chris Purnell | 29 | vs | 15 | Greg Woodward |
-| Elliott Bennett | 63 | vs | 36 | Ash Cross |
-| Ollie Felts | 49 | vs | 37 | Sam Wright |
-| Alastair Michael | 45 | vs | 37 | Piers Black-Hawkins |
+| chris Purnell | 31 | vs | 54 | Jason Parmar |
+| Elliott Bennett | 58 | vs | 59 | Andrew Hutchinson |
+| Ollie Felts | 42 | vs | 43 | Greg Woodward |
+| Alastair Michael | 17 | vs | 31 | Ash Cross |
+| Piers Black-Hawkins | 85 | vs | 55 | Sam Wright |
 
 ## Left On The Bench
 
@@ -16,31 +16,31 @@ _Points scored by players the manager didn't start._
 
 | Bench pts | Manager | Worst call |
 |---|---|---|
-| 17 | Piers Black-Hawkins | Szoboszlai (10 pts) |
-| 15 | Alastair Michael | Kinsky (10 pts) |
-| 11 | Ollie Felts | Lammens (7 pts) |
-| 7 | Jason Parmar | Walton (7 pts) |
-| 6 | Ash Cross | Roefs (6 pts) |
-| 5 | Sam Wright | Henderson (4 pts) |
-| 3 | Andrew Hutchinson | Petrović (3 pts) |
-| 3 | Elliott Bennett | Horníček (2 pts) |
-| 1 | chris Purnell | Rodríguez (1 pts) |
-| 1 | Greg Woodward | Sels (1 pts) |
+| 11 | Alastair Michael | Pickford (6 pts) |
+| 9 | Piers Black-Hawkins | O'Reilly (6 pts) |
+| 8 | Ash Cross | Roefs (6 pts) |
+| 5 | Ollie Felts | Leno (2 pts) |
+| 4 | Sam Wright | Isidor (2 pts) |
+| 3 | Jason Parmar | Walton (3 pts) |
+| 3 | Greg Woodward | Sels (2 pts) |
+| 3 | Elliott Bennett | A.Becker (3 pts) |
+| 2 | Andrew Hutchinson | Georginio (1 pts) |
+| 0 | chris Purnell | Pope (0 pts) |
 
 ## Form Guide
 
 | Manager | Form (oldest → newest) |
 |---|---|
-| Jason Parmar | W W D W W W L W L W L W W W L W W |
-| Sam Wright | W L W W W L W L W W W W W W L W L |
-| chris Purnell | W W L L W W L W W L W L W L W L W |
-| Ollie Felts | L L D W W L W W L W W L W L W L W |
-| Alastair Michael | D W W W L W L W W L W W L L L L W |
-| Piers Black-Hawkins | W L W W L W W L L W L W W W L L L |
-| Andrew Hutchinson | D W L L W W W L L W L L L L W W L |
-| Ash Cross | L W L L L L L W L L W L L W L W L |
-| Elliott Bennett | L L L L L L W L W L L L L L W W W |
-| Greg Woodward | L L W L L L L L W L L W L W W L L |
+| Jason Parmar | W W D W W W L W L W L W W W L W W W |
+| Sam Wright | W L W W W L W L W W W W W W L W L L |
+| Piers Black-Hawkins | W L W W L W W L L W L W W W L L L W |
+| chris Purnell | W W L L W W L W W L W L W L W L W L |
+| Ollie Felts | L L D W W L W W L W W L W L W L W L |
+| Alastair Michael | D W W W L W L W W L W W L L L L W L |
+| Andrew Hutchinson | D W L L W W W L L W L L L L W W L W |
+| Ash Cross | L W L L L L L W L L W L L W L W L W |
+| Greg Woodward | L L W L L L L L W L L W L W W L L W |
+| Elliott Bennett | L L L L L L W L W L L L L L W W W L |
 
 ## All-Play-All Table
 
@@ -48,26 +48,26 @@ _If everyone played everyone every week. Strips fixture luck out entirely; the S
 
 | APA Rank | Manager | APA Pts | W-D-L | Real Rank | Swing |
 |---|---|---|---|---|---|
-| 1 | Jason Parmar | 297 | 98-3-52 | 1 | 0 |
-| 2 | Sam Wright | 289 | 95-4-54 | 2 | 0 |
-| 3 | Piers Black-Hawkins | 285 | 94-3-56 | 6 | +3 |
-| 4 | Ollie Felts | 276 | 91-3-59 | 4 | 0 |
-| 5 | Ash Cross | 233 | 76-5-72 | 8 | +3 |
-| 6 | Alastair Michael | 222 | 73-3-77 | 5 | -1 |
-| 7 | chris Purnell | 212 | 70-2-81 | 3 | -4 |
-| 8 | Andrew Hutchinson | 190 | 63-1-89 | 7 | -1 |
-| 9 | Elliott Bennett | 158 | 51-5-97 | 9 | 0 |
-| 10 | Greg Woodward | 118 | 39-1-113 | 10 | 0 |
+| 1 | Piers Black-Hawkins | 312 | 103-3-56 | 3 | +2 |
+| 2 | Jason Parmar | 312 | 103-3-56 | 1 | -1 |
+| 3 | Sam Wright | 307 | 101-4-57 | 2 | -1 |
+| 4 | Ollie Felts | 285 | 94-3-65 | 5 | +1 |
+| 5 | Ash Cross | 237 | 77-6-79 | 8 | +3 |
+| 6 | Alastair Michael | 222 | 73-3-86 | 6 | 0 |
+| 7 | chris Purnell | 216 | 71-3-88 | 4 | -3 |
+| 8 | Andrew Hutchinson | 214 | 71-1-90 | 7 | -1 |
+| 9 | Elliott Bennett | 179 | 58-5-99 | 10 | +1 |
+| 10 | Greg Woodward | 130 | 43-1-118 | 9 | -1 |
 
 ## Best Players Nobody Owns
 
-| GW17 pts | Player | Pos | Team |
+| GW18 pts | Player | Pos | Team |
 |---|---|---|---|
-| 12 | N.Angulo | MID | SUN |
-| 11 | Ouattara | DEF | IPS |
+| 15 | Caicedo | MID | CHE |
+| 14 | Stach | MID | LEE |
+| 11 | Longstaff | MID | LEE |
+| 10 | Maguire | DEF | MUN |
 | 10 | Gusto | DEF | CHE |
-| 10 | Sadiki | MID | SUN |
-| 9 | Tielemans | MID | MUN |
 
 ## Trophy Cabinet
 
@@ -75,13 +75,13 @@ _Running totals across every finished gameweek._
 
 | Manager | Weeks topped | Weeks bottomed | Robbed blind | W-D-L |
 |---|---|---|---|---|
-| Jason Parmar | 3 | 0 | 0 | 12-1-4 |
-| Sam Wright | 4 | 0 | 2 | 12-0-5 |
-| chris Purnell | 2 | 2 | 2 | 10-0-7 |
-| Ollie Felts | 2 | 0 | 2 | 9-1-7 |
-| Alastair Michael | 0 | 2 | 1 | 9-1-7 |
-| Piers Black-Hawkins | 3 | 0 | 4 | 9-0-8 |
-| Andrew Hutchinson | 1 | 2 | 1 | 7-1-9 |
-| Ash Cross | 1 | 2 | 5 | 5-0-12 |
-| Elliott Bennett | 1 | 5 | 0 | 5-0-12 |
-| Greg Woodward | 0 | 4 | 0 | 5-0-12 |
+| Jason Parmar | 3 | 0 | 0 | 13-1-4 |
+| Sam Wright | 4 | 0 | 2 | 12-0-6 |
+| Piers Black-Hawkins | 4 | 0 | 4 | 10-0-8 |
+| chris Purnell | 2 | 2 | 2 | 10-0-8 |
+| Ollie Felts | 2 | 0 | 2 | 9-1-8 |
+| Alastair Michael | 0 | 3 | 1 | 9-1-8 |
+| Andrew Hutchinson | 1 | 2 | 1 | 8-1-9 |
+| Ash Cross | 1 | 2 | 5 | 6-0-12 |
+| Greg Woodward | 0 | 4 | 0 | 6-0-12 |
+| Elliott Bennett | 1 | 5 | 1 | 5-0-13 |
