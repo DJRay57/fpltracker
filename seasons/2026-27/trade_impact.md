@@ -219,3 +219,15 @@ _Every accepted waiver move, scored from the gameweek it took effect onward: poi
 | -54 | Ash Cross | Bijol (13) | Mukiele (67) | GW2 |
 | -76 | Ollie Felts | Sávio (11) | Manzambi (87) | GW1 |
 | -79 | Ollie Felts | David (1) | Kostoulas (80) | GW1 |
+
+## Pending
+
+_Took effect from a gameweek that hasn't been played yet -- nothing to score until it has._
+
+| Manager | In | Out | Effective |
+|---|---|---|---|
+| chris Purnell | Ndiaye | George | GW19 |
+| Sam Wright | Reinildo | Dalot | GW19 |
+| Jason Parmar | Mac Allister | Cunha | GW19 |
+| Jason Parmar | Igor Jesus | Welbeck | GW19 |
+| Ash Cross | Caicedo | Eze | GW19 |
