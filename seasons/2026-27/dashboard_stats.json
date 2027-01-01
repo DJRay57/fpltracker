@@ -786,12 +786,6 @@
   ],
   "free_agents": [
     {
-      "name": "Caicedo",
-      "position": "MID",
-      "team": "CHE",
-      "gw_points": 15
-    },
-    {
       "name": "Stach",
       "position": "MID",
       "team": "LEE",
@@ -813,6 +807,12 @@
       "name": "Gusto",
       "position": "DEF",
       "team": "CHE",
+      "gw_points": 10
+    },
+    {
+      "name": "Rulli",
+      "position": "GKP",
+      "team": "MCI",
       "gw_points": 10
     }
   ]

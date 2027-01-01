@@ -63,11 +63,11 @@ _If everyone played everyone every week. Strips fixture luck out entirely; the S
 
 | GW18 pts | Player | Pos | Team |
 |---|---|---|---|
-| 15 | Caicedo | MID | CHE |
 | 14 | Stach | MID | LEE |
 | 11 | Longstaff | MID | LEE |
 | 10 | Maguire | DEF | MUN |
 | 10 | Gusto | DEF | CHE |
+| 10 | Rulli | GKP | MCI |
 
 ## Trophy Cabinet
 
