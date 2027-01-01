@@ -231,3 +231,4 @@ _Took effect from a gameweek that hasn't been played yet -- nothing to score unt
 | Jason Parmar | Mac Allister | Cunha | GW19 |
 | Jason Parmar | Igor Jesus | Welbeck | GW19 |
 | Ash Cross | Caicedo | Eze | GW19 |
+| Andrew Hutchinson | Hincapie | Virgil | GW19 |
