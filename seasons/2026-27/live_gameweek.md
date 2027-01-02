@@ -1,32 +1,32 @@
 # Live Gameweek — GW19
 
-_State: live. 1 of 10 matches finished. Updated 2027-01-01 23:02 UTC._
+_State: live. 2 of 10 matches finished. Updated 2027-01-02 15:56 UTC._
 
 _Scores are computed from the live player feed and include provisional bonus, so they can run ahead of the official league table, which settles later._
 
-_Win chances come from simulating the players still to play, drawing their scores from what players actually did this gameweek (forecast error 2.6 pts per starter) and letting teammates move together. They tighten as matches finish, so late in a gameweek they get lopsided quickly._
+_Win chances come from simulating the players still to play, drawing their scores from what players actually did this gameweek (forecast error 3.0 pts per starter) and letting teammates move together. They tighten as matches finish, so late in a gameweek they get lopsided quickly._
 
 ## Head to Head
 
 | Home | Now | Proj | Win% | Draw% | Away | Now | Proj | Win% |
 |---|---|---|---|---|---|---|---|---|
-| Elliott Bennett | 0 | 31.2 | 12% | 1% | Jason Parmar | 14 | 45.1 | 87% |
-| Ollie Felts | 0 | 33.5 | 86% | 2% | chris Purnell | 1 | 20.2 | 12% |
-| Alastair Michael | 0 | 32.3 | 54% | 3% | Andrew Hutchinson | 2 | 30.5 | 43% |
-| Piers Black-Hawkins | 2 | 37.6 | 92% | 1% | Greg Woodward | 0 | 20.9 | 7% |
-| Sam Wright | 4 | 28.8 | 29% | 3% | Ash Cross | 4 | 35.1 | 68% |
+| Elliott Bennett | 11 | 29.5 | 1% | 0% | Jason Parmar | 37 | 54.3 | 99% |
+| Ollie Felts | 20 | 39.7 | 99% | 0% | chris Purnell | 5 | 17.2 | 1% |
+| Alastair Michael | 22 | 38.6 | 84% | 3% | Andrew Hutchinson | 5 | 28.9 | 13% |
+| Piers Black-Hawkins | 25 | 43.5 | 99% | 0% | Greg Woodward | 3 | 21.5 | 1% |
+| Sam Wright | 9 | 25.6 | 36% | 4% | Ash Cross | 9 | 28.8 | 60% |
 
 ## Live Scores
 
 | Manager | Now | Projection | Players left |
 |---|---|---|---|
-| Jason Parmar | 14 | 45.1 | 9 |
-| Sam Wright | 4 | 28.8 | 9 |
-| Ash Cross | 4 | 35.1 | 10 |
-| Andrew Hutchinson | 2 | 30.5 | 10 |
-| Piers Black-Hawkins | 2 | 37.6 | 10 |
-| chris Purnell | 1 | 20.2 | 10 |
-| Greg Woodward | 0 | 20.9 | 9 |
-| Elliott Bennett | 0 | 31.2 | 11 |
-| Ollie Felts | 0 | 33.5 | 11 |
-| Alastair Michael | 0 | 32.3 | 11 |
+| Jason Parmar | 37 | 54.3 | 7 |
+| Piers Black-Hawkins | 25 | 43.5 | 8 |
+| Alastair Michael | 22 | 38.6 | 9 |
+| Ollie Felts | 20 | 39.7 | 9 |
+| Elliott Bennett | 11 | 29.5 | 8 |
+| Sam Wright | 9 | 25.6 | 8 |
+| Ash Cross | 9 | 28.8 | 9 |
+| Andrew Hutchinson | 5 | 28.9 | 10 |
+| chris Purnell | 5 | 17.2 | 10 |
+| Greg Woodward | 3 | 21.5 | 9 |

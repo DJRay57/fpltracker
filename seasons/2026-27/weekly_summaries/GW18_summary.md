@@ -55,23 +55,31 @@ _(This league doesn't use captaincy multipliers.)_
 - **ADDED**: Mac Allister → Jason Parmar
 - **ADDED**: Gudmundsson → Sam Wright
 - **ADDED**: Reinildo → Sam Wright
-- **ADDED**: Georginio → Andrew Hutchinson
+- **ADDED**: Hincapie → Andrew Hutchinson
+- **ADDED**: Igor Jesus → Jason Parmar
 - **ADDED**: Caicedo → Ash Cross
 - **ADDED**: Hinshelwood → Alastair Michael
 - **ADDED**: Ansah → Greg Woodward
+- **DROPPED**: Welbeck (was Jason Parmar)
 - **DROPPED**: Smith (was Ollie Felts)
-- **DROPPED**: Wissa (was Andrew Hutchinson)
+- **DROPPED**: Virgil (was Andrew Hutchinson)
+- **DROPPED**: Eze (was Ash Cross)
 - **DROPPED**: Muñoz (was Jason Parmar)
+- **DROPPED**: Cunha (was Jason Parmar)
 - **DROPPED**: Matheus N. (was Sam Wright)
 - **DROPPED**: Truffert (was Sam Wright)
 - **DROPPED**: Rayan (was Sam Wright)
 - **DROPPED**: Scott (was Alastair Michael)
 - **DROPPED**: Osula (was Greg Woodward)
+- **DROPPED**: George (was chris Purnell)
 
 ## Injury/Status Watch (last 7 days)
 
+- **Lewis-Skelly**: a → d — Unspecified injury - 75% chance of playing
+- **Hincapie**: a → d — Foot injury - 75% chance of playing
 - **Mings**: a → s — Suspended until 16 Jan
 - **Lindelöf**: i → d — Hamstring injury - 50% chance of playing
+- **Tielemans**: a → d — Knee injury - 75% chance of playing
 - **Hill**: a → d — Head injury - 75% chance of playing
 - **Gannon-Doak**: a → i — Concussion - Expected back 5 Jan
 - **Christie**: a → s — Suspended until 5 Jan
@@ -79,16 +87,19 @@ _(This league doesn't use captaincy multipliers.)_
 - **Jensen**: a → i — Knock - Unknown return date
 - **Onyeka**: a → s — Suspended until 6 Jan
 - **Welbeck**: a → d — Unspecified injury - 75% chance of playing
+- **Tzimas**: d → i — Lack of match fitness - Expected back 5 Jan
 - **Palestra**: a → i — Unspecified injury - Unknown return date
-- **Andrey Santos**: a → s — Suspended until 7 Jan
-- **Muñoz**: a → d — Knee injury - 75% chance of playing
 - **Kamada**: a → s — Suspended until 6 Jan
+- **Branthwaite**: a → d — Knee injury - 75% chance of playing
+- **Mykolenko**: a → s — Suspended until 16 Jan
+- **Armstrong**: a → s — Suspended until 16 Jan
+- **Hackney**: a → d — Achilles injury - 75% chance of playing
 - **Lukić**: a → d — Hamstring injury - 50% chance of playing
-- **Kerkez**: a → d — Illness - 75% chance of playing
 - **Gakpo**: a → d — Unspecified injury - 75% chance of playing
 - **Gravenberch**: i → d — Foot injury - 50% chance of playing
-- **Munoz**: a → d — Illness - 75% chance of playing
 - **Marmoush**: a → n — Ineligible to face parent club - Expected back 6 Jan
+- **Heaven**: a → d — Illness - 75% chance of playing
+- **Shaw**: a → d — Illness - 75% chance of playing
 - **Cunha**: a → d — Unspecified injury - 50% chance of playing
 - **Mount**: a → i — Unspecified injury - Unknown return date
 - **Burn**: d → s — Suspended until 16 Jan
@@ -98,12 +109,8 @@ _(This league doesn't use captaincy multipliers.)_
 - **Austin**: a → i — Calf injury - Unknown return date
 - **Dubravka**: a → i — Knee injury - Expected back 3 Jan
 - **Kudus**: a → d — Knee injury - 75% chance of playing
-- **Meunier**: a → d — Muscular injury - 50% chance of playing
-- **Diarra**: a → d — Unspecified injury - 50% chance of playing
-- **Mundle**: i → d — Knee injury - 50% chance of playing
+- **Diarra**: a → i — Unspecified injury - Unknown return date
 - **Stroud**: i → d — Calf injury - 50% chance of playing
-- **Diomande**: a → d — Illness - 75% chance of playing
 - **Mendy**: a → i — Hamstring injury - Expected back 31 Jan
 - **Methalie**: a → d — Unspecified injury - 50% chance of playing
-- **Barcola**: a → d — Leg injury - 75% chance of playing
 - **Timber**: i → d — Ankle injury - 50% chance of playing
